@@ -4275,16 +4275,6 @@
         },
         "electrum": [
             {
-                "url": "bit-e.minethepla.net:50002",
-                "protocol": "SSL",
-                "disable_cert_verification": true,
-                "contact": [
-                    {
-                        "discord": "def#4726"
-                    }
-                ]
-            },
-            {
                 "url": "bit-e.outsidethebox.top:50002",
                 "protocol": "SSL",
                 "contact": [
@@ -4299,6 +4289,16 @@
                 "contact": [
                     {
                         "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "bitnet.outsidethebox.top:50002",
+                "protocol": "SSL",
+                "disable_cert_verification": true,
+                "contact": [
+                    {
+                        "discord": "def#4726"
                     }
                 ]
             }
@@ -8100,6 +8100,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -8110,6 +8114,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -9619,6 +9627,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -9629,6 +9641,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -11342,10 +11358,6 @@
         "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
-            {
-                "url": "https://0xrpc.io/etc",
-                "ws_url": "wss://0xrpc.io/etc"
-            },
             {
                 "url": "https://etc.etcdesktop.com"
             },
@@ -13306,6 +13318,15 @@
                         "email": "support@fixedcoin.org"
                     }
                 ]
+            },
+            {
+                "url": "electrumx.nitopool.online:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "help@fixedcoin.org"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -13358,6 +13379,15 @@
                 "contact": [
                     {
                         "email": "support@fixedcoin.org"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.nitopool.online:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "help@fixedcoin.org"
                     }
                 ]
             }
@@ -21672,15 +21702,6 @@
         },
         "electrum": [
             {
-                "url": "electrs.mewccrypto.com:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "Meowmancer#2099"
-                    }
-                ]
-            },
-            {
                 "url": "electrs2.mewccrypto.com:50002",
                 "protocol": "SSL",
                 "contact": [
@@ -23833,6 +23854,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -23843,6 +23868,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -25122,15 +25151,6 @@
                 ]
             },
             {
-                "url": "electrum02.chainster.org:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "504986115221225502"
-                    }
-                ]
-            },
-            {
                 "url": "electrum03.chainster.org:50002",
                 "protocol": "SSL",
                 "contact": [
@@ -26312,6 +26332,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26322,6 +26346,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -26380,6 +26408,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26390,6 +26422,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -26670,6 +26706,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26680,6 +26720,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/",
@@ -29104,7 +29148,8 @@
             }
         ],
         "token_address_url": "tokentxns?a=",
-        "explorer_block_url": "block/"
+        "explorer_block_url": "block/",
+        "binance_id": "SOL"
     },
     "SOL-PLG20": {
         "coin": "SOL-PLG20",
@@ -29158,7 +29203,8 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             }
         ],
-        "explorer_block_url": "block/"
+        "explorer_block_url": "block/",
+        "binance_id": "SOL"
     },
     "SOLVE-ERC20": {
         "coin": "SOLVE-ERC20",
@@ -31548,6 +31594,10 @@
             },
             {
                 "url": "https://tron.api.pocket.network"
+            },
+            {
+                "url": "https://tron.drpc.org",
+                "ws_url": "wss://tron.drpc.org"
             },
             {
                 "url": "https://tron.rpc.sentio.xyz",
@@ -38376,6 +38426,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -38386,6 +38440,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -39942,6 +40000,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -39952,6 +40014,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -41818,7 +41884,8 @@
                 "url": "https://solana-rpc.publicnode.com"
             }
         ],
-        "explorer_block_url": "block/{BLOCK}"
+        "explorer_block_url": "block/{BLOCK}",
+        "binance_id": "SOL"
     },
     "USDC-SOL": {
         "coin": "USDC-SOL",
