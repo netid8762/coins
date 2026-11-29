@@ -643,7 +643,8 @@
         "1795144963": "offline",
         "1795290265": "online",
         "1795510787": "offline",
-        "1795609230": "online"
+        "1795609230": "online",
+        "1795955536": "offline"
       },
       "bit-e.minethepla.net:50004": {
         "1793027677": "offline",
@@ -655,7 +656,8 @@
         "1794676842": "offline",
         "1794828068": "online",
         "1795014601": "offline",
-        "1795609230": "online"
+        "1795609230": "online",
+        "1795955536": "offline"
       },
       "bit-e.outsidethebox.top:50002": {
         "1793027677": "offline",
@@ -675,7 +677,8 @@
         "1793745165": "offline",
         "1794108604": "online",
         "1794708534": "offline",
-        "1794728688": "online"
+        "1794728688": "online",
+        "1795955536": "offline"
       },
       "bitn-electrumx.wattxchange.app:50011": {
         "1793027677": "online"
@@ -695,7 +698,8 @@
         "1795157629": "online",
         "1795347064": "offline",
         "1795510787": "online",
-        "1795772748": "offline"
+        "1795772748": "offline",
+        "1795955536": "online"
       },
       "bitnet.outsidethebox.top:50004": {
         "1793027677": "offline",
@@ -2585,7 +2589,8 @@
     "all": {},
     "by_server": {
       "https://0xrpc.io/etc": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1795955536": "offline"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -2599,7 +2604,8 @@
         "1793150299": "online"
       },
       "wss://0xrpc.io/etc": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1795955536": "offline"
       }
     }
   },
@@ -2787,6 +2793,15 @@
       },
       "electrumx.nitopool.fr:50004": {
         "1793027677": "offline"
+      },
+      "electrumx.nitopool.online:50001": {
+        "1795955536": "online"
+      },
+      "electrumx.nitopool.online:50002": {
+        "1795955536": "online"
+      },
+      "electrumx.nitopool.online:50004": {
+        "1795955536": "online"
       }
     }
   },
@@ -2835,6 +2850,15 @@
       },
       "electrumx.nitopool.fr:50004": {
         "1793027677": "offline"
+      },
+      "electrumx.nitopool.online:50001": {
+        "1795955536": "online"
+      },
+      "electrumx.nitopool.online:50002": {
+        "1795955536": "online"
+      },
+      "electrumx.nitopool.online:50004": {
+        "1795955536": "online"
       }
     }
   },
@@ -4815,11 +4839,29 @@
       "1793027677": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrs.mewccrypto.com:50002": {
+          "contact": [
+            {
+              "discord": "Meowmancer#2099"
+            }
+          ]
+        },
+        "electrs.mewccrypto.com:50004": {
+          "contact": [
+            {
+              "discord": "Meowmancer#2099"
+            }
+          ]
+        }
+      },
       "electrs.mewccrypto.com:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1795955536": "offline"
       },
       "electrs.mewccrypto.com:50004": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1795955536": "offline"
       },
       "electrs2.mewccrypto.com:50002": {
         "1793027677": "online"
@@ -4930,6 +4972,9 @@
       },
       "electrumx3.monacoin.nl:50001": {
         "1793027677": "offline"
+      },
+      "mona.electrum1.cipig.net:30071": {
+        "1795955536": "offline"
       }
     }
   },
@@ -4953,6 +4998,9 @@
       },
       "electrumx3.monacoin.nl:50001": {
         "1793027677": "offline"
+      },
+      "mona.electrum1.cipig.net:30071": {
+        "1795955536": "offline"
       }
     }
   },
@@ -5542,6 +5590,29 @@
       "1793027677": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrum02.chainster.org:50001": {
+          "contact": [
+            {
+              "discord": "504986115221225502"
+            }
+          ]
+        },
+        "electrum02.chainster.org:50002": {
+          "contact": [
+            {
+              "discord": "504986115221225502"
+            }
+          ]
+        },
+        "electrum02.chainster.org:50003": {
+          "contact": [
+            {
+              "discord": "504986115221225502"
+            }
+          ]
+        }
+      },
       "electrum01.chainster.org:50001": {
         "1793027677": "online"
       },
@@ -5552,13 +5623,16 @@
         "1793027677": "online"
       },
       "electrum02.chainster.org:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1795955536": "offline"
       },
       "electrum02.chainster.org:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1795955536": "offline"
       },
       "electrum02.chainster.org:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1795955536": "offline"
       },
       "electrum03.chainster.org:50001": {
         "1794456786": "online"
@@ -5679,6 +5753,9 @@
       "qtum.electrum1.cipig.net:20050": {
         "1793027677": "online"
       },
+      "qtum.electrum1.cipig.net:20070": {
+        "1795955536": "online"
+      },
       "qtum.electrum1.cipig.net:30050": {
         "1793027677": "online"
       },
@@ -5687,6 +5764,9 @@
       },
       "qtum.electrum2.cipig.net:20050": {
         "1793027677": "online"
+      },
+      "qtum.electrum2.cipig.net:20070": {
+        "1795955536": "online"
       },
       "qtum.electrum2.cipig.net:30050": {
         "1793027677": "online"
@@ -6607,7 +6687,8 @@
         "1795313242": "online",
         "1795548285": "offline",
         "1795609230": "online",
-        "1795772748": "offline"
+        "1795772748": "offline",
+        "1795955536": "online"
       },
       "https://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
@@ -6643,7 +6724,8 @@
         "1795313242": "online",
         "1795548285": "offline",
         "1795609230": "online",
-        "1795772748": "offline"
+        "1795772748": "offline",
+        "1795955536": "online"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
