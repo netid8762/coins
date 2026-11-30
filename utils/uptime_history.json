@@ -3528,7 +3528,8 @@
       },
       "https://hyperliquid.rpc.blxrbdn.com": {
         "1794288677": "online",
-        "1796004192": "offline"
+        "1796004192": "offline",
+        "1796034868": "online"
       },
       "https://rpc.hyperliquid.xyz/evm": {
         "1793027677": "online"
@@ -6478,7 +6479,8 @@
         "1795144963": "offline",
         "1795510787": "online",
         "1795548285": "offline",
-        "1796004192": "online"
+        "1796004192": "online",
+        "1796034868": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -7012,7 +7014,8 @@
         "1795144963": "offline",
         "1795510787": "online",
         "1795548285": "offline",
-        "1796004192": "online"
+        "1796004192": "online",
+        "1796034868": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
