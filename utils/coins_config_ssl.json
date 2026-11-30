@@ -8198,10 +8198,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -8214,7 +8210,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
@@ -9725,10 +9725,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -9741,7 +9737,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
@@ -23952,10 +23952,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -23968,7 +23964,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
@@ -26430,10 +26430,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26446,7 +26442,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
@@ -26506,10 +26506,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26522,7 +26518,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
@@ -26804,10 +26804,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26820,7 +26816,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
@@ -38528,10 +38528,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -38544,7 +38540,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
@@ -40102,10 +40102,6 @@
                 ]
             },
             {
-                "url": "qtum.electrum1.cipig.net:20070",
-                "protocol": "SSL"
-            },
-            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -40118,7 +40114,11 @@
                 ]
             },
             {
-                "url": "qtum.electrum2.cipig.net:20070",
+                "url": "qtumproxy.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
+                "url": "qtumproxy.electrum2.cipig.net:20070",
                 "protocol": "SSL"
             }
         ],
