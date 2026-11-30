@@ -16920,6 +16920,9 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
+                "url": "https://hyperliquid.rpc.blxrbdn.com"
+            },
+            {
                 "url": "https://rpc.hypurrscan.io"
             }
         ],
@@ -41958,8 +41961,8 @@
         "coingecko_id": "solana",
         "livecoinwatch_id": "SOL",
         "explorer_url": "https://explorer.solana.com/",
-        "explorer_tx_url": "tx/{TX}",
-        "explorer_address_url": "address/{ADDRESS}",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
         "supported": [],
         "active": false,
         "is_testnet": false,
@@ -41983,7 +41986,7 @@
                 "url": "https://solana-rpc.publicnode.com"
             }
         ],
-        "explorer_block_url": "block/{BLOCK}",
+        "explorer_block_url": "block/",
         "binance_id": "SOL"
     },
     "USDC-SOL": {
@@ -41994,8 +41997,8 @@
         "coingecko_id": "usd-coin",
         "livecoinwatch_id": "USDC",
         "explorer_url": "https://explorer.solana.com/",
-        "explorer_tx_url": "tx/{TX}",
-        "explorer_address_url": "address/{ADDRESS}",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
         "supported": [],
         "active": false,
         "is_testnet": false,
@@ -42025,6 +42028,6 @@
                 "url": "https://solana-rpc.publicnode.com"
             }
         ],
-        "explorer_block_url": "block/{BLOCK}"
+        "explorer_block_url": "block/"
     }
 }
