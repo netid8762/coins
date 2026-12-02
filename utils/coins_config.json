@@ -4673,8 +4673,27 @@
         },
         "electrum": [
             {
+                "url": "bit-e.minethepla.net:50004",
+                "protocol": "WSS",
+                "disable_cert_verification": true,
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
                 "url": "bit-e.outsidethebox.top:50002",
                 "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
+                "url": "bit-e.outsidethebox.top:50004",
+                "protocol": "WSS",
                 "contact": [
                     {
                         "discord": "def#4726"
@@ -4705,26 +4724,6 @@
                 "contact": [
                     {
                         "discord": "nucash"
-                    }
-                ]
-            },
-            {
-                "url": "bitnet.outsidethebox.top:50002",
-                "protocol": "SSL",
-                "disable_cert_verification": true,
-                "contact": [
-                    {
-                        "discord": "def#4726"
-                    }
-                ]
-            },
-            {
-                "url": "bitnet.outsidethebox.top:50004",
-                "protocol": "WSS",
-                "disable_cert_verification": true,
-                "contact": [
-                    {
-                        "discord": "def#4726"
                     }
                 ]
             }
@@ -6188,6 +6187,18 @@
             {
                 "url": "sv2.satoshi.io:50002",
                 "protocol": "SSL",
+                "contact": [
+                    {
+                        "github": "www-satoshi-io"
+                    },
+                    {
+                        "twitter": "SatoshiSupport"
+                    }
+                ]
+            },
+            {
+                "url": "sv2.satoshi.io:50004",
+                "protocol": "WSS",
                 "contact": [
                     {
                         "github": "www-satoshi-io"
@@ -19963,9 +19974,6 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
-                "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
                 "url": "https://rpc.hypurrscan.io"
             }
         ],
@@ -27009,10 +27017,6 @@
             {
                 "url": "https://moonriver.api.onfinality.io/public",
                 "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
-            },
-            {
-                "url": "https://moonriver.drpc.org",
-                "ws_url": "wss://moonriver.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -37069,10 +37073,6 @@
             },
             {
                 "url": "https://tron.api.pocket.network"
-            },
-            {
-                "url": "https://tron.drpc.org",
-                "ws_url": "wss://tron.drpc.org"
             },
             {
                 "url": "https://tron.rpc.sentio.xyz",
