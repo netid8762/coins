@@ -1465,6 +1465,38 @@
       "1793027677": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrum2.mooo.com:10007": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        },
+        "electrum2.mooo.com:10008": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        },
+        "electrum2.mooo.com:10009": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        }
+      },
       "electrum.blastinvest.com:10007": {
         "1793027677": "online"
       },
@@ -1484,13 +1516,16 @@
         "1793027677": "online"
       },
       "electrum2.mooo.com:10007": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       },
       "electrum2.mooo.com:10008": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       },
       "electrum2.mooo.com:10009": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       }
     }
   },
@@ -3347,7 +3382,8 @@
       },
       "https://moonbeam.drpc.org": {
         "1793615609": "online",
-        "1794728688": "offline"
+        "1794728688": "offline",
+        "1796290717": "online"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1793027677": "online",
@@ -3356,7 +3392,8 @@
       },
       "wss://moonbeam.drpc.org": {
         "1793615609": "online",
-        "1794728688": "offline"
+        "1794728688": "offline",
+        "1796290717": "online"
       }
     }
   },
@@ -3537,7 +3574,8 @@
         "1794288677": "online",
         "1796004192": "offline",
         "1796034868": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796290717": "online"
       },
       "https://rpc.hyperliquid.xyz/evm": {
         "1793027677": "online"
@@ -5209,6 +5247,38 @@
       "1793027677": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrum2.mooo.com:10001": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        },
+        "electrum2.mooo.com:10002": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        },
+        "electrum2.mooo.com:10003": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        }
+      },
       "electrum.blastinvest.com:10001": {
         "1793027677": "online"
       },
@@ -5228,13 +5298,16 @@
         "1793027677": "online"
       },
       "electrum2.mooo.com:10001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       },
       "electrum2.mooo.com:10002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       },
       "electrum2.mooo.com:10003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       }
     }
   },
@@ -5598,21 +5671,24 @@
         "1793243133": "online",
         "1794108604": "offline",
         "1794236917": "online",
-        "1795290265": "offline"
+        "1795290265": "offline",
+        "1796290717": "online"
       },
       "electrum.pepeblocks.com:50002": {
         "1793027677": "offline",
         "1793243133": "online",
         "1794108604": "offline",
         "1794236917": "online",
-        "1795290265": "offline"
+        "1795290265": "offline",
+        "1796290717": "online"
       },
       "electrum.pepeblocks.com:50004": {
         "1793027677": "offline",
         "1793243133": "online",
         "1794108604": "offline",
         "1794236917": "online",
-        "1795290265": "offline"
+        "1795290265": "offline",
+        "1796290717": "online"
       },
       "electrum.pepecoinservice.org:50001": {
         "1794456786": "online"
@@ -5622,6 +5698,61 @@
       },
       "electrum.pepecoinservice.org:50004": {
         "1794456786": "online"
+      }
+    }
+  },
+  "PEPEW": {
+    "all": {
+      "1796290717": "online"
+    },
+    "by_server": {
+      "_metadata": {
+        "electrum.pepepow.net:50004": {
+          "contact": [
+            {
+              "discord": "925046926607515678"
+            }
+          ]
+        },
+        "electrum2.pepepow.net:50004": {
+          "contact": [
+            {
+              "discord": "925046926607515678"
+            }
+          ]
+        },
+        "pepewx3.duckdns.org:50002": {
+          "contact": [
+            {
+              "discord": "1495442044640952366"
+            }
+          ]
+        },
+        "pepewx3.duckdns.org:50004": {
+          "contact": [
+            {
+              "discord": "1495442044640952366"
+            }
+          ]
+        }
+      },
+      "electrum.pepepow.net:50002": {
+        "1796290717": "online"
+      },
+      "electrum.pepepow.net:50004": {
+        "1796290717": "offline"
+      },
+      "electrum2.pepepow.net:50002": {
+        "1796290717": "online"
+      },
+      "electrum2.pepepow.net:50004": {
+        "1796290717": "offline"
+      },
+      "pepewx3.duckdns.org:50002": {
+        "1796290717": "offline"
+      },
+      "pepewx3.duckdns.org:50004": {
+        "1796290717": "offline"
       }
     }
   },
@@ -6572,17 +6703,21 @@
   },
   "TKL": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1796290717": "offline"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796290717": "offline"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1793027677": "offline"
@@ -6594,6 +6729,36 @@
         "1793027677": "offline"
       },
       "_metadata": {
+        "1.eu.tokel.electrum.dexstats.info:10077": {
+          "contact": [
+            {
+              "email": "chmex@dexstats.info"
+            },
+            {
+              "discord": "chmex#0686"
+            }
+          ]
+        },
+        "1.eu.tokel.electrum.dexstats.info:11077": {
+          "contact": [
+            {
+              "email": "chmex@dexstats.info"
+            },
+            {
+              "discord": "chmex#0686"
+            }
+          ]
+        },
+        "1.eu.tokel.electrum.dexstats.info:9077": {
+          "contact": [
+            {
+              "email": "chmex@dexstats.info"
+            },
+            {
+              "discord": "chmex#0686"
+            }
+          ]
+        },
         "2.eu.tokel.electrum.dexstats.info:10077": {
           "contact": [
             {
@@ -6754,7 +6919,8 @@
         "1795609230": "online",
         "1795772748": "offline",
         "1795955536": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796290717": "online"
       },
       "https://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
@@ -6792,7 +6958,8 @@
         "1795609230": "online",
         "1795772748": "offline",
         "1795955536": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796290717": "online"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
