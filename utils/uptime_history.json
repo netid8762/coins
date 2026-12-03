@@ -5740,13 +5740,15 @@
         "1796290717": "online"
       },
       "electrum.pepepow.net:50004": {
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796304942": "online"
       },
       "electrum2.pepepow.net:50002": {
         "1796290717": "online"
       },
       "electrum2.pepepow.net:50004": {
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796304942": "online"
       },
       "pepewx3.duckdns.org:50002": {
         "1796290717": "offline"
