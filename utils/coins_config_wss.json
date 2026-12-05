@@ -28738,10 +28738,6 @@
         "fallback_swap_contract": "TGXVt3xLM4771cZii7uGMyWkhogSiykTUw",
         "nodes": [
             {
-                "url": "https://tron.drpc.org",
-                "ws_url": "wss://tron.drpc.org"
-            },
-            {
                 "url": "https://tron.rpc.sentio.xyz",
                 "ws_url": "wss://tron.rpc.sentio.xyz"
             }
@@ -32428,6 +32424,7 @@
         "pubtype": 60,
         "p2shtype": 85,
         "wiftype": 188,
+        "txfee": 10000,
         "txversion": 4,
         "overwintered": 1,
         "mm2": 1,
