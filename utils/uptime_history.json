@@ -660,7 +660,8 @@
         "1795609230": "online",
         "1795955536": "offline",
         "1796231220": "online",
-        "1796474051": "offline"
+        "1796474051": "offline",
+        "1796477284": "online"
       },
       "bit-e.outsidethebox.top:50002": {
         "1793027677": "offline",
@@ -673,7 +674,8 @@
         "1794822704": "online",
         "1795290265": "offline",
         "1795609230": "online",
-        "1796474051": "offline"
+        "1796474051": "offline",
+        "1796477284": "online"
       },
       "bit-e.outsidethebox.top:50004": {
         "1793027677": "offline",
@@ -4955,13 +4957,15 @@
         "1796474051": "online"
       },
       "electrum1.kittehcoin.ca:50004": {
-        "1796474051": "offline"
+        "1796474051": "offline",
+        "1796477284": "online"
       },
       "electrum2.kittehcoin.ca:50002": {
         "1796474051": "online"
       },
       "electrum2.kittehcoin.ca:50004": {
-        "1796474051": "offline"
+        "1796474051": "offline",
+        "1796477284": "online"
       }
     }
   },
