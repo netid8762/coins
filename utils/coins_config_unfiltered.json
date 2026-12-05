@@ -4673,18 +4673,9 @@
         },
         "electrum": [
             {
-                "url": "bit-e.minethepla.net:50004",
-                "protocol": "WSS",
-                "disable_cert_verification": true,
-                "contact": [
-                    {
-                        "discord": "def#4726"
-                    }
-                ]
-            },
-            {
-                "url": "bit-e.outsidethebox.top:50002",
+                "url": "bit-e.minethepla.net:50002",
                 "protocol": "SSL",
+                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "def#4726"
@@ -4724,6 +4715,16 @@
                 "contact": [
                     {
                         "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "bitnet.outsidethebox.top:50002",
+                "protocol": "SSL",
+                "disable_cert_verification": true,
+                "contact": [
+                    {
+                        "discord": "def#4726"
                     }
                 ]
             }
@@ -7860,6 +7861,33 @@
             "github": "https://github.com/CatcoinCore"
         },
         "electrum": [
+            {
+                "url": "cat-electrum1.tbtechvn.com:50001",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "cat-electrum1.tbtechvn.com:51001",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ]
+            },
+            {
+                "url": "cat-electrum1.tbtechvn.com:52001",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ]
+            },
             {
                 "url": "cat-electrum2.tbtechvn.com:50001",
                 "contact": [
@@ -25682,6 +25710,64 @@
         ],
         "explorer_block_url": "block/"
     },
+    "MEOWS": {
+        "coin": "MEOWS",
+        "type": "UTXO",
+        "name": "KittehCoin",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.kittehcoin.ca/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": true,
+        "sign_message_prefix": "KittehCoin Signed Message:\n",
+        "fname": "KittehCoin",
+        "rpcport": 22565,
+        "pubtype": 45,
+        "p2shtype": 22,
+        "wiftype": 173,
+        "segwit": true,
+        "bech32_hrp": "meows",
+        "txfee": 1000,
+        "dust": 5460,
+        "decimals": 8,
+        "mm2": 1,
+        "required_confirmations": 6,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "links": {
+            "github": "https://github.com/kittehcoin/KittehCoin2.0",
+            "homepage": "https://kittehcoin.ca"
+        },
+        "electrum": [
+            {
+                "url": "electrum1.kittehcoin.ca:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "kittehcoindev@gmail.com"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.kittehcoin.ca:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "kittehcoindev@gmail.com"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "MEWC": {
         "coin": "MEWC",
         "type": "UTXO",
@@ -29564,6 +29650,24 @@
                 "contact": [
                     {
                         "discord": "925046926607515678"
+                    }
+                ]
+            },
+            {
+                "url": "pepewx3.duckdns.org:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "1495442044640952366"
+                    }
+                ]
+            },
+            {
+                "url": "pepewx3.duckdns.org:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "1495442044640952366"
                     }
                 ]
             }
@@ -47604,7 +47708,7 @@
         },
         "derivation_path": "m/44'/5718349'",
         "links": {
-            "github": "https://github.com/wamcoin-Project/wam-coin",
+            "github": "https://github.com/wam-coin/wamcore",
             "homepage": "https://wamcoin.org"
         },
         "electrum": [

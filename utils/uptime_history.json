@@ -644,7 +644,8 @@
         "1795290265": "online",
         "1795510787": "offline",
         "1795609230": "online",
-        "1795955536": "offline"
+        "1795955536": "offline",
+        "1796474051": "online"
       },
       "bit-e.minethepla.net:50004": {
         "1793027677": "offline",
@@ -658,7 +659,8 @@
         "1795014601": "offline",
         "1795609230": "online",
         "1795955536": "offline",
-        "1796231220": "online"
+        "1796231220": "online",
+        "1796474051": "offline"
       },
       "bit-e.outsidethebox.top:50002": {
         "1793027677": "offline",
@@ -670,7 +672,8 @@
         "1794676842": "offline",
         "1794822704": "online",
         "1795290265": "offline",
-        "1795609230": "online"
+        "1795609230": "online",
+        "1796474051": "offline"
       },
       "bit-e.outsidethebox.top:50004": {
         "1793027677": "offline",
@@ -702,7 +705,8 @@
         "1795510787": "online",
         "1795772748": "offline",
         "1795955536": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796474051": "online"
       },
       "bitnet.outsidethebox.top:50004": {
         "1793027677": "offline",
@@ -1294,13 +1298,16 @@
         }
       },
       "cat-electrum1.tbtechvn.com:50001": {
-        "1793027677": "offline"
+        "1793027677": "offline",
+        "1796474051": "online"
       },
       "cat-electrum1.tbtechvn.com:51001": {
-        "1793027677": "offline"
+        "1793027677": "offline",
+        "1796474051": "online"
       },
       "cat-electrum1.tbtechvn.com:52001": {
-        "1793027677": "offline"
+        "1793027677": "offline",
+        "1796474051": "online"
       },
       "cat-electrum2.tbtechvn.com:50001": {
         "1793027677": "online"
@@ -4923,6 +4930,41 @@
       }
     }
   },
+  "MEOWS": {
+    "all": {
+      "1796474051": "online"
+    },
+    "by_server": {
+      "_metadata": {
+        "electrum1.kittehcoin.ca:50004": {
+          "contact": [
+            {
+              "email": "kittehcoindev@gmail.com"
+            }
+          ]
+        },
+        "electrum2.kittehcoin.ca:50004": {
+          "contact": [
+            {
+              "email": "kittehcoindev@gmail.com"
+            }
+          ]
+        }
+      },
+      "electrum1.kittehcoin.ca:50002": {
+        "1796474051": "online"
+      },
+      "electrum1.kittehcoin.ca:50004": {
+        "1796474051": "offline"
+      },
+      "electrum2.kittehcoin.ca:50002": {
+        "1796474051": "online"
+      },
+      "electrum2.kittehcoin.ca:50004": {
+        "1796474051": "offline"
+      }
+    }
+  },
   "MEWC": {
     "all": {
       "1793027677": "online"
@@ -5751,10 +5793,12 @@
         "1796304942": "online"
       },
       "pepewx3.duckdns.org:50002": {
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796474051": "online"
       },
       "pepewx3.duckdns.org:50004": {
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796474051": "online"
       }
     }
   },
