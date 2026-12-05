@@ -3231,7 +3231,8 @@
     },
     "by_server": {
       "electrumx.runonflux.io:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796497157": "offline"
       },
       "electrumx.runonflux.io:50004": {
         "1793027677": "offline"
@@ -3387,7 +3388,8 @@
         "1794360588": "online"
       },
       "https://moonbeam.api.pocket.network": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796497157": "offline"
       },
       "https://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -6970,7 +6972,8 @@
         "1795772748": "offline",
         "1795955536": "online",
         "1796231220": "offline",
-        "1796290717": "online"
+        "1796290717": "online",
+        "1796497157": "offline"
       },
       "https://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
@@ -7009,7 +7012,8 @@
         "1795772748": "offline",
         "1795955536": "online",
         "1796231220": "offline",
-        "1796290717": "online"
+        "1796290717": "online",
+        "1796497157": "offline"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
