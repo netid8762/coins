@@ -3715,16 +3715,6 @@
         },
         "electrum": [
             {
-                "url": "bit-e.minethepla.net:50004",
-                "protocol": "WSS",
-                "disable_cert_verification": true,
-                "contact": [
-                    {
-                        "discord": "def#4726"
-                    }
-                ]
-            },
-            {
                 "url": "bit-e.outsidethebox.top:50004",
                 "protocol": "WSS",
                 "contact": [
@@ -6026,6 +6016,15 @@
             "github": "https://github.com/CatcoinCore"
         },
         "electrum": [
+            {
+                "url": "cat-electrum1.tbtechvn.com:52001",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ]
+            },
             {
                 "url": "cat-electrum2.tbtechvn.com:52001",
                 "protocol": "WSS",
@@ -22763,6 +22762,15 @@
                         "discord": "925046926607515678"
                     }
                 ]
+            },
+            {
+                "url": "pepewx3.duckdns.org:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "1495442044640952366"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -37315,7 +37323,7 @@
         },
         "derivation_path": "m/44'/5718349'",
         "links": {
-            "github": "https://github.com/wamcoin-Project/wam-coin",
+            "github": "https://github.com/wam-coin/wamcore",
             "homepage": "https://wamcoin.org"
         },
         "electrum": [
