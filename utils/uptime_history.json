@@ -6973,7 +6973,8 @@
         "1795955536": "online",
         "1796231220": "offline",
         "1796290717": "online",
-        "1796497157": "offline"
+        "1796497157": "offline",
+        "1796517608": "online"
       },
       "https://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
@@ -7013,7 +7014,8 @@
         "1795955536": "online",
         "1796231220": "offline",
         "1796290717": "online",
-        "1796497157": "offline"
+        "1796497157": "offline",
+        "1796517608": "online"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
