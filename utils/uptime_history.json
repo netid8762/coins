@@ -721,7 +721,8 @@
         "1795290265": "online",
         "1795510787": "offline",
         "1796004192": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796660117": "online"
       }
     }
   },
@@ -1446,26 +1447,95 @@
   },
   "CHIPS": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1796660117": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "chips.electrum1.cipig.net:10012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum1.cipig.net:20012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum1.cipig.net:30012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum2.cipig.net:10012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum2.cipig.net:20012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum2.cipig.net:30012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        }
+      },
       "chips.electrum1.cipig.net:10012": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "chips.electrum1.cipig.net:20012": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "chips.electrum1.cipig.net:30012": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "chips.electrum2.cipig.net:10012": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "chips.electrum2.cipig.net:20012": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "chips.electrum2.cipig.net:30012": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       }
     }
   },
@@ -1526,15 +1596,18 @@
       },
       "electrum2.mooo.com:10007": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796660117": "online"
       },
       "electrum2.mooo.com:10008": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796660117": "online"
       },
       "electrum2.mooo.com:10009": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796660117": "online"
       }
     }
   },
@@ -3389,7 +3462,8 @@
       },
       "https://moonbeam.api.pocket.network": {
         "1793027677": "online",
-        "1796497157": "offline"
+        "1796497157": "offline",
+        "1796660117": "online"
       },
       "https://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -3586,7 +3660,8 @@
         "1796004192": "offline",
         "1796034868": "online",
         "1796231220": "offline",
-        "1796290717": "online"
+        "1796290717": "online",
+        "1796660117": "offline"
       },
       "https://rpc.hyperliquid.xyz/evm": {
         "1793027677": "online"
@@ -5347,15 +5422,18 @@
       },
       "electrum2.mooo.com:10001": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796660117": "online"
       },
       "electrum2.mooo.com:10002": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796660117": "online"
       },
       "electrum2.mooo.com:10003": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796660117": "online"
       }
     }
   },
@@ -8312,51 +8390,189 @@
   },
   "vARRR": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1796660117": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "varrr.electrum1.cipig.net:10009": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "varrr.electrum1.cipig.net:20009": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "varrr.electrum1.cipig.net:30009": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "varrr.electrum2.cipig.net:10009": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "varrr.electrum2.cipig.net:20009": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "varrr.electrum2.cipig.net:30009": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        }
+      },
       "varrr.electrum1.cipig.net:10009": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "varrr.electrum1.cipig.net:20009": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "varrr.electrum1.cipig.net:30009": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "varrr.electrum2.cipig.net:10009": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "varrr.electrum2.cipig.net:20009": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "varrr.electrum2.cipig.net:30009": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       }
     }
   },
   "vDEX": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1796660117": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "vdex.electrum1.cipig.net:10010": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vdex.electrum1.cipig.net:20010": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vdex.electrum1.cipig.net:30010": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vdex.electrum2.cipig.net:10010": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vdex.electrum2.cipig.net:20010": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vdex.electrum2.cipig.net:30010": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        }
+      },
       "vdex.electrum1.cipig.net:10010": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "vdex.electrum1.cipig.net:20010": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "vdex.electrum1.cipig.net:30010": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "vdex.electrum2.cipig.net:10010": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "vdex.electrum2.cipig.net:20010": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       },
       "vdex.electrum2.cipig.net:30010": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796660117": "offline"
       }
     }
   }
