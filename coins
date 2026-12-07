@@ -11440,17 +11440,6 @@
     }
   },
   {
-    "coin": "SCZEN",
-    "fname": "Siacoin Zen Testnet",
-    "mm2": 1,
-    "required_confirmations": 1,
-    "avg_blocktime": 600,
-    "is_testnet": true,
-    "protocol": {
-      "type": "SIA"
-    }
-  },
-  {
     "coin": "SCRT-BEP20",
     "name": "scrt_bep20",
     "fname": "Secret",
