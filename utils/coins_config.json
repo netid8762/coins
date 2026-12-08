@@ -2278,6 +2278,9 @@
             },
             {
                 "url": "https://avalanche.rpc.sentio.xyz"
+            },
+            {
+                "url": "https://avax.api.pocket.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -27195,8 +27198,12 @@
         },
         "swap_contract_address": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
-        "nodes": [],
-        "delisted": true,
+        "nodes": [
+            {
+                "url": "https://rpc.api.moonriver.moonbeam.network",
+                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
+            }
+        ],
         "explorer_block_url": "block/",
         "binance_id": "MOVR"
     },
