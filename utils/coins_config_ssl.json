@@ -205,7 +205,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -624,7 +630,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -2881,7 +2893,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -3322,7 +3340,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -7557,7 +7581,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -7885,7 +7915,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -8037,7 +8073,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -8371,7 +8413,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -10045,7 +10093,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -11249,7 +11303,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -11413,6 +11473,9 @@
         "nodes": [
             {
                 "url": "https://etc.etcdesktop.com"
+            },
+            {
+                "url": "https://rpc.classix.dev"
             },
             {
                 "url": "https://rpc.etcmc.xyz"
@@ -11796,7 +11859,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -16274,7 +16343,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -16873,6 +16948,9 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://hyperliquid.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc.hypurrscan.io"
@@ -18343,7 +18421,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -19978,7 +20062,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -20961,7 +21051,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -22278,7 +22374,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -23456,7 +23558,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -26297,7 +26405,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -26827,7 +26941,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -29191,7 +29311,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -30111,7 +30237,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -32248,7 +32380,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -32893,7 +33031,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -33435,7 +33579,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -34835,7 +34985,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -35407,6 +35563,128 @@
             }
         ],
         "token_address_url": "tokentxns?a=",
+        "explorer_block_url": "block/"
+    },
+    "vARRR": {
+        "coin": "vARRR",
+        "type": "Smart Chain",
+        "name": "vARRR",
+        "coinpaprika_id": "arrr-pirate",
+        "coingecko_id": "pirate-chain",
+        "livecoinwatch_id": "ARRR",
+        "explorer_url": "https://varrrexplorer.piratechain.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Komodo Signed Message:\n",
+        "asset": "vARRR",
+        "fname": "vARRR",
+        "is_privacy_coin": true,
+        "rpcport": 20778,
+        "pubtype": 60,
+        "p2shtype": 85,
+        "wiftype": 188,
+        "txversion": 4,
+        "overwintered": 1,
+        "mm2": 1,
+        "required_confirmations": 6,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/141'",
+        "trezor_coin": "Komodo",
+        "electrum": [
+            {
+                "url": "varrr.electrum1.cipig.net:20009",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "varrr.electrum2.cipig.net:20009",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "vDEX": {
+        "coin": "vDEX",
+        "type": "Smart Chain",
+        "name": "vDEX",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.vdex.to/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Komodo Signed Message:\n",
+        "asset": "vDEX",
+        "fname": "vDEX",
+        "is_privacy_coin": true,
+        "rpcport": 21778,
+        "pubtype": 60,
+        "p2shtype": 85,
+        "wiftype": 188,
+        "txversion": 4,
+        "overwintered": 1,
+        "mm2": 1,
+        "required_confirmations": 6,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/141'",
+        "trezor_coin": "Komodo",
+        "electrum": [
+            {
+                "url": "vdex.electrum1.cipig.net:20010",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vdex.electrum2.cipig.net:20010",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "VAL": {
@@ -38809,7 +39087,13 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://321.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://kcc-rpc.com"
+            },
+            {
+                "url": "https://kcs-mainnet.gateway.tatum.io"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
