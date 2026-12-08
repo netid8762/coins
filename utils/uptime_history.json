@@ -5343,7 +5343,8 @@
     "by_server": {
       "https://moonriver.api.onfinality.io/public": {
         "1793027677": "online",
-        "1796701080": "offline"
+        "1796701080": "offline",
+        "1796704163": "online"
       },
       "https://moonriver.drpc.org": {
         "1793027677": "online",
@@ -5356,7 +5357,8 @@
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1793027677": "online",
-        "1796701080": "offline"
+        "1796701080": "offline",
+        "1796704163": "online"
       },
       "wss://moonriver.drpc.org": {
         "1793027677": "online",
@@ -7214,7 +7216,8 @@
         "1796231220": "offline",
         "1796290717": "online",
         "1796497157": "offline",
-        "1796517608": "online"
+        "1796517608": "online",
+        "1796704163": "offline"
       },
       "https://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
@@ -7255,7 +7258,8 @@
         "1796231220": "offline",
         "1796290717": "online",
         "1796497157": "offline",
-        "1796517608": "online"
+        "1796517608": "online",
+        "1796704163": "offline"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793027677": "offline",
@@ -8327,6 +8331,9 @@
       },
       "la.ask.systems:52140": {
         "1793027677": "online"
+      },
+      "xrg-ful.googol.cash:52138": {
+        "1796704163": "online"
       },
       "xrg_ful.googol.cash:52138": {
         "1793027677": "online"
