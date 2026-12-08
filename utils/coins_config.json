@@ -2278,9 +2278,6 @@
             },
             {
                 "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
-                "url": "https://avax.api.pocket.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -6411,6 +6408,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "electrum.coinfroggy.com:50002",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/",
@@ -6542,6 +6543,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "electrum.coinfroggy.com:50002",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/",
@@ -24455,6 +24460,14 @@
         },
         "electrum": [
             {
+                "url": "electrum-ltc.petrkr.net:60002",
+                "protocol": "SSL"
+            },
+            {
+                "url": "litecoin.stackwallet.com:20063",
+                "protocol": "SSL"
+            },
+            {
                 "url": "ltc.electrum1.cipig.net:10063",
                 "contact": [
                     {
@@ -24573,6 +24586,14 @@
             "homepage": "https://litecoin.org"
         },
         "electrum": [
+            {
+                "url": "electrum-ltc.petrkr.net:60002",
+                "protocol": "SSL"
+            },
+            {
+                "url": "litecoin.stackwallet.com:20063",
+                "protocol": "SSL"
+            },
             {
                 "url": "ltc.electrum1.cipig.net:10063",
                 "contact": [
@@ -27174,12 +27195,8 @@
         },
         "swap_contract_address": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
-        "nodes": [
-            {
-                "url": "https://moonriver.api.onfinality.io/public",
-                "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
-            }
-        ],
+        "nodes": [],
+        "delisted": true,
         "explorer_block_url": "block/",
         "binance_id": "MOVR"
     },
@@ -37060,8 +37077,44 @@
         },
         "derivation_path": "m/44'/141'",
         "trezor_coin": "Komodo",
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "1.eu.tokel.electrum.dexstats.info:10077",
+                "contact": [
+                    {
+                        "email": "chmex@dexstats.info"
+                    },
+                    {
+                        "discord": "chmex#0686"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "1.eu.tokel.electrum.dexstats.info:11077",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "chmex@dexstats.info"
+                    },
+                    {
+                        "discord": "chmex#0686"
+                    }
+                ]
+            },
+            {
+                "url": "1.eu.tokel.electrum.dexstats.info:9077",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "chmex@dexstats.info"
+                    },
+                    {
+                        "discord": "chmex#0686"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "TON-ERC20": {

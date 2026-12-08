@@ -225,7 +225,8 @@
         "1793027677": "online"
       },
       "https://avax.api.pocket.network": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796701080": "offline"
       },
       "wss://avalanche-c-chain-rpc.publicnode.com": {
         "1793027677": "online"
@@ -982,6 +983,9 @@
       },
       "btc.electrum2.cipig.net:30000": {
         "1793027677": "online"
+      },
+      "electrum.coinfroggy.com:50002": {
+        "1796701080": "online"
       }
     }
   },
@@ -1026,6 +1030,9 @@
       },
       "btc.electrum2.cipig.net:30000": {
         "1793027677": "online"
+      },
+      "electrum.coinfroggy.com:50002": {
+        "1796701080": "online"
       }
     }
   },
@@ -4830,6 +4837,12 @@
         "1795418977": "online",
         "1795609230": "offline"
       },
+      "electrum-ltc.petrkr.net:60002": {
+        "1796701080": "online"
+      },
+      "litecoin.stackwallet.com:20063": {
+        "1796701080": "online"
+      },
       "ltc.electrum1.cipig.net:10063": {
         "1793027677": "online"
       },
@@ -4866,6 +4879,12 @@
         "1795014601": "offline",
         "1795418977": "online",
         "1795609230": "offline"
+      },
+      "electrum-ltc.petrkr.net:60002": {
+        "1796701080": "online"
+      },
+      "litecoin.stackwallet.com:20063": {
+        "1796701080": "online"
       },
       "ltc.electrum1.cipig.net:10063": {
         "1793027677": "online"
@@ -5322,7 +5341,8 @@
     "all": {},
     "by_server": {
       "https://moonriver.api.onfinality.io/public": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796701080": "offline"
       },
       "https://moonriver.drpc.org": {
         "1793027677": "online",
@@ -5331,7 +5351,8 @@
         "1796231220": "offline"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796701080": "offline"
       },
       "wss://moonriver.drpc.org": {
         "1793027677": "online",
@@ -6964,20 +6985,24 @@
   "TKL": {
     "all": {
       "1793027677": "online",
-      "1796290717": "offline"
+      "1796290717": "offline",
+      "1796701080": "online"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796701080": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796701080": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1793027677": "online",
-        "1796290717": "offline"
+        "1796290717": "offline",
+        "1796701080": "online"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1793027677": "offline"
