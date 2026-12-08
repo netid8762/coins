@@ -226,7 +226,8 @@
       },
       "https://avax.api.pocket.network": {
         "1793027677": "online",
-        "1796701080": "offline"
+        "1796701080": "offline",
+        "1796701826": "online"
       },
       "wss://avalanche-c-chain-rpc.publicnode.com": {
         "1793027677": "online"
@@ -5350,6 +5351,9 @@
         "1794360588": "online",
         "1796231220": "offline"
       },
+      "https://rpc.api.moonriver.moonbeam.network": {
+        "1796701826": "online"
+      },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1793027677": "online",
         "1796701080": "offline"
@@ -5359,6 +5363,9 @@
         "1794290556": "offline",
         "1794360588": "online",
         "1796231220": "offline"
+      },
+      "wss://wss.api.moonriver.moonbeam.network": {
+        "1796701826": "online"
       }
     }
   },
