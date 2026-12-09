@@ -6919,7 +6919,8 @@
         "1796004192": "online",
         "1796034868": "offline",
         "1796058728": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796776759": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -7176,6 +7177,9 @@
     "by_server": {
       "https://api.trongrid.io": {
         "1793027677": "online"
+      },
+      "https://tron-mainnet.gateway.tatum.io": {
+        "1796776759": "online"
       },
       "https://tron-rpc.publicnode.com": {
         "1793027677": "online"
@@ -7522,7 +7526,8 @@
         "1796004192": "online",
         "1796034868": "offline",
         "1796058728": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796776759": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"

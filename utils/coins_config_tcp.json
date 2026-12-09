@@ -31989,14 +31989,10 @@
                 "url": "https://api.trongrid.io"
             },
             {
+                "url": "https://tron-mainnet.gateway.tatum.io"
+            },
+            {
                 "url": "https://tron-rpc.publicnode.com"
-            },
-            {
-                "url": "https://tron.api.pocket.network"
-            },
-            {
-                "url": "https://tron.rpc.sentio.xyz",
-                "ws_url": "wss://tron.rpc.sentio.xyz"
             }
         ],
         "explorer_block_url": "#/block/",
@@ -32037,18 +32033,10 @@
                 "url": "https://api.trongrid.io"
             },
             {
+                "url": "https://tron-mainnet.gateway.tatum.io"
+            },
+            {
                 "url": "https://tron-rpc.publicnode.com"
-            },
-            {
-                "url": "https://tron.api.pocket.network"
-            },
-            {
-                "url": "https://tron.drpc.org",
-                "ws_url": "wss://tron.drpc.org"
-            },
-            {
-                "url": "https://tron.rpc.sentio.xyz",
-                "ws_url": "wss://tron.rpc.sentio.xyz"
             }
         ],
         "explorer_block_url": "#/block/"
