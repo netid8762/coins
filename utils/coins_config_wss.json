@@ -5935,7 +5935,7 @@
         "name": "Cascoin",
         "coinpaprika_id": "cas-cascoin",
         "coingecko_id": "",
-        "livecoinwatch_id": "",
+        "livecoinwatch_id": "____CAS",
         "explorer_url": "https://casplorer.com/",
         "explorer_tx_url": "tx/",
         "explorer_address_url": "address/",
@@ -20814,10 +20814,6 @@
             {
                 "url": "https://moonbeam.api.onfinality.io/public",
                 "ws_url": "wss://moonbeam.api.onfinality.io/public-ws"
-            },
-            {
-                "url": "https://moonbeam.drpc.org",
-                "ws_url": "wss://moonbeam.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
