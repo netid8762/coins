@@ -48,8 +48,8 @@
         ]
     },
     {
-        "name": "seed-rincoin",
-        "host": "peer1.rincoin.online",
+        "name": "seed-reloaded-1",
+        "host": "seed1.reloaded.com.de",
         "type": "domain",
         "wss": true,
         "netid": 8762,
