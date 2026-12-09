@@ -4,6 +4,9 @@
       "url": "https://api.trongrid.io"
     },
     {
+      "url": "https://tron-mainnet.gateway.tatum.io"
+    },
+    {
       "url": "https://tron-rpc.publicnode.com"
     }
   ]
