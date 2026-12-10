@@ -18,6 +18,7 @@
   {
     "url": "electrumx.javerity.com:5886",
     "protocol": "SSL",
+    "disable_cert_verification": true,
     "ws_url": "electrumx.javerity.com:5887",
     "contact": [
         {
