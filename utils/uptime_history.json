@@ -146,7 +146,8 @@
         "1793027677": "online"
       },
       "https://rpc.cosmos.directory/cosmoshub": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1796892481": "offline"
       },
       "wss://cosmos-rpc.publicnode.com/websocket": {
         "1793027677": "online"
@@ -1480,7 +1481,8 @@
   "CHIPS": {
     "all": {
       "1793027677": "online",
-      "1796660117": "offline"
+      "1796660117": "offline",
+      "1796892481": "online"
     },
     "by_server": {
       "_metadata": {
@@ -1547,27 +1549,33 @@
       },
       "chips.electrum1.cipig.net:10012": {
         "1793027677": "online",
-        "1796660117": "offline"
+        "1796660117": "offline",
+        "1796892481": "online"
       },
       "chips.electrum1.cipig.net:20012": {
         "1793027677": "online",
-        "1796660117": "offline"
+        "1796660117": "offline",
+        "1796892481": "online"
       },
       "chips.electrum1.cipig.net:30012": {
         "1793027677": "online",
-        "1796660117": "offline"
+        "1796660117": "offline",
+        "1796892481": "online"
       },
       "chips.electrum2.cipig.net:10012": {
         "1793027677": "online",
-        "1796660117": "offline"
+        "1796660117": "offline",
+        "1796892481": "online"
       },
       "chips.electrum2.cipig.net:20012": {
         "1793027677": "online",
-        "1796660117": "offline"
+        "1796660117": "offline",
+        "1796892481": "online"
       },
       "chips.electrum2.cipig.net:30012": {
         "1793027677": "online",
-        "1796660117": "offline"
+        "1796660117": "offline",
+        "1796892481": "online"
       }
     }
   },
@@ -5356,7 +5364,8 @@
         "1793027677": "online",
         "1794290556": "offline",
         "1794360588": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796892481": "online"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796701826": "online",
@@ -5372,7 +5381,8 @@
         "1793027677": "online",
         "1794290556": "offline",
         "1794360588": "online",
-        "1796231220": "offline"
+        "1796231220": "offline",
+        "1796892481": "online"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796701826": "online",

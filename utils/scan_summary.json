@@ -4,7 +4,6 @@
         "BOLI",
         "BTGS",
         "BTGS-segwit",
-        "CHIPS",
         "CLAM",
         "CLC",
         "CRNC",
@@ -115,9 +114,9 @@
         "electrum.junkiewally.xyz:50004": 44,
         "electrum.junkiewally.xyz:50005": 44,
         "electrum3.kiirocoin.org:50004": 44,
-        "electrum.kmdclassic.com:50001": 38,
-        "electrum.kmdclassic.com:50002": 38,
-        "electrum.kmdclassic.com:50004": 38,
+        "electrum.kmdclassic.com:50001": 39,
+        "electrum.kmdclassic.com:50002": 39,
+        "electrum.kmdclassic.com:50004": 39,
         "electrum01.lc2.online:50001": 44,
         "electrum01.lc2.online:50002": 44,
         "electrum01.lc2.online:50004": 44,
@@ -180,6 +179,7 @@
         "xvc-ex-seven.ewmci.online:50003": 44,
         "zet-ex-three.ewmci.online:50011": 44,
         "zet-ex-three.ewmci.online:50012": 44,
-        "zet-ex-three.ewmci.online:50013": 44
+        "zet-ex-three.ewmci.online:50013": 44,
+        "wss://plasma.api.onfinality.io/public-ws": 30
     }
 }
