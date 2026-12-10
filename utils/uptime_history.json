@@ -3377,7 +3377,8 @@
   },
   "FLUX": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1796845725": "offline"
     },
     "by_server": {
       "electrumx.runonflux.io:50001": {
@@ -3390,7 +3391,8 @@
       "electrumx2.runonflux.io:50001": {
         "1793027677": "online",
         "1793745165": "offline",
-        "1794708534": "online"
+        "1794708534": "online",
+        "1796845725": "offline"
       },
       "electrumx2.runonflux.io:50004": {
         "1793027677": "offline"
@@ -3546,7 +3548,8 @@
         "1793615609": "online",
         "1794728688": "offline",
         "1796290717": "online",
-        "1796797302": "offline"
+        "1796797302": "offline",
+        "1796845725": "online"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1793027677": "online",
@@ -3557,7 +3560,8 @@
         "1793615609": "online",
         "1794728688": "offline",
         "1796290717": "online",
-        "1796797302": "offline"
+        "1796797302": "offline",
+        "1796845725": "online"
       }
     }
   },
@@ -5355,7 +5359,8 @@
         "1796231220": "offline"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
-        "1796701826": "online"
+        "1796701826": "online",
+        "1796845725": "offline"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1793027677": "online",
@@ -5369,7 +5374,8 @@
         "1796231220": "offline"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
-        "1796701826": "online"
+        "1796701826": "online",
+        "1796845725": "offline"
       }
     }
   },
