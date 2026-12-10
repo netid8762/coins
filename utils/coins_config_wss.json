@@ -590,8 +590,7 @@
             },
             {
                 "url": "elec-seeder-two.artbytecoin.org:50013",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -2007,7 +2006,6 @@
             {
                 "url": "electrum-ca.avn.network:50003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "contact@avn.network"
@@ -2017,7 +2015,6 @@
             {
                 "url": "electrum-eu.avn.network:50003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "contact@avn.network"
@@ -3011,7 +3008,6 @@
             {
                 "url": "bitcoinii.ddns.net:50010",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1391871602127540236"
@@ -3021,7 +3017,6 @@
             {
                 "url": "infra1.bitcoin-ii.org:50010",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1391871602127540236"
@@ -3075,7 +3070,6 @@
             {
                 "url": "bitcoinii.ddns.net:50010",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1391871602127540236"
@@ -3085,7 +3079,6 @@
             {
                 "url": "infra1.bitcoin-ii.org:50010",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1391871602127540236"
@@ -5117,6 +5110,7 @@
             {
                 "url": "electrum2.btcz.rocks:50004",
                 "protocol": "WSS",
+                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "517255090633965586"
@@ -5221,7 +5215,6 @@
             {
                 "url": "electrumx.bitwebcore.net:20003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "mraksoll@gmail.com"
@@ -5237,7 +5230,6 @@
             {
                 "url": "electrumx1.bitwebcore.net:20003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "mraksoll@gmail.com"
@@ -5253,7 +5245,6 @@
             {
                 "url": "electrumx2.bitwebcore.net:20003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "mraksoll@gmail.com"
@@ -5312,7 +5303,6 @@
             {
                 "url": "electrumx.bitwebcore.net:20003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "mraksoll@gmail.com"
@@ -5328,7 +5318,6 @@
             {
                 "url": "electrumx1.bitwebcore.net:20003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "mraksoll@gmail.com"
@@ -5344,7 +5333,6 @@
             {
                 "url": "electrumx2.bitwebcore.net:20003",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "mraksoll@gmail.com"
@@ -8693,7 +8681,6 @@
             {
                 "url": "elecx1.dingocoin.com:3341",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "115619332448321541"
@@ -9317,8 +9304,7 @@
         "electrum": [
             {
                 "url": "dogec-one.ewm-cx.com:50008",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block/"
@@ -9467,7 +9453,6 @@
             {
                 "url": "itchy-jellyfish-89.doi.works:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "github": "https://github.com/doichain/electrum-doi/issues",
@@ -9536,13 +9521,11 @@
         "electrum": [
             {
                 "url": "electrum1.egulden.org:50004",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             },
             {
                 "url": "electrum3.egulden.org:50004",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -12194,7 +12177,6 @@
             {
                 "url": "electrum.myfloki.com:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "electrum@myfloki.com"
@@ -12248,7 +12230,6 @@
             {
                 "url": "electrum.myfloki.com:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "electrum@myfloki.com"
@@ -14260,7 +14241,6 @@
             {
                 "url": "electrum.maxpuig.com:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "orpheas#1503"
@@ -14270,7 +14250,6 @@
             {
                 "url": "electrum.niftybakes.com:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "405566674448810005"
@@ -20766,6 +20745,10 @@
             {
                 "url": "https://moonriver.api.onfinality.io/public",
                 "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://rpc.api.moonriver.moonbeam.network",
+                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -23945,7 +23928,6 @@
             {
                 "url": "electrum-server2.trumpow.meme:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": [
@@ -26002,8 +25984,7 @@
             },
             {
                 "url": "electrumx2.radiant4people.com:50022",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block/"
@@ -32428,6 +32409,7 @@
             {
                 "url": "electrumx.javerity.com:5887",
                 "protocol": "WSS",
+                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "cruelnovo#4936"
@@ -32482,6 +32464,7 @@
             {
                 "url": "electrumx.javerity.com:5887",
                 "protocol": "WSS",
+                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "cruelnovo#4936"
@@ -34621,13 +34604,11 @@
         "electrum": [
             {
                 "url": "electrumx1.vanillacash.info:50013",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             },
             {
                 "url": "electrumx2.vanillacash.info:50013",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block.dws?"

@@ -5360,7 +5360,8 @@
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796701826": "online",
-        "1796845725": "offline"
+        "1796845725": "offline",
+        "1796870018": "online"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1793027677": "online",
@@ -5375,7 +5376,8 @@
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796701826": "online",
-        "1796845725": "offline"
+        "1796845725": "offline",
+        "1796870018": "online"
       }
     }
   },
