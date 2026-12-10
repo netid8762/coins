@@ -1830,6 +1830,9 @@
             {
                 "url": "https://cosmos-rpc.publicnode.com",
                 "ws_url": "wss://cosmos-rpc.publicnode.com/websocket"
+            },
+            {
+                "url": "https://rpc.cosmos.directory/cosmoshub"
             }
         ],
         "explorer_block_url": "block/",
@@ -5588,7 +5591,6 @@
         "segwit": true,
         "bech32_hrp": "bc",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 1,
         "avg_blocktime": 600,
@@ -5667,7 +5669,6 @@
         },
         "orderbook_ticker": "BTC",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 1,
         "avg_blocktime": 600,

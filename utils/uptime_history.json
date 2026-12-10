@@ -147,7 +147,8 @@
       },
       "https://rpc.cosmos.directory/cosmoshub": {
         "1793027677": "online",
-        "1796892481": "offline"
+        "1796892481": "offline",
+        "1796895356": "online"
       },
       "wss://cosmos-rpc.publicnode.com/websocket": {
         "1793027677": "online"
