@@ -3,7 +3,6 @@
     "url": "elecx1.dingocoin.com:3342",
     "ws_url": "elecx1.dingocoin.com:3341",
     "protocol": "SSL",
-    "disable_cert_verification": true,
     "contact": [
       { "discord": "115619332448321541" }
     ]

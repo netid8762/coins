@@ -19,7 +19,6 @@
     "url": "electrum-server2.trumpow.meme:50002",
     "ws_url": "electrum-server2.trumpow.meme:50004",
     "protocol": "SSL",
-    "disable_cert_verification": true,
     "contact": [
       { "discord": ["1157581316175437884", "1100673536743460894", "1209163889489616998"] }
     ]

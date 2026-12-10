@@ -2,7 +2,6 @@
     {
         "url": "electrum1.egulden.org:50002",
         "protocol": "SSL",
-        "disable_cert_verification": true,
         "ws_url": "electrum1.egulden.org:50004"
     },
     {
@@ -14,7 +13,6 @@
     {
         "url": "electrum3.egulden.org:50002",
         "protocol": "SSL",
-        "disable_cert_verification": true,
         "ws_url": "electrum3.egulden.org:50004"
     },
     {

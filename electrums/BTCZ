@@ -13,6 +13,7 @@
     {
         "url": "electrum2.btcz.rocks:50002",
         "protocol": "SSL",
+        "disable_cert_verification": true,
         "contact": [
             {
                 "discord": "517255090633965586"

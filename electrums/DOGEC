@@ -2,7 +2,6 @@
     {
         "url": "dogec-one.ewm-cx.com:50007",
         "protocol": "SSL",
-        "disable_cert_verification": true,
         "ws_url": "dogec-one.ewm-cx.com:50008"
     }
 ]
