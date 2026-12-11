@@ -844,8 +844,17 @@
       "https://bsc-rpc.publicnode.com": {
         "1793027677": "online"
       },
+      "https://bsc.blockrazor.xyz": {
+        "1797011802": "online"
+      },
+      "https://bsc.rpc.blxrbdn.com": {
+        "1797011802": "online"
+      },
       "https://bsc1.cipig.net:18655": {
         "1793027677": "online"
+      },
+      "https://rpc-bsc.48.club": {
+        "1797011802": "online"
       },
       "wss://bnb.electrum1.cipig.net:38655": {
         "1796913805": "online"
@@ -913,6 +922,18 @@
       "1795968753": "online"
     },
     "by_server": {
+      "_metadata": {
+        "neptune.api.sv:50001": {
+          "contact": [
+            {
+              "github": "www-satoshi-io"
+            },
+            {
+              "twitter": "SatoshiSupport"
+            }
+          ]
+        }
+      },
       "electrum.api.sv:50001": {
         "1795968753": "online"
       },
@@ -920,7 +941,8 @@
         "1795968753": "online"
       },
       "neptune.api.sv:50001": {
-        "1795968753": "online"
+        "1795968753": "online",
+        "1797011802": "offline"
       },
       "sv.electrumr.sv:50001": {
         "1795968753": "online"
@@ -1716,7 +1738,8 @@
   },
   "CLC": {
     "all": {
-      "1793027677": "offline"
+      "1793027677": "offline",
+      "1797011802": "online"
     },
     "by_server": {
       "_metadata": {
@@ -1752,10 +1775,12 @@
         }
       },
       "v2.cryptocollider.com:10001": {
-        "1793027677": "offline"
+        "1793027677": "offline",
+        "1797011802": "online"
       },
       "v2.cryptocollider.com:5001": {
-        "1793027677": "offline"
+        "1793027677": "offline",
+        "1797011802": "online"
       },
       "v2.cryptocollider.com:8443": {
         "1793027677": "offline"
@@ -5884,7 +5909,8 @@
       },
       "https://rpc.cosmos.directory/osmosis": {
         "1793027677": "online",
-        "1796956636": "offline"
+        "1796956636": "offline",
+        "1797011802": "online"
       },
       "https://rpc.osmosis.zone": {
         "1793027677": "online"
