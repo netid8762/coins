@@ -48375,10 +48375,6 @@
             {
                 "url": "electrum.tarcoin.org:50004",
                 "protocol": "WSS"
-            },
-            {
-                "url": "node1.electrum.tarcoin.org:50002",
-                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -48431,10 +48427,6 @@
             {
                 "url": "electrum.tarcoin.org:50004",
                 "protocol": "WSS"
-            },
-            {
-                "url": "node1.electrum.tarcoin.org:50002",
-                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
