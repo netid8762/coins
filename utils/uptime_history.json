@@ -2045,6 +2045,9 @@
       },
       "dash.electrum2.cipig.net:30061": {
         "1793027677": "online"
+      },
+      "dash.stackwallet.com:60002": {
+        "1797037143": "online"
       }
     }
   },
@@ -2611,6 +2614,9 @@
       },
       "doge.electrum2.cipig.net:30060": {
         "1793027677": "online"
+      },
+      "dogecoin.stackwallet.com:50022": {
+        "1797037143": "online"
       }
     }
   },
@@ -5432,7 +5438,8 @@
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796701826": "online",
         "1796845725": "offline",
-        "1796870018": "online"
+        "1796870018": "online",
+        "1797037143": "offline"
       }
     }
   },
