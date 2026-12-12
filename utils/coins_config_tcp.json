@@ -9023,6 +9023,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "dash.stackwallet.com:60002",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/",
@@ -10256,6 +10260,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "dogecoin.stackwallet.com:50022",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/",
