@@ -3422,6 +3422,9 @@
       "https://flare.rpc.thirdweb.com": {
         "1793027677": "online"
       },
+      "https://rpc.ankr.com/flare": {
+        "1797199588": "online"
+      },
       "https://rpc.au.cc/flare": {
         "1793027677": "online",
         "1794896383": "offline",
@@ -3612,7 +3615,8 @@
         "1794728688": "offline",
         "1796290717": "online",
         "1796797302": "offline",
-        "1796845725": "online"
+        "1796845725": "online",
+        "1797199588": "offline"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1793027677": "online",
@@ -3624,7 +3628,8 @@
         "1794728688": "offline",
         "1796290717": "online",
         "1796797302": "offline",
-        "1796845725": "online"
+        "1796845725": "online",
+        "1797199588": "offline"
       }
     }
   },
@@ -7686,6 +7691,9 @@
       },
       "https://flare.rpc.thirdweb.com": {
         "1793027677": "online"
+      },
+      "https://rpc.ankr.com/flare": {
+        "1797199588": "online"
       },
       "https://rpc.au.cc/flare": {
         "1793027677": "online",
