@@ -103,14 +103,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -212,10 +213,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -428,7 +429,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -538,14 +540,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -652,10 +655,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -825,14 +828,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -887,14 +891,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1064,14 +1069,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1240,7 +1246,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -1349,14 +1356,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1526,7 +1534,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -1580,14 +1589,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1900,14 +1910,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2050,14 +2061,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2404,14 +2416,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2792,14 +2805,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2909,14 +2923,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2972,7 +2987,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -3075,14 +3091,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3189,10 +3206,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -3300,14 +3317,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3362,14 +3380,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3596,14 +3615,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3648,10 +3668,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -4312,14 +4332,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4484,14 +4505,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4644,14 +4666,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5187,14 +5210,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5427,14 +5451,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5633,14 +5658,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5981,14 +6007,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6705,14 +6732,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6860,14 +6888,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7273,14 +7302,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7443,6 +7473,24 @@
         },
         "electrum": [
             {
+                "url": "btx-electrumx.coinsmunity.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
+            {
+                "url": "btx-electrumx.coinsmunity.com:50003",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
+            {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
                 "contact": [
@@ -7534,6 +7582,24 @@
             "homepage": "https://bitcore.cc"
         },
         "electrum": [
+            {
+                "url": "btx-electrumx.coinsmunity.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
+            {
+                "url": "btx-electrumx.coinsmunity.com:50003",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
             {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
@@ -7629,14 +7695,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7861,14 +7928,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8496,14 +8564,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8559,7 +8628,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -8614,14 +8684,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8928,14 +8999,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9093,10 +9165,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -9304,14 +9376,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9421,14 +9494,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9535,10 +9609,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -9738,10 +9812,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -10037,7 +10111,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -10136,10 +10211,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -10247,14 +10322,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10303,14 +10379,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10620,14 +10697,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11410,14 +11488,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11769,14 +11848,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12125,14 +12205,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12188,7 +12269,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -12242,14 +12324,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12351,10 +12434,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -12975,14 +13058,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13079,14 +13163,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13141,14 +13226,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13421,14 +13507,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13483,14 +13570,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13668,7 +13756,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -13776,7 +13865,8 @@
                 "ws_url": "wss://mantle.drpc.org"
             },
             {
-                "url": "https://rpc-mantle.blockmachine.io"
+                "url": "https://rpc-mantle.blockmachine.io",
+                "ws_url": "wss://rpc-mantle.blockmachine.io"
             },
             {
                 "url": "https://rpc.mantle.xyz"
@@ -13885,10 +13975,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -14005,14 +14095,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14054,6 +14145,9 @@
         "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
+            {
+                "url": "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public"
+            },
             {
                 "url": "https://rpc.classix.dev"
             },
@@ -14110,14 +14204,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14290,7 +14385,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/",
@@ -14402,14 +14498,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14455,10 +14552,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -14635,7 +14732,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -14917,7 +15015,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -15536,14 +15635,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15707,14 +15807,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15826,14 +15927,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16092,14 +16194,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16617,14 +16720,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16817,14 +16921,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16940,14 +17045,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17161,14 +17267,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17446,14 +17553,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17570,14 +17678,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18061,14 +18170,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18121,14 +18231,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18184,14 +18295,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18609,14 +18721,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18666,14 +18779,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18786,7 +18900,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -19131,7 +19246,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -19384,14 +19500,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19536,7 +19653,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -19697,10 +19815,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -19809,14 +19927,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19983,14 +20102,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20382,7 +20502,11 @@
                 "url": "https://999.rpc.thirdweb.com"
             },
             {
-                "url": "https://hyperliquid-rpc.publicnode.com"
+                "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public"
+            },
+            {
+                "url": "https://hyperliquid-rpc.publicnode.com",
+                "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
                 "url": "https://hyperliquid.drpc.org",
@@ -20390,9 +20514,6 @@
             },
             {
                 "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/",
@@ -20499,14 +20620,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20835,14 +20957,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20954,14 +21077,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21072,14 +21196,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21134,14 +21259,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21293,14 +21419,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21413,14 +21540,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21628,14 +21756,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22071,14 +22200,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22124,10 +22254,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -22291,14 +22421,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22411,14 +22542,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22632,14 +22764,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22731,14 +22864,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22967,14 +23101,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23698,14 +23833,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24047,7 +24183,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -24151,14 +24288,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24203,10 +24341,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -24318,14 +24456,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24375,14 +24514,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24500,14 +24640,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24681,14 +24822,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24804,7 +24946,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -24853,14 +24996,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25298,14 +25442,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25350,10 +25495,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -25462,14 +25607,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25760,14 +25906,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26580,14 +26727,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26694,14 +26842,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26805,14 +26954,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26919,10 +27069,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -27146,14 +27296,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27265,7 +27416,8 @@
                 "ws_url": "wss://mantle.drpc.org"
             },
             {
-                "url": "https://rpc-mantle.blockmachine.io"
+                "url": "https://rpc-mantle.blockmachine.io",
+                "ws_url": "wss://rpc-mantle.blockmachine.io"
             },
             {
                 "url": "https://rpc.mantle.xyz"
@@ -27556,7 +27708,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -27885,14 +28038,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27947,14 +28101,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28149,14 +28304,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28262,10 +28418,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -28872,14 +29028,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29111,14 +29268,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29231,14 +29389,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29518,14 +29677,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30033,7 +30193,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -30139,14 +30300,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30259,14 +30421,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30325,7 +30488,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -31156,14 +31320,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31507,7 +31672,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -31555,14 +31721,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31667,10 +31834,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -32178,14 +32345,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32352,10 +32520,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -34179,7 +34347,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -34408,14 +34577,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34834,14 +35004,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34983,14 +35154,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35046,14 +35218,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35217,14 +35390,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35331,10 +35505,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -35443,14 +35617,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35621,7 +35796,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -35724,14 +35900,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35898,14 +36075,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36077,7 +36255,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -36180,14 +36359,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36294,10 +36474,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -36405,14 +36585,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36461,14 +36642,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36682,14 +36864,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37247,12 +37430,11 @@
         "fallback_swap_contract": "0xDB3d24F21745B9C1953BD643E1a6CA8A34C4F47c",
         "nodes": [
             {
-                "url": "https://bittensor-finney.api.onfinality.io/public",
-                "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
+                "url": "https://api.iteradian.com/rpc/public/bittensor-evm"
             },
             {
-                "url": "https://bittensor.web3cdn.rest",
-                "ws_url": "wss://bittensor.web3cdn.rest"
+                "url": "https://bittensor-finney.api.onfinality.io/public",
+                "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
                 "url": "https://lite.chain.opentensor.ai"
@@ -37309,14 +37491,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37372,7 +37555,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -37770,14 +37954,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37994,14 +38179,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38104,14 +38290,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38364,14 +38551,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38534,14 +38722,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38702,10 +38891,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -38814,14 +39003,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39329,14 +39519,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39381,10 +39572,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -39619,14 +39810,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39682,7 +39874,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -39908,14 +40101,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39960,10 +40154,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -40064,7 +40258,11 @@
                 "url": "https://999.rpc.thirdweb.com"
             },
             {
-                "url": "https://hyperliquid-rpc.publicnode.com"
+                "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public"
+            },
+            {
+                "url": "https://hyperliquid-rpc.publicnode.com",
+                "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
                 "url": "https://hyperliquid.drpc.org",
@@ -40072,9 +40270,6 @@
             },
             {
                 "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/"
@@ -40126,7 +40321,8 @@
                 "ws_url": "wss://mantle.drpc.org"
             },
             {
-                "url": "https://rpc-mantle.blockmachine.io"
+                "url": "https://rpc-mantle.blockmachine.io",
+                "ws_url": "wss://rpc-mantle.blockmachine.io"
             },
             {
                 "url": "https://rpc.mantle.xyz"
@@ -40350,12 +40546,11 @@
         "fallback_swap_contract": "0xDB3d24F21745B9C1953BD643E1a6CA8A34C4F47c",
         "nodes": [
             {
-                "url": "https://bittensor-finney.api.onfinality.io/public",
-                "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
+                "url": "https://api.iteradian.com/rpc/public/bittensor-evm"
             },
             {
-                "url": "https://bittensor.web3cdn.rest",
-                "ws_url": "wss://bittensor.web3cdn.rest"
+                "url": "https://bittensor-finney.api.onfinality.io/public",
+                "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
                 "url": "https://lite.chain.opentensor.ai"
@@ -40516,14 +40711,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40690,14 +40886,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40753,7 +40950,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -40797,7 +40995,11 @@
                 "url": "https://999.rpc.thirdweb.com"
             },
             {
-                "url": "https://hyperliquid-rpc.publicnode.com"
+                "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public"
+            },
+            {
+                "url": "https://hyperliquid-rpc.publicnode.com",
+                "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
                 "url": "https://hyperliquid.drpc.org",
@@ -40805,9 +41007,6 @@
             },
             {
                 "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/"
@@ -41024,7 +41223,8 @@
                 "ws_url": "wss://mantle.drpc.org"
             },
             {
-                "url": "https://rpc-mantle.blockmachine.io"
+                "url": "https://rpc-mantle.blockmachine.io",
+                "ws_url": "wss://rpc-mantle.blockmachine.io"
             },
             {
                 "url": "https://rpc.mantle.xyz"
@@ -41196,14 +41396,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41375,7 +41576,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -41419,10 +41621,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -41603,7 +41805,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -41718,14 +41921,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41885,7 +42089,11 @@
                 "url": "https://999.rpc.thirdweb.com"
             },
             {
-                "url": "https://hyperliquid-rpc.publicnode.com"
+                "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public"
+            },
+            {
+                "url": "https://hyperliquid-rpc.publicnode.com",
+                "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
                 "url": "https://hyperliquid.drpc.org",
@@ -41893,9 +42101,6 @@
             },
             {
                 "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/"
@@ -42001,14 +42206,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42404,14 +42610,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42781,14 +42988,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43151,14 +43359,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43214,7 +43423,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -43562,7 +43772,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -43666,14 +43877,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43840,14 +44052,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44015,7 +44228,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -44231,14 +44445,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44518,14 +44733,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44694,14 +44910,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45238,14 +45455,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45587,14 +45805,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45706,14 +45925,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45960,14 +46180,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46133,14 +46354,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46247,10 +46469,10 @@
                 "url": "https://321.rpc.thirdweb.com"
             },
             {
-                "url": "https://kcc-rpc.com"
+                "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcs-mainnet.gateway.tatum.io"
+                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -46358,14 +46580,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46697,14 +46920,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46760,7 +46984,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -47324,14 +47549,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -47430,14 +47656,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48805,14 +49032,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48919,14 +49147,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -49008,42 +49237,6 @@
             "homepage": "https://wamcoin.org"
         },
         "electrum": [
-            {
-                "url": "electrum.wamcoin.org:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "wam.coin.official@proton.me"
-                    }
-                ]
-            },
-            {
-                "url": "electrum.wamcoin.org:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "wam.coin.official@proton.me"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.wamcoin.org:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "wam.coin.official@proton.me"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.wamcoin.org:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "wam.coin.official@proton.me"
-                    }
-                ]
-            },
             {
                 "url": "wam.zcd.lol:50002",
                 "protocol": "SSL",
@@ -49388,14 +49581,15 @@
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://bsc.blockrazor.xyz"
-            },
-            {
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc-bsc.48.club",
                 "ws_url": "wss://rpc-bsc.48.club/ws"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -49782,9 +49976,6 @@
         "nodes": [
             {
                 "url": "https://api.mainnet-beta.solana.com"
-            },
-            {
-                "url": "https://solana-rpc.publicnode.com"
             }
         ],
         "explorer_block_url": "block/",
@@ -49824,9 +50015,6 @@
         "nodes": [
             {
                 "url": "https://api.mainnet-beta.solana.com"
-            },
-            {
-                "url": "https://solana-rpc.publicnode.com"
             }
         ],
         "explorer_block_url": "block/"
