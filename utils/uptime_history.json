@@ -3522,7 +3522,8 @@
   "FLUX": {
     "all": {
       "1793027677": "online",
-      "1796845725": "offline"
+      "1796845725": "offline",
+      "1797348313": "online"
     },
     "by_server": {
       "electrumx.runonflux.io:50001": {
@@ -3536,7 +3537,8 @@
         "1793027677": "online",
         "1793745165": "offline",
         "1794708534": "online",
-        "1796845725": "offline"
+        "1796845725": "offline",
+        "1797348313": "online"
       },
       "electrumx2.runonflux.io:50004": {
         "1793027677": "offline"

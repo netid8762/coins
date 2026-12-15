@@ -6866,7 +6866,6 @@
             {
                 "url": "electrum1.btcz.rocks:50002",
                 "protocol": "SSL",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "517255090633965586"
@@ -6876,7 +6875,6 @@
             {
                 "url": "electrum1.btcz.rocks:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "517255090633965586"
@@ -6886,7 +6884,6 @@
             {
                 "url": "electrum2.btcz.rocks:50002",
                 "protocol": "SSL",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "517255090633965586"
@@ -6896,7 +6893,6 @@
             {
                 "url": "electrum2.btcz.rocks:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "517255090633965586"
@@ -17307,8 +17303,12 @@
             "github": "https://github.com/RunOnFlux/fluxd",
             "homepage": "https://www.runonflux.io"
         },
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "electrumx2.runonflux.io:50001",
+                "protocol": "TCP"
+            }
+        ],
         "explorer_block_url": "block/",
         "binance_id": "FLUX"
     },
