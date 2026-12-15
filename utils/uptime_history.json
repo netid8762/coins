@@ -2294,23 +2294,28 @@
         "1793197523": "online"
       },
       "electrumx.dgc.ewmcx.org:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797295570": "offline"
       },
       "electrumx.dgc.ewmcx.org:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797295570": "offline"
       },
       "electrumx.dgc.ewmcx.org:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797295570": "offline"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1793027677": "online",
         "1794279519": "offline",
-        "1794360588": "online"
+        "1794360588": "online",
+        "1797295570": "offline"
       },
       "failover.dgc.ewmcx.biz:50003": {
         "1793027677": "online",
         "1794279519": "offline",
-        "1794360588": "online"
+        "1794360588": "online",
+        "1797295570": "offline"
       }
     }
   },
@@ -3876,7 +3881,8 @@
         "1796660117": "offline",
         "1796698572": "online",
         "1796913805": "offline",
-        "1797087481": "online"
+        "1797087481": "online",
+        "1797295570": "offline"
       },
       "https://rpc.hyperlend.finance": {
         "1796956636": "online"
