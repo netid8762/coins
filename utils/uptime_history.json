@@ -226,6 +226,9 @@
       "https://avalanche-c-chain-rpc.publicnode.com": {
         "1793027677": "online"
       },
+      "https://avalanche-rpc.blockreq.com/v1/rpc/public": {
+        "1797307158": "online"
+      },
       "https://avalanche.drpc.org": {
         "1793027677": "online"
       },
@@ -242,6 +245,9 @@
       },
       "wss://avalanche-c-chain-rpc.publicnode.com": {
         "1793027677": "online"
+      },
+      "wss://avalanche-rpc.blockreq.com/v1/rpc/public": {
+        "1797307158": "online"
       },
       "wss://avalanche.drpc.org": {
         "1793027677": "online"
@@ -844,6 +850,9 @@
   "BNB": {
     "all": {},
     "by_server": {
+      "https://bnb-mainnet.g.alchemy.com/public": {
+        "1797307158": "online"
+      },
       "https://bnb.electrum1.cipig.net:18655": {
         "1796913805": "online"
       },
@@ -855,6 +864,9 @@
       },
       "https://bsc-dataseed3.bnbchain.org": {
         "1793027677": "online"
+      },
+      "https://bsc-rpc.blockreq.com/v1/rpc/public": {
+        "1797307158": "online"
       },
       "https://bsc-rpc.publicnode.com": {
         "1793027677": "online"
@@ -876,6 +888,9 @@
       },
       "wss://bnb.electrum1.cipig.net:38655": {
         "1796913805": "online"
+      },
+      "wss://bsc-rpc.blockreq.com/v1/rpc/public": {
+        "1797307158": "online"
       },
       "wss://bsc-rpc.publicnode.com": {
         "1793027677": "online"
@@ -2959,6 +2974,9 @@
       "https://eth.drpc.org": {
         "1793027677": "online"
       },
+      "https://eth.nodely.dev": {
+        "1797307158": "online"
+      },
       "https://ethereum-mainnet.rpc.thyme.sh/public": {
         "1797065063": "online"
       },
@@ -2968,6 +2986,9 @@
       "https://mainnet.gateway.tenderly.co": {
         "1793027677": "online"
       },
+      "https://rpc-eth.blockmachine.io": {
+        "1797307158": "online"
+      },
       "wss://eth.api.pocket.network": {
         "1793027677": "online",
         "1795144963": "offline"
@@ -2975,11 +2996,17 @@
       "wss://eth.drpc.org": {
         "1793027677": "online"
       },
+      "wss://eth.nodely.dev/ws": {
+        "1797307158": "online"
+      },
       "wss://ethereum-rpc.publicnode.com": {
         "1793027677": "online"
       },
       "wss://mainnet.gateway.tenderly.co": {
         "1793027677": "online"
+      },
+      "wss://rpc-eth.blockmachine.io": {
+        "1797307158": "online"
       }
     }
   },
@@ -3868,6 +3895,9 @@
       },
       "https://hyperliquid-rpc.publicnode.com": {
         "1794288677": "online"
+      },
+      "https://hyperliquid.api.pocket.network": {
+        "1797307158": "online"
       },
       "https://hyperliquid.drpc.org": {
         "1793027677": "online"
@@ -5425,6 +5455,9 @@
       "https://infra.originstake.com/monad/evm": {
         "1793157561": "online"
       },
+      "https://monad-mainnet-rpc.natsai.xyz": {
+        "1797307158": "online"
+      },
       "https://monad-mainnet-rpc.spidernode.net": {
         "1793027677": "online"
       },
@@ -5442,6 +5475,9 @@
       },
       "wss://gm.monad.at.htw.tech": {
         "1793027677": "offline"
+      },
+      "wss://monad-mainnet-rpc.natsai.xyz": {
+        "1797307158": "online"
       },
       "wss://wss.monad-rpc.huginn.tech": {
         "1793027677": "online"
@@ -6303,6 +6339,9 @@
       "https://poly.api.pocket.network": {
         "1793027677": "online"
       },
+      "https://polygon-bor-rpc.blockreq.com/v1/rpc/public": {
+        "1797307158": "online"
+      },
       "https://polygon-bor-rpc.publicnode.com": {
         "1793027677": "online"
       },
@@ -6315,11 +6354,17 @@
       "https://rpc-mainnet.matic.quiknode.pro": {
         "1797087481": "online"
       },
+      "https://rpc-polygon.blockmachine.io": {
+        "1797307158": "online"
+      },
       "wss://poly.api.pocket.network": {
         "1793027677": "online",
         "1794247792": "offline",
         "1794279519": "online",
         "1795144963": "offline"
+      },
+      "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public": {
+        "1797307158": "online"
       },
       "wss://polygon-bor-rpc.publicnode.com": {
         "1793027677": "online"
@@ -6329,6 +6374,9 @@
       },
       "wss://polygon.gateway.tenderly.co": {
         "1793027677": "online"
+      },
+      "wss://rpc-polygon.blockmachine.io": {
+        "1797307158": "online"
       }
     }
   },
@@ -7769,6 +7817,9 @@
         "1793027677": "online",
         "1793150299": "offline"
       },
+      "https://xdc.drpc.org": {
+        "1797307158": "online"
+      },
       "wss://rpc.plugin.global/ws/xdcmainnet": {
         "1793151116": "online",
         "1793615609": "offline",
@@ -7783,6 +7834,9 @@
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
         "1793150299": "offline"
+      },
+      "wss://xdc.drpc.org": {
+        "1797307158": "online"
       }
     }
   },
@@ -8235,6 +8289,9 @@
         "1793027677": "online",
         "1793150299": "offline"
       },
+      "https://xdc.drpc.org": {
+        "1797307158": "online"
+      },
       "wss://rpc.plugin.global/ws/xdcmainnet": {
         "1793151116": "online",
         "1793615609": "offline",
@@ -8249,6 +8306,9 @@
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
         "1793150299": "offline"
+      },
+      "wss://xdc.drpc.org": {
+        "1797307158": "online"
       }
     }
   },
