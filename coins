@@ -832,6 +832,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 43114,
+    "logs_block_range": 50000,
     "required_confirmations": 3,
     "avg_blocktime": 2.4,
     "protocol": {
@@ -1822,6 +1823,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 56,
+    "logs_block_range": 10000,
     "max_eth_tx_type": 0,
     "required_confirmations": 3,
     "protocol": {
@@ -4555,6 +4557,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 61,
+    "logs_block_range": 5000,
     "max_eth_tx_type": 2,
     "required_confirmations": 3,
     "avg_blocktime": 15,
@@ -4635,6 +4638,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 42161,
+    "logs_block_range": 100000,
     "required_confirmations": 10,
     "avg_blocktime": 0.25,
     "protocol": {
@@ -4658,6 +4662,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 8453,
+    "logs_block_range": 5000,
     "required_confirmations": 10,
     "avg_blocktime": 0.2,
     "protocol": {
@@ -5552,6 +5557,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 14,
+    "logs_block_range": 100000,
     "required_confirmations": 5,
     "avg_blocktime": 1.2,
     "protocol": {
@@ -6723,6 +6729,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 999,
+    "logs_block_range": 999,
     "required_confirmations": 5,
     "avg_blocktime": 1,
     "protocol": {
@@ -7282,6 +7289,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 321,
+    "logs_block_range": 100000,
     "max_eth_tx_type": 2,
     "required_confirmations": 3,
     "avg_blocktime": 3,
@@ -8452,6 +8460,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 137,
+    "logs_block_range": 10000,
     "avg_blocktime": 1.8,
     "required_confirmations": 20,
     "protocol": {
@@ -8965,6 +8974,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 5000,
+    "logs_block_range": 10000,
     "required_confirmations": 5,
     "avg_blocktime": 2,
     "protocol": {
@@ -11986,6 +11996,7 @@
     "mm2": 1,
     "alias_ticker": "BCH",
     "chain_id": 10000,
+    "logs_block_range": 100000,
     "required_confirmations": 3,
     "avg_blocktime": 6,
     "protocol": {
@@ -12194,6 +12205,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 964,
+    "logs_block_range": 5000,
     "required_confirmations": 3,
     "avg_blocktime": 12,
     "protocol": {
@@ -14698,6 +14710,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 100,
+    "logs_block_range": 9999,
     "required_confirmations": 5,
     "avg_blocktime": 5,
     "protocol": {
@@ -14720,6 +14733,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 50,
+    "logs_block_range": 9999,
     "required_confirmations": 5,
     "avg_blocktime": 2,
     "protocol": {
@@ -14918,6 +14932,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 9745,
+    "logs_block_range": 10000,
     "required_confirmations": 5,
     "avg_blocktime": 1,
     "protocol": {
