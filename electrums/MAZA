@@ -58,7 +58,6 @@
         {
                 "url": "electrumx.mazanode.com:50002",
                 "protocol": "SSL",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "brian@mazacoin.org"
