@@ -9423,7 +9423,6 @@
             {
                 "url": "v2.cryptocollider.com:5001",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "electrumx@cryptocollider.com"
@@ -17132,15 +17131,6 @@
                         "discord": "technovision"
                     }
                 ]
-            },
-            {
-                "url": "flop-electrum.wattxchange.app:443",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "nucash"
-                    }
-                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -21126,7 +21116,7 @@
         "coin": "ILV-BEP20",
         "type": "BEP-20",
         "name": "Illuvium",
-        "coinpaprika_id": "",
+        "coinpaprika_id": "ilv-illuvium",
         "coingecko_id": "illuvium",
         "livecoinwatch_id": "ILV",
         "explorer_url": "https://bscscan.com/",
@@ -22542,7 +22532,6 @@
             {
                 "url": "electrum1.kiirocoin.org:50002",
                 "protocol": "SSL",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1061740404439007403"
@@ -22555,7 +22544,6 @@
             {
                 "url": "electrum1.kiirocoin.org:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1061740404439007403"
@@ -22568,7 +22556,6 @@
             {
                 "url": "electrum2.kiirocoin.org:50002",
                 "protocol": "SSL",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1061740404439007403"
@@ -22581,7 +22568,6 @@
             {
                 "url": "electrum2.kiirocoin.org:50004",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "discord": "1061740404439007403"
@@ -26324,7 +26310,6 @@
             {
                 "url": "electrumx.mazanode.com:50002",
                 "protocol": "SSL",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "brian@mazacoin.org"
@@ -26334,7 +26319,6 @@
             {
                 "url": "electrumx.mazanode.com:50005",
                 "protocol": "WSS",
-                "disable_cert_verification": true,
                 "contact": [
                     {
                         "email": "brian@mazacoin.org"
