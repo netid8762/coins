@@ -1140,10 +1140,12 @@
         "1793027677": "online"
       },
       "electrum3.btcz.rocks:50002": {
-        "1793027677": "offline"
+        "1793027677": "offline",
+        "1797476138": "online"
       },
       "electrum3.btcz.rocks:50004": {
-        "1793027677": "offline"
+        "1793027677": "offline",
+        "1797476138": "online"
       },
       "electrum4.btcz.rocks:50002": {
         "1793027677": "online"
@@ -1278,13 +1280,15 @@
         "1793027677": "offline",
         "1793197523": "online",
         "1797183956": "offline",
-        "1797240033": "online"
+        "1797240033": "online",
+        "1797476138": "offline"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1793027677": "offline",
         "1793197523": "online",
         "1797183956": "offline",
-        "1797240033": "online"
+        "1797240033": "online",
+        "1797476138": "offline"
       },
       "btx.electrum1.cipig.net:20069": {
         "1793027677": "online"
@@ -1325,13 +1329,15 @@
         "1793027677": "offline",
         "1793197523": "online",
         "1797183956": "offline",
-        "1797240033": "online"
+        "1797240033": "online",
+        "1797476138": "offline"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1793027677": "offline",
         "1793197523": "online",
         "1797183956": "offline",
-        "1797240033": "online"
+        "1797240033": "online",
+        "1797476138": "offline"
       },
       "btx.electrum1.cipig.net:20069": {
         "1793027677": "online"
