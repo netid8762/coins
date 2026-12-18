@@ -14190,61 +14190,6 @@
         "explorer_block_url": "block/",
         "forex_id": "GBP"
     },
-    "GBX-BEP20": {
-        "coin": "GBX-BEP20",
-        "type": "BEP-20",
-        "name": "GoByte",
-        "coinpaprika_id": "",
-        "coingecko_id": "",
-        "livecoinwatch_id": "",
-        "explorer_url": "https://bscscan.com/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "fname": "GoByte",
-        "rpcport": 80,
-        "mm2": 1,
-        "chain_id": 56,
-        "decimals": 18,
-        "avg_blocktime": 0.45,
-        "required_confirmations": 3,
-        "protocol": {
-            "type": "ERC20",
-            "protocol_data": {
-                "platform": "BNB",
-                "contract_address": "0x8E10F08C9A56a93B6adbfBcFda421919B3357596"
-            }
-        },
-        "derivation_path": "m/44'/60'",
-        "contract_address": "0x8E10F08C9A56a93B6adbfBcFda421919B3357596",
-        "parent_coin": "BNB",
-        "swap_contract_address": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
-        "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
-        "nodes": [
-            {
-                "url": "https://bnb.electrum1.cipig.net:18655",
-                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
-            },
-            {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://bsc-rpc.publicnode.com",
-                "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://rpc-bsc.blockmachine.io",
-                "ws_url": "wss://rpc-bsc.blockmachine.io"
-            }
-        ],
-        "token_address_url": "tokentxns?a=",
-        "explorer_block_url": "block/"
-    },
     "GENIUS-BEP20": {
         "coin": "GENIUS-BEP20",
         "type": "BEP-20",
@@ -22348,6 +22293,50 @@
         ],
         "explorer_block_url": "block/",
         "binance_id": "MOVR"
+    },
+    "GLMR": {
+        "coin": "GLMR",
+        "type": "Moonbeam",
+        "name": "Moonbeam",
+        "coinpaprika_id": "glmr-moonbeam",
+        "coingecko_id": "moonbeam",
+        "livecoinwatch_id": "GLMR",
+        "explorer_url": "https://moonscan.io/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": true,
+        "fname": "Moonbeam",
+        "rpcport": 80,
+        "mm2": 1,
+        "chain_id": 1284,
+        "max_eth_tx_type": 2,
+        "required_confirmations": 3,
+        "avg_blocktime": 15,
+        "protocol": {
+            "type": "ETH",
+            "protocol_data": {
+                "chain_id": 1284
+            }
+        },
+        "derivation_path": "m/44'/60'",
+        "trezor_coin": "Moonbeam",
+        "links": {
+            "homepage": "https://moonbeam.network/networks/moonbeam/"
+        },
+        "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
+        "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
+        "nodes": [
+            {
+                "url": "https://moonbeam.api.onfinality.io/public",
+                "ws_url": "wss://moonbeam.api.onfinality.io/public-ws"
+            }
+        ],
+        "explorer_block_url": "block/",
+        "binance_id": "GLMR"
     },
     "NAV": {
         "coin": "NAV",

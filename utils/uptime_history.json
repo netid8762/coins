@@ -3695,7 +3695,8 @@
         "1793027677": "online",
         "1794290556": "offline",
         "1794360588": "online",
-        "1797553627": "offline"
+        "1797553627": "offline",
+        "1797556355": "online"
       },
       "https://moonbeam.api.pocket.network": {
         "1793027677": "online",
@@ -3714,7 +3715,8 @@
         "1793027677": "online",
         "1794290556": "offline",
         "1794360588": "online",
-        "1797553627": "offline"
+        "1797553627": "offline",
+        "1797556355": "online"
       },
       "wss://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -7135,7 +7137,8 @@
     "by_server": {
       "https://api.iteradian.com/rpc/public/bittensor-evm": {
         "1797240033": "online",
-        "1797553627": "offline"
+        "1797553627": "offline",
+        "1797556355": "online"
       },
       "https://bittensor-finney.api.onfinality.io/public": {
         "1794288677": "online"
@@ -7165,7 +7168,8 @@
         "1793027677": "online"
       },
       "wss://bittensor-finney.api.onfinality.io/public-ws": {
-        "1794288677": "online"
+        "1794288677": "online",
+        "1797556355": "offline"
       },
       "wss://bittensor.web3cdn.rest": {
         "1794288677": "online",
@@ -7755,7 +7759,8 @@
     "by_server": {
       "https://api.iteradian.com/rpc/public/bittensor-evm": {
         "1797240033": "online",
-        "1797553627": "offline"
+        "1797553627": "offline",
+        "1797556355": "online"
       },
       "https://bittensor-finney.api.onfinality.io/public": {
         "1794288677": "online"
@@ -7785,7 +7790,8 @@
         "1793027677": "online"
       },
       "wss://bittensor-finney.api.onfinality.io/public-ws": {
-        "1794288677": "online"
+        "1794288677": "online",
+        "1797556355": "offline"
       },
       "wss://bittensor.web3cdn.rest": {
         "1794288677": "online",
