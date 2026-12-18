@@ -3631,13 +3631,16 @@
         "1793027677": "online"
       },
       "electrum2.netseed.net:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797610086": "offline"
       },
       "electrum2.netseed.net:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797610086": "offline"
       },
       "electrum2.netseed.net:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797610086": "offline"
       }
     }
   },
@@ -7169,7 +7172,8 @@
       },
       "wss://bittensor-finney.api.onfinality.io/public-ws": {
         "1794288677": "online",
-        "1797556355": "offline"
+        "1797556355": "offline",
+        "1797610086": "online"
       },
       "wss://bittensor.web3cdn.rest": {
         "1794288677": "online",
@@ -7791,7 +7795,8 @@
       },
       "wss://bittensor-finney.api.onfinality.io/public-ws": {
         "1794288677": "online",
-        "1797556355": "offline"
+        "1797556355": "offline",
+        "1797610086": "online"
       },
       "wss://bittensor.web3cdn.rest": {
         "1794288677": "online",
@@ -7853,7 +7858,8 @@
         "1794896383": "online",
         "1795418977": "offline",
         "1795510787": "online",
-        "1797559144": "offline"
+        "1797559144": "offline",
+        "1797610086": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
@@ -8262,6 +8268,44 @@
       }
     }
   },
+  "XCL": {
+    "all": {
+      "1797610086": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797610086": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797610086": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797610086": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797610086": "online"
+      }
+    }
+  },
+  "XCL-segwit": {
+    "all": {
+      "1797610086": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797610086": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797610086": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797610086": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797610086": "online"
+      }
+    }
+  },
   "XDAI": {
     "all": {},
     "by_server": {
@@ -8326,7 +8370,8 @@
         "1794896383": "online",
         "1795418977": "offline",
         "1795510787": "online",
-        "1797559144": "offline"
+        "1797559144": "offline",
+        "1797610086": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
