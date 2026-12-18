@@ -1754,5 +1754,9 @@
   "xcl.png": {
     "original": "673e02d3b494abc03772e909510c0f471124f570d1b42a95be80a9f8065d6005",
     "processed": "ce37dcda87ced9ca7bf1dea8488636acbebc457e1310f68de439007e737e1c85"
+  },
+  "north.png": {
+    "original": "4201dab06a54da6db4b2ac0f862919d686ef66d9fcc460b19f7f0989baa25ce9",
+    "processed": "626be59816c78c905695883a564141ba1ba2bea5df4eca87f1cf5bcbdd7007c6"
   }
 }
