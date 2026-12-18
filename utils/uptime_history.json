@@ -1281,14 +1281,16 @@
         "1793197523": "online",
         "1797183956": "offline",
         "1797240033": "online",
-        "1797476138": "offline"
+        "1797476138": "offline",
+        "1797553627": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1793027677": "offline",
         "1793197523": "online",
         "1797183956": "offline",
         "1797240033": "online",
-        "1797476138": "offline"
+        "1797476138": "offline",
+        "1797553627": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1793027677": "online"
@@ -1330,14 +1332,16 @@
         "1793197523": "online",
         "1797183956": "offline",
         "1797240033": "online",
-        "1797476138": "offline"
+        "1797476138": "offline",
+        "1797553627": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1793027677": "offline",
         "1793197523": "online",
         "1797183956": "offline",
         "1797240033": "online",
-        "1797476138": "offline"
+        "1797476138": "offline",
+        "1797553627": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1793027677": "online"
@@ -3690,7 +3694,8 @@
       "https://moonbeam.api.onfinality.io/public": {
         "1793027677": "online",
         "1794290556": "offline",
-        "1794360588": "online"
+        "1794360588": "online",
+        "1797553627": "offline"
       },
       "https://moonbeam.api.pocket.network": {
         "1793027677": "online",
@@ -3708,7 +3713,8 @@
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1793027677": "online",
         "1794290556": "offline",
-        "1794360588": "online"
+        "1794360588": "online",
+        "1797553627": "offline"
       },
       "wss://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -7128,7 +7134,8 @@
     "all": {},
     "by_server": {
       "https://api.iteradian.com/rpc/public/bittensor-evm": {
-        "1797240033": "online"
+        "1797240033": "online",
+        "1797553627": "offline"
       },
       "https://bittensor-finney.api.onfinality.io/public": {
         "1794288677": "online"
@@ -7747,7 +7754,8 @@
     "all": {},
     "by_server": {
       "https://api.iteradian.com/rpc/public/bittensor-evm": {
-        "1797240033": "online"
+        "1797240033": "online",
+        "1797553627": "offline"
       },
       "https://bittensor-finney.api.onfinality.io/public": {
         "1794288677": "online"
