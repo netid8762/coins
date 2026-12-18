@@ -6137,7 +6137,8 @@
       "https://rpc.cosmos.directory/osmosis": {
         "1793027677": "online",
         "1796956636": "offline",
-        "1797011802": "online"
+        "1797011802": "online",
+        "1797637973": "offline"
       },
       "https://rpc.osmosis.zone": {
         "1793027677": "online"
@@ -6182,6 +6183,14 @@
       },
       "electrum2.pc.am:50004": {
         "1793027677": "online"
+      }
+    }
+  },
+  "PEER": {
+    "all": {},
+    "by_server": {
+      "https://rpc.peercash.io": {
+        "1797637973": "online"
       }
     }
   },

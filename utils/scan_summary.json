@@ -85,9 +85,9 @@
         "electrum5.egulden.org:11019": 53,
         "holland.ecoincore.com:11019": 53,
         "lenoir.ecoincore.com:11019": 53,
-        "electrum-flc.hashboard.space:50001": 41,
-        "electrum-flc.hashboard.space:50002": 41,
-        "electrum-flc.hashboard.space:50004": 41,
+        "electrum-flc.hashboard.space:50001": 42,
+        "electrum-flc.hashboard.space:50002": 42,
+        "electrum-flc.hashboard.space:50004": 42,
         "electrum.hth.foundation:50001": 47,
         "electrum.hth.foundation:50002": 47,
         "electrumx.wattxchange.app:50002": 47,
@@ -109,7 +109,7 @@
         "electrumx1.mazacha.in:50001": 53,
         "electrumx1.mazacha.in:50002": 53,
         "electrumx1.mazacha.in:50005": 53,
-        "133.167.67.203:50001": 44,
+        "133.167.67.203:50001": 45,
         "electrumx3.monacoin.nl:50001": 53,
         "electrum.minersworld.org:50001": 53,
         "electrum2.minersworld.org:50001": 53,
@@ -121,9 +121,9 @@
         "electrum4.nav.community:40004": 53,
         "pink-one.ewm-cx.net:50001": 33,
         "pink-two.ewm-cx.net:50001": 53,
-        "ric-ex-two.ewmci.online:50001": 42,
-        "ric-ex-two.ewmci.online:50002": 42,
-        "ric-ex-two.ewmci.online:50003": 42,
+        "ric-ex-two.ewmci.online:50001": 43,
+        "ric-ex-two.ewmci.online:50002": 43,
+        "ric-ex-two.ewmci.online:50003": 43,
         "electrum4.runebase.io:50001": 53,
         "electrum4.runebase.io:50002": 53,
         "electrum4.runebase.io:50004": 53,
@@ -155,6 +155,6 @@
         "zet-ex-three.ewmci.online:50012": 53,
         "zet-ex-three.ewmci.online:50013": 53,
         "wss://plasma.api.onfinality.io/public-ws": 38,
-        "https://mainnet-iris-rpc.konsortech.xyz": 32
+        "https://mainnet-iris-rpc.konsortech.xyz": 33
     }
 }
