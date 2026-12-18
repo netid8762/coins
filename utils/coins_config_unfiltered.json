@@ -7572,6 +7572,24 @@
         },
         "electrum": [
             {
+                "url": "btx-electrumx.coinsmunity.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
+            {
+                "url": "btx-electrumx.coinsmunity.com:50003",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
+            {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
                 "contact": [
@@ -7663,6 +7681,24 @@
             "homepage": "https://bitcore.cc"
         },
         "electrum": [
+            {
+                "url": "btx-electrumx.coinsmunity.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
+            {
+                "url": "btx-electrumx.coinsmunity.com:50003",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
             {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
@@ -13336,43 +13372,6 @@
         "token_address_url": "tokentxns?a=",
         "explorer_block_url": "block/"
     },
-    "DP": {
-        "coin": "DP",
-        "type": "Smart Chain",
-        "name": "DigitalPrice",
-        "coinpaprika_id": "dp-digitalprice",
-        "coingecko_id": "digitalprice",
-        "livecoinwatch_id": "DP",
-        "explorer_url": "https://dp.explorer.dexstats.info/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Komodo Signed Message:\n",
-        "asset": "DP",
-        "fname": "DigitalPrice",
-        "is_privacy_coin": true,
-        "rpcport": 28388,
-        "pubtype": 60,
-        "p2shtype": 85,
-        "wiftype": 188,
-        "txversion": 4,
-        "overwintered": 1,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/141'",
-        "trezor_coin": "Komodo",
-        "electrum": [],
-        "delisted": true,
-        "explorer_block_url": "block/"
-    },
     "DOI": {
         "coin": "DOI",
         "type": "UTXO",
@@ -18228,52 +18227,13 @@
         "explorer_block_url": "block/",
         "forex_id": "GBP"
     },
-    "GBX": {
-        "coin": "GBX",
-        "type": "UTXO",
-        "name": "GoByte",
-        "coinpaprika_id": "gbx-gobyte",
-        "coingecko_id": "gobyte",
-        "livecoinwatch_id": "GBX",
-        "explorer_url": "https://insight.gobyte.network/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "DarkCoin Signed Message:\n",
-        "fname": "GoByte",
-        "confpath": "USERHOME/.gobytecore/gobyte.conf",
-        "rpcport": 12454,
-        "pubtype": 38,
-        "p2shtype": 10,
-        "wiftype": 198,
-        "segwit": false,
-        "txfee": 10000,
-        "mm2": 1,
-        "required_confirmations": 3,
-        "avg_blocktime": 150,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/176'",
-        "links": {
-            "github": "https://github.com/gobytecoin/gobyte",
-            "homepage": "https://gobyte.network"
-        },
-        "electrum": [],
-        "delisted": true,
-        "explorer_block_url": "block/"
-    },
     "GBX-BEP20": {
         "coin": "GBX-BEP20",
         "type": "BEP-20",
         "name": "GoByte",
         "coinpaprika_id": "",
-        "coingecko_id": "gobyte",
-        "livecoinwatch_id": "GBX",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
         "explorer_url": "https://bscscan.com/",
         "explorer_tx_url": "tx/",
         "explorer_address_url": "address/",
@@ -28178,10 +28138,6 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
-                "url": "https://moonbeam.api.onfinality.io/public",
-                "ws_url": "wss://moonbeam.api.onfinality.io/public-ws"
-            },
-            {
                 "url": "https://moonbeam.api.pocket.network"
             }
         ],
@@ -31531,38 +31487,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "PRCY": {
-        "coin": "PRCY",
-        "type": "UTXO",
-        "name": "PRivaCY Coin",
-        "coinpaprika_id": "",
-        "coingecko_id": "",
-        "livecoinwatch_id": "PRCY",
-        "explorer_url": "https://explorer.prcycoin.com/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "fname": "PRivaCY Coin",
-        "is_privacy_coin": true,
-        "rpcport": 59683,
-        "pubtype": 55,
-        "p2shtype": 61,
-        "wiftype": 28,
-        "txfee": 0,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/853'",
-        "explorer_block_url": "block/",
-        "delisted": true
     },
     "PRCY-BEP20": {
         "coin": "PRCY-BEP20",
@@ -37793,9 +37717,6 @@
         "fallback_swap_contract": "0xDB3d24F21745B9C1953BD643E1a6CA8A34C4F47c",
         "nodes": [
             {
-                "url": "https://api.iteradian.com/rpc/public/bittensor-evm"
-            },
-            {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
@@ -38339,43 +38260,6 @@
             }
         ],
         "token_address_url": "tokentxns?a=",
-        "explorer_block_url": "block/"
-    },
-    "THC": {
-        "coin": "THC",
-        "type": "Smart Chain",
-        "name": "HempCoin",
-        "coinpaprika_id": "thc-hempcoin",
-        "coingecko_id": "hempcoin-thc",
-        "livecoinwatch_id": "THC",
-        "explorer_url": "https://thc.explorer.dexstats.info/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Komodo Signed Message:\n",
-        "asset": "THC",
-        "fname": "HempCoin",
-        "is_privacy_coin": true,
-        "rpcport": 36790,
-        "pubtype": 60,
-        "p2shtype": 85,
-        "wiftype": 188,
-        "txversion": 4,
-        "overwintered": 1,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/141'",
-        "trezor_coin": "Komodo",
-        "electrum": [],
-        "delisted": true,
         "explorer_block_url": "block/"
     },
     "TKL": {
@@ -40961,9 +40845,6 @@
         "fallback_swap_contract": "0xDB3d24F21745B9C1953BD643E1a6CA8A34C4F47c",
         "nodes": [
             {
-                "url": "https://api.iteradian.com/rpc/public/bittensor-evm"
-            },
-            {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
@@ -43174,92 +43055,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "VIA": {
-        "coin": "VIA",
-        "type": "UTXO",
-        "name": "Viacoin",
-        "coinpaprika_id": "via-viacoin",
-        "coingecko_id": "viacoin",
-        "livecoinwatch_id": "VIA",
-        "explorer_url": "https://explorer.viacoin.org/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Viacoin Signed Message:\n",
-        "fname": "Viacoin",
-        "rpcport": 5222,
-        "pubtype": 71,
-        "p2shtype": 33,
-        "wiftype": 199,
-        "txfee": 100000,
-        "dust": 54600,
-        "required_confirmations": 7,
-        "mature_confirmations": 3600,
-        "avg_blocktime": 24,
-        "segwit": true,
-        "bech32_hrp": "via",
-        "mm2": 1,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/14'",
-        "trezor_coin": "Viacoin",
-        "links": {
-            "github": "https://github.com/viacoin",
-            "homepage": "https://viacoin.org"
-        },
-        "explorer_block_url": "block/",
-        "delisted": true
-    },
-    "VIA-segwit": {
-        "coin": "VIA-segwit",
-        "type": "UTXO",
-        "name": "Viacoin",
-        "coinpaprika_id": "via-viacoin",
-        "coingecko_id": "viacoin",
-        "livecoinwatch_id": "VIA",
-        "explorer_url": "https://explorer.viacoin.org/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Viacoin Signed Message:\n",
-        "fname": "Viacoin",
-        "rpcport": 5222,
-        "pubtype": 71,
-        "p2shtype": 33,
-        "wiftype": 199,
-        "txfee": 100000,
-        "dust": 54600,
-        "required_confirmations": 7,
-        "mature_confirmations": 3600,
-        "avg_blocktime": 24,
-        "segwit": true,
-        "bech32_hrp": "via",
-        "address_format": {
-            "format": "segwit"
-        },
-        "orderbook_ticker": "VIA",
-        "mm2": 1,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/84'/14'",
-        "trezor_coin": "Viacoin",
-        "links": {
-            "github": "https://github.com/viacoin",
-            "homepage": "https://viacoin.org"
-        },
-        "explorer_block_url": "block/",
-        "delisted": true
     },
     "VIRTUAL-ERC20": {
         "coin": "VIRTUAL-ERC20",
@@ -49674,45 +49469,6 @@
         ],
         "token_address_url": "tokentxns?a=",
         "explorer_block_url": "block/"
-    },
-    "UFO": {
-        "coin": "UFO",
-        "type": "UTXO",
-        "name": "Uniform Fiscal Object",
-        "coinpaprika_id": "ufo-uniform-fiscal-object",
-        "coingecko_id": "ufocoin",
-        "livecoinwatch_id": "UFO",
-        "explorer_url": "https://chainz.cryptoid.info/ufo/",
-        "explorer_tx_url": "tx.dws?",
-        "explorer_address_url": "address.dws?",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "UFO Signed Message:\n",
-        "fname": "Uniform Fiscal Object",
-        "rpcport": 8087,
-        "pubtype": 27,
-        "p2shtype": 68,
-        "wiftype": 155,
-        "txfee": 100000,
-        "segwit": true,
-        "bech32_hrp": "uf",
-        "mm2": 1,
-        "required_confirmations": 6,
-        "avg_blocktime": 1.5,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/202'",
-        "links": {
-            "github": "https://github.com/fiscalobject/ufo",
-            "homepage": "https://ufobject.com"
-        },
-        "electrum": [],
-        "delisted": true,
-        "explorer_block_url": "block.dws?"
     },
     "WAM": {
         "coin": "WAM",
