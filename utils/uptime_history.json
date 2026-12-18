@@ -6010,6 +6010,22 @@
       }
     }
   },
+  "NORTH": {
+    "all": {
+      "1797610972": "online"
+    },
+    "by_server": {
+      "electrum.tnexplore.com:50002": {
+        "1797610972": "online"
+      },
+      "pool.polarka.org:50002": {
+        "1797610972": "online"
+      },
+      "pool.polarka.org:50004": {
+        "1797610972": "online"
+      }
+    }
+  },
   "NVC": {
     "all": {
       "1793027677": "online"
