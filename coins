@@ -10434,7 +10434,8 @@
     "links": {
       "github": "https://github.com/shbeebsloan-cyber/shbeeb-chain",
       "homepage": "https://shbeebcoin.com"
-    }
+    },
+    "derivation_path": "m/44'/9733'"
   },
   {
     "coin": "SHIB-BEP20",
