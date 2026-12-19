@@ -5490,24 +5490,6 @@
         "derivation_path": "m/44'/177'",
         "electrum": [
             {
-                "url": "electrum1.btcz.rocks:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.btcz.rocks:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
                 "url": "electrum3.btcz.rocks:50004",
                 "protocol": "WSS",
                 "contact": [
@@ -25585,6 +25567,52 @@
         ],
         "explorer_block_url": "block/"
     },
+    "SHBC": {
+        "coin": "SHBC",
+        "type": "UTXO",
+        "name": "Shbeeb Coin",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://shbeebcoin.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Bitcoin Signed Message:\n",
+        "fname": "Shbeeb Coin",
+        "rpcport": 9732,
+        "pubtype": 63,
+        "p2shtype": 125,
+        "wiftype": 191,
+        "segwit": true,
+        "bech32_hrp": "shb",
+        "mm2": 1,
+        "required_confirmations": 5,
+        "avg_blocktime": 120,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "links": {
+            "github": "https://github.com/shbeebsloan-cyber/shbeeb-chain",
+            "homepage": "https://shbeebcoin.com"
+        },
+        "electrum": [
+            {
+                "url": "electrum.shbeebcoin.com:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "support@shbeebpool.com"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "SHIB-BEP20": {
         "coin": "SHIB-BEP20",
         "type": "BEP-20",
@@ -30823,55 +30851,6 @@
             }
         ],
         "token_address_url": "tokentxns?a=",
-        "explorer_block_url": "block/"
-    },
-    "TKL": {
-        "coin": "TKL",
-        "type": "Smart Chain",
-        "name": "Tokel",
-        "coinpaprika_id": "tkl-tokel",
-        "coingecko_id": "tokel",
-        "livecoinwatch_id": "TKL",
-        "explorer_url": "https://explorer.tokel.io/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Komodo Signed Message:\n",
-        "asset": "TOKEL",
-        "fname": "Tokel",
-        "is_privacy_coin": true,
-        "rpcport": 29405,
-        "pubtype": 60,
-        "p2shtype": 85,
-        "wiftype": 188,
-        "txversion": 4,
-        "overwintered": 1,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/141'",
-        "trezor_coin": "Komodo",
-        "electrum": [
-            {
-                "url": "1.eu.tokel.electrum.dexstats.info:9077",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "chmex@dexstats.info"
-                    },
-                    {
-                        "discord": "chmex#0686"
-                    }
-                ]
-            }
-        ],
         "explorer_block_url": "block/"
     },
     "TON-ERC20": {
@@ -38667,76 +38646,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "ZEC": {
-        "coin": "ZEC",
-        "type": "UTXO",
-        "name": "Zcash",
-        "coinpaprika_id": "zec-zcash",
-        "coingecko_id": "zcash",
-        "livecoinwatch_id": "ZEC",
-        "explorer_url": "https://blockchair.com/zcash/",
-        "explorer_tx_url": "transaction/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Zcash Signed Message:\n",
-        "fname": "Zcash",
-        "is_privacy_coin": true,
-        "rpcport": 8232,
-        "taddr": 28,
-        "pubtype": 184,
-        "p2shtype": 189,
-        "wiftype": 128,
-        "segwit": true,
-        "txversion": 5,
-        "overwintered": 1,
-        "version_group_id": "0x26a7270a",
-        "consensus_branch_id": "0x42e13092",
-        "txfee": 70000,
-        "mm2": 1,
-        "required_confirmations": 3,
-        "avg_blocktime": 25,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/133'",
-        "trezor_coin": "Zcash",
-        "links": {
-            "github": "https://github.com/zcash/zcash",
-            "homepage": "https://z.cash"
-        },
-        "electrum": [
-            {
-                "url": "zec.electrum1.cipig.net:30058",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "cipi@komodoplatform.com"
-                    },
-                    {
-                        "discord": "cipi#4502"
-                    }
-                ]
-            },
-            {
-                "url": "zec.electrum2.cipig.net:30058",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "cipi@komodoplatform.com"
-                    },
-                    {
-                        "discord": "cipi#4502"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block/",
-        "binance_id": "ZEC"
     },
     "ZER": {
         "coin": "ZER",

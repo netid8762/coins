@@ -1112,6 +1112,34 @@
     },
     "by_server": {
       "_metadata": {
+        "electrum1.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum1.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
         "electrum3.btcz.rocks:50002": {
           "contact": [
             {
@@ -1128,16 +1156,20 @@
         }
       },
       "electrum1.btcz.rocks:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "electrum1.btcz.rocks:50004": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "electrum2.btcz.rocks:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "electrum2.btcz.rocks:50004": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "electrum3.btcz.rocks:50002": {
         "1793027677": "offline",
@@ -6013,10 +6045,12 @@
         "1795347064": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       }
     }
   },
@@ -6041,10 +6075,12 @@
         "1795347064": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       }
     }
   },
@@ -7026,6 +7062,19 @@
       }
     }
   },
+  "SHBC": {
+    "all": {
+      "1797719712": "online"
+    },
+    "by_server": {
+      "electrum.shbeebcoin.com:50002": {
+        "1797719712": "online"
+      },
+      "electrum.shbeebcoin.com:50004": {
+        "1797719712": "online"
+      }
+    }
+  },
   "SHC": {
     "all": {
       "1793027677": "online",
@@ -7334,23 +7383,27 @@
     "all": {
       "1793027677": "online",
       "1796290717": "offline",
-      "1796701080": "online"
+      "1796701080": "online",
+      "1797719712": "offline"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
         "1793027677": "online",
         "1796290717": "offline",
-        "1796701080": "online"
+        "1796701080": "online",
+        "1797719712": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1793027677": "online",
         "1796290717": "offline",
-        "1796701080": "online"
+        "1796701080": "online",
+        "1797719712": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1793027677": "online",
         "1796290717": "offline",
-        "1796701080": "online"
+        "1796701080": "online",
+        "1797719712": "offline"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1793027677": "offline"
@@ -8946,26 +8999,95 @@
   },
   "ZEC": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1797719712": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "zec.electrum1.cipig.net:10058": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "zec.electrum1.cipig.net:20058": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "zec.electrum1.cipig.net:30058": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "zec.electrum2.cipig.net:10058": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "zec.electrum2.cipig.net:20058": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "zec.electrum2.cipig.net:30058": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        }
+      },
       "zec.electrum1.cipig.net:10058": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "zec.electrum1.cipig.net:20058": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "zec.electrum1.cipig.net:30058": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "zec.electrum2.cipig.net:10058": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "zec.electrum2.cipig.net:20058": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       },
       "zec.electrum2.cipig.net:30058": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1797719712": "offline"
       }
     }
   },

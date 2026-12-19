@@ -1766,5 +1766,9 @@
   "peer.png": {
     "original": "5cfd177374d8a3b43ceed5a47bfddd39c7984f74094861bbf4c6e008215b063a",
     "processed": "7d753f7af5114e907ff75499999419a0794d19f015ede373a462310bc91460bf"
+  },
+  "shbc.png": {
+    "original": "4fcd563146cd2d3475eb395e5393b4be1fe8cab0088cb958f48652dff73b4551",
+    "processed": "bfe8c448318fa7d6014c2da2343a2e18dc8562eb0f129a67aafd3039b3aae817"
   }
 }
