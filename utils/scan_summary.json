@@ -15,8 +15,7 @@
         "LC2-segwit",
         "PINK",
         "TKL",
-        "VRM",
-        "ZEC"
+        "VRM"
     ],
     "days_since_connection": {
         "aby-ex-four.ewmci.online:50011": 54,
@@ -90,11 +89,11 @@
         "electrum-flc.hashboard.space:50001": 43,
         "electrum-flc.hashboard.space:50002": 43,
         "electrum-flc.hashboard.space:50004": 43,
-        "electrum.hth.foundation:50001": 48,
-        "electrum.hth.foundation:50002": 48,
-        "electrumx.wattxchange.app:50002": 48,
-        "electrum.hth.foundation:50004": 48,
-        "electrumx.wattxchange.app:50004": 48,
+        "electrum.hth.foundation:50001": 49,
+        "electrum.hth.foundation:50002": 49,
+        "electrumx.wattxchange.app:50002": 49,
+        "electrum.hth.foundation:50004": 49,
+        "electrumx.wattxchange.app:50004": 49,
         "electrum.junkiewally.xyz:50003": 54,
         "electrum.junkiewally.xyz:50004": 54,
         "electrum.junkiewally.xyz:50005": 54,
@@ -121,7 +120,7 @@
         "electrum2.minersworld.org:50004": 54,
         "electrum4.nav.community:40002": 54,
         "electrum4.nav.community:40004": 54,
-        "pink-one.ewm-cx.net:50001": 34,
+        "pink-one.ewm-cx.net:50001": 35,
         "pink-two.ewm-cx.net:50001": 54,
         "ric-ex-two.ewmci.online:50001": 44,
         "ric-ex-two.ewmci.online:50002": 44,
@@ -156,6 +155,9 @@
         "zet-ex-three.ewmci.online:50011": 54,
         "zet-ex-three.ewmci.online:50012": 54,
         "zet-ex-three.ewmci.online:50013": 54,
+        "wss://eth.api.pocket.network": 30,
+        "wss://poly.api.pocket.network": 30,
+        "wss://gnosis.api.pocket.network": 30,
         "wss://plasma.api.onfinality.io/public-ws": 39,
         "https://mainnet-iris-rpc.konsortech.xyz": 34
     }

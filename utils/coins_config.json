@@ -44441,9 +44441,9 @@
         "coinpaprika_id": "vtc-vertcoin",
         "coingecko_id": "vertcoin",
         "livecoinwatch_id": "VTC",
-        "explorer_url": "https://chainz.cryptoid.info/vtc/",
-        "explorer_tx_url": "tx.dws?",
-        "explorer_address_url": "address.dws?",
+        "explorer_url": "https://insight.vertcoin.org/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
         "supported": [],
         "active": false,
         "is_testnet": false,
@@ -44500,9 +44500,57 @@
                         "discord": "cruelnovo#4936"
                     }
                 ]
+            },
+            {
+                "url": "vtc.electrum1.cipig.net:20053",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum1.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum2.cipig.net:20053",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum2.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
             }
         ],
-        "explorer_block_url": "block.dws?"
+        "explorer_block_url": "block/"
     },
     "VTC-segwit": {
         "coin": "VTC-segwit",
@@ -44511,9 +44559,9 @@
         "coinpaprika_id": "vtc-vertcoin",
         "coingecko_id": "vertcoin",
         "livecoinwatch_id": "VTC",
-        "explorer_url": "https://chainz.cryptoid.info/vtc/",
-        "explorer_tx_url": "tx.dws?",
-        "explorer_address_url": "address.dws?",
+        "explorer_url": "https://insight.vertcoin.org/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
         "supported": [],
         "active": false,
         "is_testnet": false,
@@ -44574,9 +44622,57 @@
                         "discord": "cruelnovo#4936"
                     }
                 ]
+            },
+            {
+                "url": "vtc.electrum1.cipig.net:20053",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum1.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum2.cipig.net:20053",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum2.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
             }
         ],
-        "explorer_block_url": "block.dws?"
+        "explorer_block_url": "block/"
     },
     "VVV-BASE": {
         "coin": "VVV-BASE",
@@ -48766,8 +48862,80 @@
             "github": "https://github.com/zcash/zcash",
             "homepage": "https://z.cash"
         },
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "zec.electrum1.cipig.net:10058",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "zec.electrum1.cipig.net:20058",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "zec.electrum1.cipig.net:30058",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "zec.electrum2.cipig.net:10058",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "zec.electrum2.cipig.net:20058",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "zec.electrum2.cipig.net:30058",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/",
         "binance_id": "ZEC"
     },
