@@ -47,6 +47,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -384,6 +387,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -437,6 +443,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -1283,6 +1292,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -1581,6 +1593,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -1982,9 +1997,6 @@
             {
                 "url": "https://cosmos-rpc.publicnode.com",
                 "ws_url": "wss://cosmos-rpc.publicnode.com/websocket"
-            },
-            {
-                "url": "https://rpc.cosmos.directory/cosmoshub"
             }
         ],
         "explorer_block_url": "block/",
@@ -2325,6 +2337,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -2893,6 +2908,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -2948,6 +2966,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -3431,6 +3452,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -4509,6 +4533,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -5780,6 +5807,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -7719,6 +7749,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -8385,6 +8418,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -8986,6 +9022,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -9041,6 +9080,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -9392,6 +9434,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -10697,6 +10742,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -11866,6 +11914,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -12454,6 +12505,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -12511,6 +12565,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -12872,6 +12929,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -12983,6 +13043,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -13155,6 +13218,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -15785,6 +15851,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -16703,6 +16772,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -16764,6 +16836,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -17054,6 +17129,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -17414,6 +17492,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -17469,6 +17550,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -19327,6 +19411,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -20516,6 +20603,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -21346,6 +21436,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -21399,6 +21492,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -22200,6 +22296,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -23893,6 +23992,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -24247,6 +24349,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -24492,7 +24597,7 @@
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/monad"
+                "url": "https://rpc.ankr.com/monad_mainnet"
             }
         ],
         "explorer_block_url": "block/",
@@ -24703,6 +24808,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -26922,6 +27030,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -27229,6 +27340,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -28277,6 +28391,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -30616,6 +30733,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -31515,6 +31635,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -31991,6 +32114,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -32046,6 +32172,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -32469,6 +32598,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -32524,6 +32656,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -33237,6 +33372,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -33599,6 +33737,9 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://lite.chain.opentensor.ai"
             },
             {
@@ -33718,6 +33859,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -34528,6 +34672,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -34947,6 +35094,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -35349,6 +35499,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -35522,6 +35675,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -35994,6 +36150,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -36105,6 +36264,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -36517,7 +36679,7 @@
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/monad"
+                "url": "https://rpc.ankr.com/monad_mainnet"
             }
         ],
         "explorer_block_url": "block/"
@@ -36691,6 +36853,9 @@
             {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://lite.chain.opentensor.ai"
@@ -37105,6 +37270,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -37271,6 +37439,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -37447,7 +37618,7 @@
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/monad"
+                "url": "https://rpc.ankr.com/monad_mainnet"
             }
         ],
         "explorer_block_url": "block/"
@@ -37741,6 +37912,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -37856,7 +38030,7 @@
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/monad"
+                "url": "https://rpc.ankr.com/monad_mainnet"
             }
         ],
         "explorer_block_url": "block/"
@@ -37975,6 +38149,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -38036,6 +38213,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -39351,6 +39531,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -39479,7 +39662,7 @@
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/monad"
+                "url": "https://rpc.ankr.com/monad_mainnet"
             }
         ],
         "explorer_block_url": "block/"
@@ -39708,6 +39891,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -39763,6 +39949,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -40132,6 +40321,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -40185,6 +40377,9 @@
             {
                 "url": "https://arbitrum.drpc.org",
                 "ws_url": "wss://arbitrum.drpc.org"
+            },
+            {
+                "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -41395,6 +41590,9 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
+                "url": "https://avalanche.gateway.tenderly.co"
+            },
+            {
                 "url": "https://avax.api.pocket.network"
             },
             {
@@ -42005,6 +42203,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -42712,6 +42913,9 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
+                "url": "https://arbitrum.gateway.tenderly.co"
+            },
+            {
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
@@ -42767,6 +42971,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -43369,6 +43576,9 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
+            },
+            {
+                "url": "https://avalanche.gateway.tenderly.co"
             },
             {
                 "url": "https://avax.api.pocket.network"

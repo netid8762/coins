@@ -154,7 +154,8 @@
       "https://rpc.cosmos.directory/cosmoshub": {
         "1793027677": "online",
         "1796892481": "offline",
-        "1796895356": "online"
+        "1796895356": "online",
+        "1797748783": "offline"
       },
       "wss://cosmos-rpc.publicnode.com/websocket": {
         "1793027677": "online"
@@ -231,6 +232,9 @@
       },
       "https://avalanche.drpc.org": {
         "1793027677": "online"
+      },
+      "https://avalanche.gateway.tenderly.co": {
+        "1797748783": "online"
       },
       "https://avalanche.rpc.sentio.xyz": {
         "1793027677": "online"
@@ -5562,6 +5566,9 @@
       },
       "https://rpc-mainnet.monadinfra.com": {
         "1793027677": "online"
+      },
+      "https://rpc.ankr.com/monad_mainnet": {
+        "1797748783": "online"
       },
       "https://rpc.monad.xyz": {
         "1793027677": "online"

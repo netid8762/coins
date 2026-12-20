@@ -158,7 +158,7 @@
         "wss://eth.api.pocket.network": 30,
         "wss://poly.api.pocket.network": 30,
         "wss://gnosis.api.pocket.network": 30,
-        "wss://plasma.api.onfinality.io/public-ws": 39,
+        "wss://plasma.api.onfinality.io/public-ws": 40,
         "https://mainnet-iris-rpc.konsortech.xyz": 34
     }
 }
