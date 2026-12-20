@@ -25600,6 +25600,7 @@
             "github": "https://github.com/shbeebsloan-cyber/shbeeb-chain",
             "homepage": "https://shbeebcoin.com"
         },
+        "derivation_path": "m/44'/9733'",
         "electrum": [
             {
                 "url": "electrum.shbeebcoin.com:50004",
