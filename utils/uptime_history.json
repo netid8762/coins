@@ -8215,6 +8215,18 @@
       },
       "electrumx.javerity.com:5887": {
         "1793027677": "online"
+      },
+      "vtc.electrum1.cipig.net:20053": {
+        "1797741328": "online"
+      },
+      "vtc.electrum1.cipig.net:30053": {
+        "1797741328": "online"
+      },
+      "vtc.electrum2.cipig.net:20053": {
+        "1797741328": "online"
+      },
+      "vtc.electrum2.cipig.net:30053": {
+        "1797741328": "online"
       }
     }
   },
@@ -8266,6 +8278,18 @@
       },
       "electrumx.javerity.com:5887": {
         "1793027677": "online"
+      },
+      "vtc.electrum1.cipig.net:20053": {
+        "1797741328": "online"
+      },
+      "vtc.electrum1.cipig.net:30053": {
+        "1797741328": "online"
+      },
+      "vtc.electrum2.cipig.net:20053": {
+        "1797741328": "online"
+      },
+      "vtc.electrum2.cipig.net:30053": {
+        "1797741328": "online"
       }
     }
   },
@@ -9006,7 +9030,8 @@
   "ZEC": {
     "all": {
       "1793027677": "online",
-      "1797719712": "offline"
+      "1797719712": "offline",
+      "1797741328": "online"
     },
     "by_server": {
       "_metadata": {
@@ -9073,27 +9098,33 @@
       },
       "zec.electrum1.cipig.net:10058": {
         "1793027677": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797741328": "online"
       },
       "zec.electrum1.cipig.net:20058": {
         "1793027677": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797741328": "online"
       },
       "zec.electrum1.cipig.net:30058": {
         "1793027677": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797741328": "online"
       },
       "zec.electrum2.cipig.net:10058": {
         "1793027677": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797741328": "online"
       },
       "zec.electrum2.cipig.net:20058": {
         "1793027677": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797741328": "online"
       },
       "zec.electrum2.cipig.net:30058": {
         "1793027677": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797741328": "online"
       }
     }
   },
