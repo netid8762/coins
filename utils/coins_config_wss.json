@@ -40494,6 +40494,14 @@
             {
                 "url": "ecash.stackwallet.com:59004",
                 "protocol": "WSS"
+            },
+            {
+                "url": "xec.electrum1.cipig.net:30072",
+                "protocol": "WSS"
+            },
+            {
+                "url": "xec.electrum2.cipig.net:30072",
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block/",
