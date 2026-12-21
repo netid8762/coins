@@ -9,5 +9,8 @@
         "protocol": "SSL",
         "disable_cert_verification": true,
         "ws_url": "allingas.peercoinexplorer.net:50004"
+    },
+    {
+        "url": "159.69.73.223:5004"
     }
 ]
