@@ -155,7 +155,8 @@
         "1793027677": "online",
         "1796892481": "offline",
         "1796895356": "online",
-        "1797748783": "offline"
+        "1797748783": "offline",
+        "1797842254": "online"
       },
       "wss://cosmos-rpc.publicnode.com/websocket": {
         "1793027677": "online"
@@ -1121,6 +1122,9 @@
       "1793027677": "online"
     },
     "by_server": {
+      "159.69.73.223:5130": {
+        "1797842254": "online"
+      },
       "_metadata": {
         "electrum1.btcz.rocks:50002": {
           "contact": [
@@ -3792,7 +3796,8 @@
         "1796290717": "online",
         "1796797302": "offline",
         "1796845725": "online",
-        "1797199588": "offline"
+        "1797199588": "offline",
+        "1797842254": "online"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1793027677": "online",
@@ -3807,7 +3812,8 @@
         "1796290717": "online",
         "1796797302": "offline",
         "1796845725": "online",
-        "1797199588": "offline"
+        "1797199588": "offline",
+        "1797842254": "online"
       }
     }
   },
@@ -3841,6 +3847,9 @@
       "1793027677": "online"
     },
     "by_server": {
+      "159.69.73.223:5125": {
+        "1797842254": "online"
+      },
       "electrum1.groestlcoin.org:50001": {
         "1793027677": "online"
       },
@@ -6537,6 +6546,9 @@
       "1793027677": "online"
     },
     "by_server": {
+      "159.69.73.223:5004": {
+        "1797842254": "online"
+      },
       "allingas.peercoinexplorer.net:50002": {
         "1793027677": "online"
       },
@@ -7092,13 +7104,15 @@
     "all": {
       "1793027677": "online",
       "1793907770": "offline",
-      "1794896383": "online"
+      "1794896383": "online",
+      "1797842254": "offline"
     },
     "by_server": {
       "79.72.76.95:60401": {
         "1793027677": "online",
         "1793907770": "offline",
-        "1794896383": "online"
+        "1794896383": "online",
+        "1797842254": "offline"
       },
       "_metadata": {
         "79.72.76.95:60401": {
@@ -7126,12 +7140,14 @@
       "sharecoin.cc:443": {
         "1793027677": "online",
         "1793907770": "offline",
-        "1794896383": "online"
+        "1794896383": "online",
+        "1797842254": "offline"
       },
       "sharecoin.cc:60402": {
         "1793027677": "online",
         "1793907770": "offline",
-        "1794896383": "online"
+        "1794896383": "online",
+        "1797842254": "offline"
       }
     }
   },
