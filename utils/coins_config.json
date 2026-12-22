@@ -99,14 +99,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -554,14 +554,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -847,14 +847,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -916,14 +916,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -985,14 +985,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -1170,14 +1170,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -1472,14 +1472,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -1719,14 +1719,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -2051,14 +2051,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -2208,14 +2208,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -2579,14 +2579,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -2979,14 +2979,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -3104,14 +3104,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -3285,14 +3285,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -3522,14 +3522,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -3591,14 +3591,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -3838,14 +3838,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -4565,14 +4565,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -4749,14 +4749,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -4916,14 +4916,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -5471,14 +5471,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -5719,14 +5719,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -5894,14 +5894,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -6259,14 +6259,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -6999,14 +6999,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -7143,14 +7143,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -7563,14 +7563,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -7967,14 +7967,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -8211,14 +8211,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -8863,14 +8863,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -8992,14 +8992,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -9315,14 +9315,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -9702,14 +9702,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -9830,14 +9830,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -10686,14 +10686,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -10749,14 +10749,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -11079,14 +11079,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -11735,44 +11735,8 @@
             "type": "UTXO"
         },
         "derivation_path": "m/44'/18'",
-        "electrum": [
-            {
-                "url": "electrum1.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            },
-            {
-                "url": "electrum1.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block.dws?"
     },
     "DIA-ERC20": {
@@ -11875,14 +11839,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -12241,14 +12205,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -12604,14 +12568,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -12732,14 +12696,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -13473,14 +13437,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -13584,14 +13548,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -13653,14 +13617,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -13903,14 +13867,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -13972,14 +13936,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -14510,14 +14474,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -14576,7 +14540,10 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
-                "url": "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public"
+                "url": "https://etc.etcdesktop.com"
+            },
+            {
+                "url": "https://geth-at.etc-network.info"
             },
             {
                 "url": "https://rpc.classix.dev"
@@ -14626,14 +14593,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -14936,14 +14903,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -16265,14 +16232,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -16445,14 +16412,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -16575,14 +16542,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -16849,14 +16816,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -17381,14 +17348,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -17588,14 +17555,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -17709,14 +17676,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -17943,14 +17910,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -18235,14 +18202,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -18367,14 +18334,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -18844,14 +18811,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -18914,14 +18881,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -19339,14 +19306,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -19403,14 +19370,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -20155,14 +20122,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -20678,14 +20645,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -20861,14 +20828,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -21442,14 +21409,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -21790,14 +21757,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -21917,14 +21884,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -22043,14 +22010,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -22112,14 +22079,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -22282,14 +22249,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -22410,14 +22377,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -22640,14 +22607,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -23089,14 +23056,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -23313,14 +23280,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -23441,14 +23408,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -23673,14 +23640,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -23779,14 +23746,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -24031,14 +23998,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -24777,14 +24744,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -25252,14 +25219,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -25430,14 +25397,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -25494,14 +25461,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -25627,14 +25594,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -25817,14 +25784,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -26001,14 +25968,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -26454,14 +26421,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -26629,14 +26596,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -26945,14 +26912,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -27773,14 +27740,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -27895,14 +27862,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -28017,14 +27984,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -28375,14 +28342,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -29029,6 +28996,10 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
+                "url": "https://moonbeam.api.onfinality.io/public",
+                "ws_url": "wss://moonbeam.api.onfinality.io/public-ws"
+            },
+            {
                 "url": "https://moonbeam.api.pocket.network"
             },
             {
@@ -29134,14 +29105,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -29203,14 +29174,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -29412,14 +29383,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -30207,14 +30178,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -30453,14 +30424,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -30581,14 +30552,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -30881,14 +30852,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -31566,14 +31537,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -31694,14 +31665,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -32593,14 +32564,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -33071,14 +33042,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -33706,14 +33677,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -36146,14 +36117,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -36580,14 +36551,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -36740,14 +36711,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -36810,14 +36781,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -36993,14 +36964,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -37231,14 +37202,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -37532,14 +37503,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -37718,14 +37689,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -38016,14 +37987,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -38253,14 +38224,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -38316,14 +38287,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -38547,14 +38518,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -39153,7 +39124,8 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://bittensor.web3cdn.rest"
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://lite.chain.opentensor.ai"
@@ -39302,14 +39274,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -39784,14 +39756,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -39979,14 +39951,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -40096,14 +40068,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -40367,14 +40339,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -40549,14 +40521,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -40845,14 +40817,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -41386,14 +41358,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -41688,14 +41660,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -41993,14 +41965,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -42468,7 +42440,8 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://bittensor.web3cdn.rest"
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://lite.chain.opentensor.ai"
@@ -42625,14 +42598,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -42808,14 +42781,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -43333,14 +43306,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -43880,14 +43853,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -44172,14 +44145,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -44586,14 +44559,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -44887,14 +44860,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -45361,14 +45334,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -45903,14 +45876,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -46089,14 +46062,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -46500,14 +46473,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -46871,14 +46844,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -47059,14 +47032,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -47611,14 +47584,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -47977,14 +47950,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -48103,14 +48076,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -48364,14 +48337,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -48548,14 +48521,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -48785,14 +48758,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -49133,14 +49106,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -49780,14 +49753,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -49893,14 +49866,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -51298,14 +51271,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
@@ -51420,14 +51393,14 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
                 "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
