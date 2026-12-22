@@ -8859,7 +8859,8 @@
       },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",
-        "1797898371": "offline"
+        "1797898371": "offline",
+        "1797906574": "online"
       },
       "https://plasma.drpc.org": {
         "1793027677": "offline"
