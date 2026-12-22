@@ -873,6 +873,9 @@
       "https://bsc-dataseed3.bnbchain.org": {
         "1793027677": "online"
       },
+      "https://bsc-mainnet.public.blastapi.io": {
+        "1797982453": "online"
+      },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307158": "online"
       },
@@ -2293,7 +2296,8 @@
   },
   "DGC": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1797982453": "offline"
     },
     "by_server": {
       "_metadata": {
@@ -2338,6 +2342,34 @@
               "discord": "475820011634819072"
             }
           ]
+        },
+        "electrum1.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum1.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
         }
       },
       "dgc-ex-four.ewmci.online:50001": {
@@ -2359,16 +2391,20 @@
         "1793027677": "offline"
       },
       "electrum1.getlynx.io:8002": {
-        "1793197523": "online"
+        "1793197523": "online",
+        "1797982453": "offline"
       },
       "electrum1.getlynx.io:8003": {
-        "1793197523": "online"
+        "1793197523": "online",
+        "1797982453": "offline"
       },
       "electrum2.getlynx.io:8002": {
-        "1793197523": "online"
+        "1793197523": "online",
+        "1797982453": "offline"
       },
       "electrum2.getlynx.io:8003": {
-        "1793197523": "online"
+        "1793197523": "online",
+        "1797982453": "offline"
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1793027677": "online",
@@ -3010,7 +3046,11 @@
         "1793027677": "online",
         "1793497849": "offline",
         "1793545108": "online",
-        "1797183956": "offline"
+        "1797183956": "offline",
+        "1797982453": "online"
+      },
+      "https://geth-at.etc-network.info": {
+        "1797982453": "online"
       },
       "https://rpc.classix.dev": {
         "1796698572": "online"
@@ -3800,7 +3840,8 @@
         "1794360588": "online",
         "1797553627": "offline",
         "1797556355": "online",
-        "1797919631": "offline"
+        "1797919631": "offline",
+        "1797982453": "online"
       },
       "https://moonbeam.api.pocket.network": {
         "1793027677": "online",
@@ -3822,7 +3863,8 @@
         "1794360588": "online",
         "1797553627": "offline",
         "1797556355": "online",
-        "1797919631": "offline"
+        "1797919631": "offline",
+        "1797982453": "online"
       },
       "wss://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -7381,7 +7423,8 @@
         "1796034868": "offline",
         "1796058728": "online",
         "1796231220": "offline",
-        "1796776759": "online"
+        "1796776759": "online",
+        "1797982453": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8012,7 +8055,8 @@
         "1796034868": "offline",
         "1796058728": "online",
         "1796231220": "offline",
-        "1796776759": "online"
+        "1796776759": "online",
+        "1797982453": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
