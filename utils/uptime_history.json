@@ -3566,6 +3566,13 @@
             }
           ]
         },
+        "electrumx1.flopcoin.net:443": {
+          "contact": [
+            {
+              "discord": "nucash"
+            }
+          ]
+        },
         "flop-electrum.wattxchange.app:443": {
           "contact": [
             {
@@ -3581,6 +3588,9 @@
       "electrumx1.flopcoin.net:10004": {
         "1793027677": "offline",
         "1795609230": "online"
+      },
+      "electrumx1.flopcoin.net:443": {
+        "1797919631": "offline"
       },
       "flop-electrum.wattxchange.app:443": {
         "1793027677": "offline",
@@ -3789,7 +3799,8 @@
         "1794290556": "offline",
         "1794360588": "online",
         "1797553627": "offline",
-        "1797556355": "online"
+        "1797556355": "online",
+        "1797919631": "offline"
       },
       "https://moonbeam.api.pocket.network": {
         "1793027677": "online",
@@ -3810,7 +3821,8 @@
         "1794290556": "offline",
         "1794360588": "online",
         "1797553627": "offline",
-        "1797556355": "online"
+        "1797556355": "online",
+        "1797919631": "offline"
       },
       "wss://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -7446,26 +7458,30 @@
       "1793027677": "online",
       "1796290717": "offline",
       "1796701080": "online",
-      "1797719712": "offline"
+      "1797719712": "offline",
+      "1797919631": "online"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
         "1793027677": "online",
         "1796290717": "offline",
         "1796701080": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797919631": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1793027677": "online",
         "1796290717": "offline",
         "1796701080": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797919631": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1793027677": "online",
         "1796290717": "offline",
         "1796701080": "online",
-        "1797719712": "offline"
+        "1797719712": "offline",
+        "1797919631": "online"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1793027677": "offline"
