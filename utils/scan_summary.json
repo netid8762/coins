@@ -13,7 +13,6 @@
         "LC2",
         "LC2-segwit",
         "PINK",
-        "TKL",
         "VRM",
         "SHC"
     ],
@@ -148,10 +147,10 @@
         "zet-ex-three.ewmci.online:50011": 56,
         "zet-ex-three.ewmci.online:50012": 56,
         "zet-ex-three.ewmci.online:50013": 56,
-        "wss://eth.api.pocket.network": 31,
-        "wss://poly.api.pocket.network": 31,
-        "wss://gnosis.api.pocket.network": 31,
-        "wss://plasma.api.onfinality.io/public-ws": 41,
+        "wss://eth.api.pocket.network": 32,
+        "wss://poly.api.pocket.network": 32,
+        "wss://gnosis.api.pocket.network": 32,
+        "wss://plasma.api.onfinality.io/public-ws": 42,
         "https://mainnet-iris-rpc.konsortech.xyz": 36
     }
 }
