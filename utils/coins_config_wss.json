@@ -362,8 +362,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -1096,8 +1096,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -1378,8 +1378,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -2613,8 +2613,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -6928,8 +6928,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -7974,8 +7974,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -9542,8 +9542,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -10597,8 +10597,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -11099,8 +11099,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/",
@@ -11383,8 +11383,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -11644,8 +11644,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -14927,8 +14927,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -15265,8 +15265,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -15605,8 +15605,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -16292,6 +16292,63 @@
             {
                 "url": "electrumx2.hypercoin.network:50003",
                 "protocol": "WSS"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "HTH": {
+        "coin": "HTH",
+        "type": "UTXO",
+        "name": "Help The Homeless",
+        "coinpaprika_id": "hth-help-the-homeless-coin",
+        "coingecko_id": "",
+        "livecoinwatch_id": "HTH",
+        "explorer_url": "https://explorer.hthcoin.r4nd0m.us/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "HomelessCoin Signed Message:\n",
+        "fname": "Help The Homeless",
+        "is_privacy_coin": true,
+        "rpcport": 9998,
+        "pubtype": 100,
+        "p2shtype": 40,
+        "wiftype": 228,
+        "txfee": 10000,
+        "dust": 5460,
+        "mm2": 1,
+        "required_confirmations": 2,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/231'",
+        "links": {
+            "github": "https://github.com/HTHcoin/helpthehomelesscoin",
+            "homepage": "https://hth.foundation"
+        },
+        "electrum": [
+            {
+                "url": "electrum.hth.foundation:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.wattxchange.app:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -19261,8 +19318,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -19952,8 +20009,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -22219,8 +22276,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -24262,8 +24319,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -24547,8 +24604,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -25565,8 +25622,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -27745,8 +27802,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -28948,8 +29005,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -29387,8 +29444,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -30456,8 +30513,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -32398,8 +32455,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -33357,8 +33414,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -33924,8 +33981,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -34090,8 +34147,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -35367,8 +35424,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -35706,8 +35763,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -36143,8 +36200,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
@@ -36946,51 +37003,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "XPL": {
-        "coin": "XPL",
-        "type": "Plasma",
-        "name": "Plasma",
-        "coinpaprika_id": "xpl-plasma",
-        "coingecko_id": "plasma",
-        "livecoinwatch_id": "_XPL",
-        "explorer_url": "https://plasmascan.to/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "fname": "Plasma",
-        "rpcport": 80,
-        "mm2": 1,
-        "chain_id": 9745,
-        "logs_block_range": 10000,
-        "required_confirmations": 5,
-        "avg_blocktime": 1,
-        "protocol": {
-            "type": "ETH",
-            "protocol_data": {
-                "chain_id": 9745
-            }
-        },
-        "derivation_path": "m/44'/60'",
-        "max_eth_tx_type": 2,
-        "swap_gas_fee_policy": "Medium",
-        "links": {
-            "homepage": "https://www.plasma.org"
-        },
-        "swap_contract_address": "0x61EEC271c38D713F47774bC3F87916f518995048",
-        "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
-        "nodes": [
-            {
-                "url": "https://plasma.api.onfinality.io/public",
-                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
-            }
-        ],
-        "explorer_block_url": "block/",
-        "binance_id": "XPL"
     },
     "XPM": {
         "coin": "XPM",
@@ -38421,8 +38433,8 @@
                 "ws_url": "wss://arbitrum.drpc.org"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             }
         ],
         "explorer_block_url": "block/"
