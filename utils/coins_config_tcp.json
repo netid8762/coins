@@ -19782,8 +19782,7 @@
         "electrum": [
             {
                 "url": "electrum1.jumpcoin.net:50002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
