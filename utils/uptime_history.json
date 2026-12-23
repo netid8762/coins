@@ -231,6 +231,9 @@
       "https://avalanche-rpc.blockreq.com/v1/rpc/public": {
         "1797307158": "online"
       },
+      "https://avalanche.api.onfinality.io/public/ext/bc/C/rpc": {
+        "1798031333": "online"
+      },
       "https://avalanche.drpc.org": {
         "1793027677": "online"
       },
@@ -3088,6 +3091,9 @@
       "https://mainnet.gateway.tenderly.co": {
         "1793027677": "online"
       },
+      "https://nodes.mewapi.io/rpc/eth": {
+        "1798031333": "offline"
+      },
       "https://rpc-eth.blockmachine.io": {
         "1797307158": "online"
       },
@@ -4098,11 +4104,17 @@
       "https://rpc.hypurrscan.io": {
         "1793027677": "online"
       },
+      "https://rpc.swiftnodes.io/rpc/hyperliquid": {
+        "1798031333": "online"
+      },
       "wss://hyperliquid-rpc.publicnode.com": {
         "1797240033": "online"
       },
       "wss://hyperliquid.drpc.org": {
         "1793027677": "online"
+      },
+      "wss://rpc.swiftnodes.io/ws/hyperliquid": {
+        "1798031333": "online"
       }
     }
   },
@@ -6277,8 +6289,14 @@
       "https://rpc.osmosis.zone": {
         "1793027677": "online"
       },
+      "https://rpc.swiftnodes.io/rpc/osmosis": {
+        "1798031333": "online"
+      },
       "wss://osmosis-rpc.publicnode.com/websocket": {
         "1793027677": "online"
+      },
+      "wss://rpc.swiftnodes.io/ws/osmosis": {
+        "1798031333": "online"
       }
     }
   },
@@ -8939,6 +8957,9 @@
       },
       "wss://plasma.drpc.org": {
         "1793027677": "offline"
+      },
+      "wss://rpc.swiftnodes.io/ws/plasma": {
+        "1798031333": "online"
       }
     }
   },
