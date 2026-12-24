@@ -897,6 +897,9 @@
       "https://bsc1.cipig.net:18655": {
         "1793027677": "online"
       },
+      "https://public-bsc-mainnet.fastnode.io": {
+        "1798083685": "online"
+      },
       "https://rpc-bsc.48.club": {
         "1797011802": "online"
       },
@@ -2300,7 +2303,8 @@
   "DGC": {
     "all": {
       "1793027677": "online",
-      "1797982453": "offline"
+      "1797982453": "offline",
+      "1798083685": "online"
     },
     "by_server": {
       "_metadata": {
@@ -2411,15 +2415,18 @@
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1793027677": "online",
-        "1797295570": "offline"
+        "1797295570": "offline",
+        "1798083685": "online"
       },
       "electrumx.dgc.ewmcx.org:50002": {
         "1793027677": "online",
-        "1797295570": "offline"
+        "1797295570": "offline",
+        "1798083685": "online"
       },
       "electrumx.dgc.ewmcx.org:50003": {
         "1793027677": "online",
-        "1797295570": "offline"
+        "1797295570": "offline",
+        "1798083685": "online"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1793027677": "online",
@@ -6580,6 +6587,9 @@
       "https://poly.api.pocket.network": {
         "1793027677": "online"
       },
+      "https://polygon-bor-mainnet.rpc.services.stakecraft.com": {
+        "1798083685": "online"
+      },
       "https://polygon-bor-rpc.blockreq.com/v1/rpc/public": {
         "1797307158": "online"
       },
@@ -7442,7 +7452,8 @@
         "1796058728": "online",
         "1796231220": "offline",
         "1796776759": "online",
-        "1797982453": "offline"
+        "1797982453": "offline",
+        "1798083685": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8074,7 +8085,8 @@
         "1796058728": "online",
         "1796231220": "offline",
         "1796776759": "online",
-        "1797982453": "offline"
+        "1797982453": "offline",
+        "1798083685": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
