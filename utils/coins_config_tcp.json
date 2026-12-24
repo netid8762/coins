@@ -170,11 +170,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -627,11 +627,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -1044,11 +1044,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -1222,11 +1222,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -1398,11 +1398,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -1581,11 +1581,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -1764,11 +1764,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -2316,11 +2316,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -2629,11 +2629,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -2822,11 +2822,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -3126,11 +3126,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -3423,11 +3423,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -3542,11 +3542,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -4302,11 +4302,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -4612,11 +4612,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -5101,9 +5101,6 @@
                 "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
-                "url": "https://bsc-mainnet.public.blastapi.io"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
@@ -5165,11 +5162,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -5343,11 +5340,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -5464,11 +5461,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -5698,11 +5695,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -6622,11 +6619,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -7008,11 +7005,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -7498,11 +7495,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -7620,11 +7617,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -8132,11 +8129,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -8541,11 +8538,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -8708,11 +8705,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -8951,11 +8948,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -9360,11 +9357,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -9480,11 +9477,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -9737,11 +9734,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -9794,11 +9791,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -10093,11 +10090,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -10835,11 +10832,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -11754,11 +11751,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -11814,11 +11811,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -12047,11 +12044,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -12157,11 +12154,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -12399,6 +12396,9 @@
             {
                 "url": "https://eth.nodely.dev",
                 "ws_url": "wss://eth.nodely.dev/ws"
+            },
+            {
+                "url": "https://eth.senseinode.com"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -12821,11 +12821,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13111,11 +13111,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13227,11 +13227,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13403,11 +13403,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13629,11 +13629,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13811,11 +13811,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13940,11 +13940,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13997,11 +13997,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -14245,11 +14245,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -15205,11 +15205,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -15531,11 +15531,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -15657,11 +15657,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -15833,11 +15833,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -15890,11 +15890,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -16384,11 +16384,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -16810,11 +16810,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -16871,11 +16871,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -17215,11 +17215,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -17527,11 +17527,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -17807,11 +17807,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -17864,11 +17864,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -17992,11 +17992,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -18109,11 +18109,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -18390,11 +18390,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -18669,11 +18669,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -18795,11 +18795,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -18919,11 +18919,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -19280,11 +19280,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -20104,11 +20104,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -20474,11 +20474,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -21192,11 +21192,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -21313,11 +21313,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -21369,11 +21369,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -21906,11 +21906,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -22031,11 +22031,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -22093,11 +22093,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -22222,11 +22222,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -22618,11 +22618,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -22911,11 +22911,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -23096,11 +23096,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -23226,11 +23226,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -23520,11 +23520,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -23716,11 +23716,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -23836,11 +23836,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -24082,11 +24082,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -24252,11 +24252,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -24711,11 +24711,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -24830,11 +24830,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -25373,11 +25373,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -26183,11 +26183,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -26374,11 +26374,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -26434,11 +26434,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -26610,11 +26610,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -27082,11 +27082,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -27205,11 +27205,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -27670,11 +27670,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -27791,11 +27791,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -27905,11 +27905,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -28084,11 +28084,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -28201,11 +28201,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -28321,11 +28321,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -28550,11 +28550,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29042,11 +29042,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29104,11 +29104,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29293,11 +29293,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29562,11 +29562,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29622,11 +29622,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29679,11 +29679,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30412,11 +30412,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30472,11 +30472,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30529,11 +30529,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30646,11 +30646,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30823,11 +30823,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -31189,11 +31189,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -31539,11 +31539,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -31722,11 +31722,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -32013,11 +32013,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -32310,11 +32310,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -32436,11 +32436,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -32734,11 +32734,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -33025,11 +33025,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -33133,11 +33133,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -33375,11 +33375,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -33630,11 +33630,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -34016,11 +34016,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -34136,11 +34136,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -34427,11 +34427,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -34988,11 +34988,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -35112,11 +35112,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -35405,11 +35405,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -35629,11 +35629,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -35809,11 +35809,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -36092,11 +36092,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -36393,11 +36393,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -37150,11 +37150,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -37210,11 +37210,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -37735,11 +37735,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -37858,11 +37858,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -38402,11 +38402,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -38953,11 +38953,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39010,11 +39010,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39070,11 +39070,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39646,11 +39646,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39824,11 +39824,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39881,11 +39881,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40182,11 +40182,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40535,11 +40535,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -41015,11 +41015,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -41627,11 +41627,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -41804,11 +41804,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -42482,11 +42482,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -42716,11 +42716,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -42876,11 +42876,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -43173,11 +43173,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -43720,11 +43720,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -43859,11 +43859,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -43920,11 +43920,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -43982,11 +43982,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44044,11 +44044,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44101,11 +44101,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44158,11 +44158,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44219,11 +44219,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44281,11 +44281,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44342,11 +44342,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44404,11 +44404,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44461,11 +44461,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44522,11 +44522,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44584,11 +44584,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44641,11 +44641,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44698,11 +44698,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44759,11 +44759,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44816,11 +44816,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44873,11 +44873,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -44993,11 +44993,11 @@
                 "ws_url": "wss://eth.nodely.dev/ws"
             },
             {
-                "url": "https://ethereum-rpc.publicnode.com",
-                "ws_url": "wss://ethereum-rpc.publicnode.com"
+                "url": "https://eth.senseinode.com"
             },
             {
-                "url": "https://nodes.mewapi.io/rpc/eth"
+                "url": "https://ethereum-rpc.publicnode.com",
+                "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
