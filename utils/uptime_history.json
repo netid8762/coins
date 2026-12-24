@@ -877,7 +877,8 @@
         "1793027677": "online"
       },
       "https://bsc-mainnet.public.blastapi.io": {
-        "1797982453": "online"
+        "1797982453": "online",
+        "1798086650": "offline"
       },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307158": "online"
@@ -3088,6 +3089,9 @@
       },
       "https://eth.nodely.dev": {
         "1797307158": "online"
+      },
+      "https://eth.senseinode.com": {
+        "1798086650": "online"
       },
       "https://ethereum-mainnet.rpc.thyme.sh/public": {
         "1797065063": "online"
@@ -7453,7 +7457,8 @@
         "1796231220": "offline",
         "1796776759": "online",
         "1797982453": "offline",
-        "1798083685": "online"
+        "1798083685": "online",
+        "1798086650": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8086,7 +8091,8 @@
         "1796231220": "offline",
         "1796776759": "online",
         "1797982453": "offline",
-        "1798083685": "online"
+        "1798083685": "online",
+        "1798086650": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
