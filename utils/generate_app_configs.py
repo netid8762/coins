@@ -8,6 +8,7 @@ from copy import deepcopy
 import requests
 from PIL import Image
 from scan_electrums import get_electrums_report
+from electrum_pins import apply_pin_rule, validate_pins
 from ensure_chainids import ensure_chainids
 from solana_registry import (SOLANA_PROTOCOLS, platform_for, nodes_for_coin,
                              validate_registry_coins)
@@ -540,6 +541,7 @@ class CoinConfig:
         if coin in electrum_coins:
             with open(f"{repo_path}/electrums/{coin}", "r") as f:
                 electrums = json.load(f)
+            validate_pins(coin, electrums)
                     
             if coin in self.electrum_scan_report:
                 valid_electrums = []
@@ -567,6 +569,8 @@ class CoinConfig:
                                                 del e["ws_url"]
                                             if "disabled" in e:
                                                 del e["disabled"]
+                                            # spki_sha256 stays on SSL entries only
+                                            apply_pin_rule(e)
                                             valid_electrums.append(e)
                                             
                                             # Track server uptime
@@ -586,6 +590,8 @@ class CoinConfig:
                                             del e["ws_url"]
                                             if "disabled" in e:
                                                 del e["disabled"]
+                                            # spki_sha256 stays on SSL entries only
+                                            apply_pin_rule(e)
                                             valid_electrums.append(e)
                                             
                                             # Track server uptime for WSS

@@ -78,3 +78,26 @@ python3 utils/validate_seed_nodes.py
 python3 utils/validate_seed_nodes.py path/to/seed-nodes.json path/to/schema.json
 ```
 
+## Electrum server key pin (`spki_sha256`)
+
+An entry in `electrums/<COIN>` can carry the optional key `spki_sha256`. It pins the public key of the server's TLS certificate, so a wallet only accepts that server when it presents this key.
+
+- Value: a string, or a list of 1 to 4 strings (for example the current key and the next one during a key change). Each string is the SHA-256 of the DER SubjectPublicKeyInfo of the certificate: 64 hexadecimal digits, upper or lower case. Colons are allowed and ignored.
+- The key belongs to the SSL endpoint: the entry must have `"protocol": "SSL"`. The generated configuration keeps `spki_sha256` only on entries with protocol `SSL` and removes it from the TCP and WSS entries made from the same source entry, because KDF Reloaded removes a TCP server that carries a pin, and a browser build removes any server that carries one. Daemons without pin support ignore the key. The value is written in lower case without colons.
+- `utils/generate_app_configs.py` stops with an error that names the file and the server when a value is malformed or the entry has no `"protocol": "SSL"`.
+- The electrum scan compares the pin with the key the server presents and records `spki_match` for that server in `utils/electrum_scan_report.json`; a mismatch is also logged.
+
+```json
+{
+    "url": "electrum.example.com:50002",
+    "protocol": "SSL",
+    "ws_url": "electrum.example.com:50004",
+    "spki_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+}
+```
+
+To print the value for a server, run the following and use the 64 hexadecimal digits after `= ` in its output (`SHA2-256(stdin)= ...` with OpenSSL 3):
+
+```bash
+openssl s_client -connect HOST:PORT -servername HOST </dev/null 2>/dev/null | openssl x509 -pubkey -noout | openssl pkey -pubin -outform DER | openssl dgst -sha256 -hex
+```
