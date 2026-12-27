@@ -1858,7 +1858,8 @@
     "all": {
       "1793027677": "offline",
       "1797011802": "online",
-      "1798340756": "offline"
+      "1798340756": "offline",
+      "1798384019": "online"
     },
     "by_server": {
       "_metadata": {
@@ -1896,12 +1897,14 @@
       "v2.cryptocollider.com:10001": {
         "1793027677": "offline",
         "1797011802": "online",
-        "1798340756": "offline"
+        "1798340756": "offline",
+        "1798384019": "online"
       },
       "v2.cryptocollider.com:5001": {
         "1793027677": "offline",
         "1797011802": "online",
-        "1798340756": "offline"
+        "1798340756": "offline",
+        "1798384019": "online"
       },
       "v2.cryptocollider.com:8443": {
         "1793027677": "offline"
@@ -4053,6 +4056,9 @@
           ]
         }
       },
+      "electrum-hth2.wattxchange.app:443": {
+        "1798384019": "online"
+      },
       "electrum.hth.foundation:50001": {
         "1793027677": "online",
         "1793497849": "offline",
@@ -5786,7 +5792,8 @@
       "https://moonriver.api.onfinality.io/public": {
         "1793027677": "online",
         "1796701080": "offline",
-        "1796704163": "online"
+        "1796704163": "online",
+        "1798384019": "offline"
       },
       "https://moonriver.drpc.org": {
         "1793027677": "online",
@@ -5806,7 +5813,8 @@
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1793027677": "online",
         "1796701080": "offline",
-        "1796704163": "online"
+        "1796704163": "online",
+        "1798384019": "offline"
       },
       "wss://moonriver.drpc.org": {
         "1793027677": "online",
@@ -7487,7 +7495,8 @@
         "1797982453": "offline",
         "1798083685": "online",
         "1798086650": "offline",
-        "1798340756": "online"
+        "1798340756": "online",
+        "1798384019": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8122,7 +8131,8 @@
         "1797982453": "offline",
         "1798083685": "online",
         "1798086650": "offline",
-        "1798340756": "online"
+        "1798340756": "online",
+        "1798384019": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
