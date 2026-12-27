@@ -5680,6 +5680,9 @@
                 "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
+                "url": "https://bsc-mainnet.public.blastapi.io"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
@@ -9562,32 +9565,8 @@
         },
         "derivation_path": "m/44'/141'",
         "trezor_coin": "Komodo",
-        "electrum": [
-            {
-                "url": "v2.cryptocollider.com:10001",
-                "contact": [
-                    {
-                        "email": "electrumx@cryptocollider.com"
-                    },
-                    {
-                        "discord": "collider#6160"
-                    }
-                ],
-                "protocol": "TCP"
-            },
-            {
-                "url": "v2.cryptocollider.com:5001",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "electrumx@cryptocollider.com"
-                    },
-                    {
-                        "discord": "collider#6160"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "CLP-BEP20": {
@@ -28731,10 +28710,6 @@
                 "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://moonriver.drpc.org",
-                "ws_url": "wss://moonriver.drpc.org"
-            },
-            {
                 "url": "https://rpc.api.moonriver.moonbeam.network",
                 "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
@@ -28784,10 +28759,6 @@
             },
             {
                 "url": "https://moonbeam.api.pocket.network"
-            },
-            {
-                "url": "https://moonbeam.drpc.org",
-                "ws_url": "wss://moonbeam.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -51094,6 +51065,30 @@
                         "email": "bobbyning@foxmail.com"
                     }
                 ]
+            },
+            {
+                "url": "wamcoin.vslabs.co.in:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "jeeves0666"
+                    },
+                    {
+                        "email": "gvs.abhishek@gmail.com"
+                    }
+                ]
+            },
+            {
+                "url": "wamcoin.vslabs.co.in:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "jeeves0666"
+                    },
+                    {
+                        "email": "gvs.abhishek@gmail.com"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -51438,26 +51433,8 @@
             "github": "https://github.com/kerrigan-network/kerrigan",
             "homepage": "https://kerrigan.network"
         },
-        "electrum": [
-            {
-                "url": "electrum-kerrigan.jskitty.cat:50001",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "discord": "notjskitty"
-                    }
-                ]
-            },
-            {
-                "url": "electrum-kerrigan.jskitty.cat:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "notjskitty"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "SOL": {

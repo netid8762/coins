@@ -255,7 +255,8 @@
         "1793027677": "online"
       },
       "wss://avalanche-rpc.blockreq.com/v1/rpc/public": {
-        "1797307158": "online"
+        "1797307158": "online",
+        "1798340756": "offline"
       },
       "wss://avalanche.drpc.org": {
         "1793027677": "online"
@@ -878,7 +879,8 @@
       },
       "https://bsc-mainnet.public.blastapi.io": {
         "1797982453": "online",
-        "1798086650": "offline"
+        "1798086650": "offline",
+        "1798340756": "online"
       },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307158": "online"
@@ -1855,7 +1857,8 @@
   "CLC": {
     "all": {
       "1793027677": "offline",
-      "1797011802": "online"
+      "1797011802": "online",
+      "1798340756": "offline"
     },
     "by_server": {
       "_metadata": {
@@ -1892,11 +1895,13 @@
       },
       "v2.cryptocollider.com:10001": {
         "1793027677": "offline",
-        "1797011802": "online"
+        "1797011802": "online",
+        "1798340756": "offline"
       },
       "v2.cryptocollider.com:5001": {
         "1793027677": "offline",
-        "1797011802": "online"
+        "1797011802": "online",
+        "1798340756": "offline"
       },
       "v2.cryptocollider.com:8443": {
         "1793027677": "offline"
@@ -3872,7 +3877,8 @@
         "1796797302": "offline",
         "1796845725": "online",
         "1797199588": "offline",
-        "1797842254": "online"
+        "1797842254": "online",
+        "1798340756": "offline"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1793027677": "online",
@@ -3890,7 +3896,8 @@
         "1796797302": "offline",
         "1796845725": "online",
         "1797199588": "offline",
-        "1797842254": "online"
+        "1797842254": "online",
+        "1798340756": "offline"
       }
     }
   },
@@ -4772,14 +4779,33 @@
   },
   "KRGN": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1798340756": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "electrum-kerrigan.jskitty.cat:50001": {
+          "contact": [
+            {
+              "discord": "notjskitty"
+            }
+          ]
+        },
+        "electrum-kerrigan.jskitty.cat:50002": {
+          "contact": [
+            {
+              "discord": "notjskitty"
+            }
+          ]
+        }
+      },
       "electrum-kerrigan.jskitty.cat:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798340756": "offline"
       },
       "electrum-kerrigan.jskitty.cat:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798340756": "offline"
       }
     }
   },
@@ -5767,7 +5793,8 @@
         "1794290556": "offline",
         "1794360588": "online",
         "1796231220": "offline",
-        "1796892481": "online"
+        "1796892481": "online",
+        "1798340756": "offline"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796701826": "online",
@@ -5786,7 +5813,8 @@
         "1794290556": "offline",
         "1794360588": "online",
         "1796231220": "offline",
-        "1796892481": "online"
+        "1796892481": "online",
+        "1798340756": "offline"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796701826": "online",
@@ -7458,7 +7486,8 @@
         "1796776759": "online",
         "1797982453": "offline",
         "1798083685": "online",
-        "1798086650": "offline"
+        "1798086650": "offline",
+        "1798340756": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8092,7 +8121,8 @@
         "1796776759": "online",
         "1797982453": "offline",
         "1798083685": "online",
-        "1798086650": "offline"
+        "1798086650": "offline",
+        "1798340756": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8501,6 +8531,12 @@
       },
       "wam.zcd.lol:50004": {
         "1793650502": "online"
+      },
+      "wamcoin.vslabs.co.in:50002": {
+        "1798340756": "online"
+      },
+      "wamcoin.vslabs.co.in:50004": {
+        "1798340756": "online"
       }
     }
   },
