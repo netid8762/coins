@@ -260,6 +260,9 @@
       },
       "wss://avalanche.drpc.org": {
         "1793027677": "online"
+      },
+      "wss://avalanche.gateway.tenderly.co": {
+        "1798393598": "online"
       }
     }
   },
@@ -5793,7 +5796,8 @@
         "1793027677": "online",
         "1796701080": "offline",
         "1796704163": "online",
-        "1798384019": "offline"
+        "1798384019": "offline",
+        "1798393598": "online"
       },
       "https://moonriver.drpc.org": {
         "1793027677": "online",
@@ -5814,7 +5818,8 @@
         "1793027677": "online",
         "1796701080": "offline",
         "1796704163": "online",
-        "1798384019": "offline"
+        "1798384019": "offline",
+        "1798393598": "online"
       },
       "wss://moonriver.drpc.org": {
         "1793027677": "online",
@@ -6665,6 +6670,9 @@
       },
       "wss://polygon.gateway.tenderly.co": {
         "1793027677": "online"
+      },
+      "wss://rpc-mainnet.matic.quiknode.pro": {
+        "1798393598": "online"
       },
       "wss://rpc-polygon.blockmachine.io": {
         "1797307158": "online"
