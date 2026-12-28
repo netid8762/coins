@@ -32127,13 +32127,11 @@
             },
             {
                 "url": "allingas.peercoinexplorer.net:50002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
+                "protocol": "SSL"
             },
             {
                 "url": "allingas.peercoinexplorer.net:50004",
-                "protocol": "WSS",
-                "disable_cert_verification": true
+                "protocol": "WSS"
             },
             {
                 "url": "electrum.peercoinexplorer.net:50002",
@@ -47028,9 +47026,9 @@
         "coinpaprika_id": "xpm-primecoin",
         "coingecko_id": "primecoin",
         "livecoinwatch_id": "XPM",
-        "explorer_url": "https://www.blockseek.io/xpm/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
+        "explorer_url": "https://chainz.cryptoid.info/xpm/",
+        "explorer_tx_url": "tx.dws?",
+        "explorer_address_url": "address.dws?",
         "supported": [],
         "active": false,
         "is_testnet": false,
@@ -47077,7 +47075,7 @@
                 "protocol": "WSS"
             }
         ],
-        "explorer_block_url": "block/"
+        "explorer_block_url": "block.dws?"
     },
     "XRG": {
         "coin": "XRG",
