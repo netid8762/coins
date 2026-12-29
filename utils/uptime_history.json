@@ -8247,7 +8247,8 @@
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
         "1798542094": "online",
-        "1798547176": "offline"
+        "1798547176": "offline",
+        "1798549775": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8808,7 +8809,8 @@
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
         "1798542094": "online",
-        "1798547176": "offline"
+        "1798547176": "offline",
+        "1798549775": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -9125,7 +9127,8 @@
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745": {
         "1798542094": "online",
         "1798545056": "offline",
-        "1798547176": "online"
+        "1798547176": "online",
+        "1798549775": "offline"
       },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",

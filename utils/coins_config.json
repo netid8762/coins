@@ -95,11 +95,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -108,6 +108,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -542,11 +545,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -555,6 +558,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -828,11 +834,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -841,6 +847,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -891,11 +900,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -904,6 +913,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -954,11 +966,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -967,6 +979,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1135,11 +1150,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -1148,6 +1163,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1429,11 +1447,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -1442,6 +1460,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1669,11 +1690,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -1682,6 +1703,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1994,11 +2018,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -2007,6 +2031,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -2145,11 +2172,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -2158,6 +2185,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -2505,11 +2535,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -2518,6 +2548,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -2898,11 +2931,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -2911,6 +2944,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3016,11 +3052,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -3029,6 +3065,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3187,11 +3226,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -3200,6 +3239,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3417,11 +3459,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -3430,6 +3472,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3480,11 +3525,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -3493,6 +3538,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3715,11 +3763,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -3728,6 +3776,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -4436,11 +4487,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -4449,6 +4500,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -4613,11 +4667,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -4626,6 +4680,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -4774,11 +4831,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -4787,6 +4844,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -5318,11 +5378,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -5331,6 +5391,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -5560,11 +5623,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -5573,6 +5636,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -5728,11 +5794,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -5741,6 +5807,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -6087,11 +6156,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -6100,6 +6169,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -6816,11 +6888,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -6829,6 +6901,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -6954,11 +7029,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -6967,6 +7042,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -7368,11 +7446,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -7381,6 +7459,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -7765,11 +7846,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -7778,6 +7859,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -8005,11 +8089,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -8018,6 +8102,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -8649,11 +8736,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -8662,6 +8749,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -8772,11 +8862,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -8785,6 +8875,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -9089,11 +9182,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -9102,6 +9195,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -9472,11 +9568,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -9485,6 +9581,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -9590,11 +9689,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -9603,6 +9702,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -10433,11 +10535,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -10446,6 +10548,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -10490,11 +10595,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -10503,6 +10608,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -10808,11 +10916,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -10821,6 +10929,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -11571,11 +11682,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -11584,6 +11695,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -11931,11 +12045,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -11944,6 +12058,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -12259,11 +12376,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -12272,6 +12389,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -12381,11 +12501,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -12394,6 +12514,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -13115,11 +13238,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -13128,6 +13251,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -13220,11 +13346,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -13233,6 +13359,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -13283,11 +13412,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -13296,6 +13425,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -13527,11 +13659,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -13540,6 +13672,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -13590,11 +13725,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -13603,6 +13738,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -14121,11 +14259,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -14134,6 +14272,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -14231,11 +14372,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -14244,6 +14385,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -14533,11 +14677,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -14546,6 +14690,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -15854,11 +16001,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -15867,6 +16014,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16026,11 +16176,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -16039,6 +16189,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16150,11 +16303,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -16163,6 +16316,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16417,11 +16573,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -16430,6 +16586,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16943,11 +17102,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -16956,6 +17115,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -17144,11 +17306,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -17157,6 +17319,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -17259,11 +17424,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -17272,6 +17437,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -17487,11 +17655,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -17500,6 +17668,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -17773,11 +17944,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -17786,6 +17957,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -17898,11 +18072,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -17911,6 +18085,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -18364,11 +18541,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -18377,6 +18554,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -18428,11 +18608,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -18441,6 +18621,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -18846,11 +19029,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -18859,6 +19042,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -18904,11 +19090,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -18917,6 +19103,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -19645,11 +19834,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -19658,6 +19847,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20157,11 +20349,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -20170,6 +20362,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20332,11 +20527,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -20345,6 +20540,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20910,11 +21108,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -20923,6 +21121,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21251,11 +21452,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -21264,6 +21465,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21371,11 +21575,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -21384,6 +21588,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21490,11 +21697,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -21503,6 +21710,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21553,11 +21763,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -21566,6 +21776,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21717,11 +21930,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -21730,6 +21943,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21838,11 +22054,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -21851,6 +22067,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22058,11 +22277,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -22071,6 +22290,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22501,11 +22723,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -22514,6 +22736,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22719,11 +22944,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -22732,6 +22957,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22840,11 +23068,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -22853,6 +23081,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -23066,11 +23297,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -23079,6 +23310,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -23166,11 +23400,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -23179,6 +23413,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -23407,11 +23644,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -23420,6 +23657,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24147,11 +24387,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -24160,6 +24400,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24612,11 +24855,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -24625,6 +24868,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24784,11 +25030,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -24797,6 +25043,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24842,11 +25091,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -24855,6 +25104,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24968,11 +25220,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -24981,6 +25233,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -25150,11 +25405,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -25163,6 +25418,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -25327,11 +25585,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -25340,6 +25598,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -25773,11 +26034,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -25786,6 +26047,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -25942,11 +26206,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -25955,6 +26219,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -26250,11 +26517,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -26263,6 +26530,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -27069,11 +27339,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -27082,6 +27352,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -27184,11 +27457,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -27197,6 +27470,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -27296,11 +27572,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -27309,6 +27585,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -27642,11 +27921,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -27655,6 +27934,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -28393,11 +28675,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -28406,6 +28688,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -28456,11 +28741,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -28469,6 +28754,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -28659,11 +28947,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -28672,6 +28960,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -29447,11 +29738,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -29460,6 +29751,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -29687,11 +29981,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -29700,6 +29994,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -29808,11 +30105,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -29821,6 +30118,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -30100,11 +30400,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -30113,6 +30413,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -30780,11 +31083,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -30793,6 +31096,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -30901,11 +31207,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -30914,6 +31220,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -31789,11 +32098,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -31802,6 +32111,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -32258,11 +32570,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -32271,6 +32583,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -32886,11 +33201,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -32899,6 +33214,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35312,11 +35630,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -35325,6 +35643,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35739,11 +36060,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -35752,6 +36073,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35893,11 +36217,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -35906,6 +36230,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35957,11 +36284,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -35970,6 +36297,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -36129,11 +36459,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -36142,6 +36472,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -36360,11 +36693,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -36373,6 +36706,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -36650,11 +36986,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -36663,6 +36999,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -36829,11 +37168,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -36842,6 +37181,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -37119,11 +37461,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -37132,6 +37474,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -37349,11 +37694,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -37362,6 +37707,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -37406,11 +37754,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -37419,6 +37767,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -37629,11 +37980,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -37642,6 +37993,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -38374,11 +38728,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -38387,6 +38741,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -38854,11 +39211,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -38867,6 +39224,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39042,11 +39402,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -39055,6 +39415,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39153,11 +39516,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -39166,6 +39529,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39417,11 +39783,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -39430,6 +39796,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39592,11 +39961,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -39605,6 +39974,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39877,11 +40249,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -39890,6 +40262,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -40401,11 +40776,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -40414,6 +40789,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -40696,11 +41074,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -40709,6 +41087,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -40993,11 +41374,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -41006,6 +41387,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -41516,6 +41900,9 @@
                 "url": "https://50.rpc.thirdweb.com"
             },
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
+            },
+            {
                 "url": "https://rpc.ankr.com/xdc"
             },
             {
@@ -41620,11 +42007,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -41633,6 +42020,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -41795,11 +42185,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -41808,6 +42198,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -42316,11 +42709,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -42329,6 +42722,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -42856,11 +43252,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -42869,6 +43265,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -43145,11 +43544,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -43158,6 +43557,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -43553,11 +43955,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -43566,6 +43968,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -43848,11 +44253,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -43861,6 +44266,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -44319,11 +44727,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -44332,6 +44740,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -44849,11 +45260,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -44862,6 +45273,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -45028,11 +45442,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -45041,6 +45455,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -45433,11 +45850,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -45446,6 +45863,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -45552,6 +45972,9 @@
         "nodes": [
             {
                 "url": "https://50.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
             },
             {
                 "url": "https://rpc.ankr.com/xdc"
@@ -45796,11 +46219,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -45809,6 +46232,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -45977,11 +46403,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -45990,6 +46416,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -46341,9 +46770,6 @@
                 "url": "https://9745.rpc.thirdweb.com"
             },
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745"
-            },
-            {
                 "url": "https://plasma.api.onfinality.io/public",
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
@@ -46525,11 +46951,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -46538,6 +46964,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -46882,11 +47311,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -46895,6 +47324,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -47002,11 +47434,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -47015,6 +47447,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -47257,11 +47692,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -47270,6 +47705,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -47434,11 +47872,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -47447,6 +47885,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -47664,11 +48105,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -47677,6 +48118,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -48004,11 +48448,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -48017,6 +48461,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -48645,11 +49092,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -48658,6 +49105,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -48752,11 +49202,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -48765,6 +49215,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -50128,11 +50581,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -50141,6 +50594,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -50243,11 +50699,11 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
             },
             {
                 "url": "https://bsc-rpc.blockreq.com",
@@ -50256,6 +50712,9 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
