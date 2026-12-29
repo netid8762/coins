@@ -862,6 +862,9 @@
   "BNB": {
     "all": {},
     "by_server": {
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56": {
+        "1798542094": "online"
+      },
       "https://bnb-mainnet.g.alchemy.com/public": {
         "1797307158": "online"
       },
@@ -912,6 +915,9 @@
       "https://rpc-bsc.blockmachine.io": {
         "1797240033": "online"
       },
+      "https://rpc.nodeflare.app/bnb/public": {
+        "1798542094": "online"
+      },
       "wss://bnb.electrum1.cipig.net:38655": {
         "1796913805": "online"
       },
@@ -929,6 +935,9 @@
       },
       "wss://rpc-bsc.blockmachine.io": {
         "1797240033": "online"
+      },
+      "wss://rpc.nodeflare.app/bnb/ws/public": {
+        "1798542094": "online"
       }
     }
   },
@@ -2536,6 +2545,27 @@
     },
     "by_server": {
       "_metadata": {
+        "delecx.twinkykms.com:3339": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
+        "delecx.twinkykms.com:3341": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
+        "delecx.twinkykms.com:3342": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
         "elecx.kmsoftware.org:3339": {
           "contact": [
             {
@@ -2643,13 +2673,16 @@
         }
       },
       "delecx.twinkykms.com:3339": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798542094": "offline"
       },
       "delecx.twinkykms.com:3341": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798542094": "offline"
       },
       "delecx.twinkykms.com:3342": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798542094": "offline"
       },
       "elecx.kmsoftware.org:3339": {
         "1793027677": "offline"
@@ -3063,6 +3096,9 @@
       },
       "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public": {
         "1797240033": "online"
+      },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61": {
+        "1798542094": "offline"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -3676,6 +3712,9 @@
       "https://flare-api.flare.network/ext/C/rpc": {
         "1793027677": "online"
       },
+      "https://flare.gateway.tenderly.co": {
+        "1798542094": "online"
+      },
       "https://flare.rpc.thirdweb.com": {
         "1793027677": "online"
       },
@@ -3692,6 +3731,9 @@
       },
       "wss://flare-api.flare.network/ext/C/ws": {
         "1793027677": "online"
+      },
+      "wss://flare.gateway.tenderly.co": {
+        "1798542094": "online"
       },
       "wss://stylish-light-theorem.flare-mainnet.quiknode.pro/ext/bc/C/ws": {
         "1793027677": "online"
@@ -3894,7 +3936,8 @@
         "1797556355": "online",
         "1797919631": "offline",
         "1797982453": "online",
-        "1798447032": "offline"
+        "1798447032": "offline",
+        "1798542094": "online"
       },
       "wss://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -4123,6 +4166,9 @@
         "1797087481": "online",
         "1797295570": "offline"
       },
+      "https://hyperliquid.web3cdn.rest": {
+        "1798542094": "offline"
+      },
       "https://rpc.hyperlend.finance": {
         "1796956636": "online"
       },
@@ -4132,6 +4178,9 @@
       "https://rpc.hypurrscan.io": {
         "1793027677": "online"
       },
+      "https://rpc.nodeflare.app/hl/public": {
+        "1798542094": "online"
+      },
       "https://rpc.swiftnodes.io/rpc/hyperliquid": {
         "1798031333": "online"
       },
@@ -4140,6 +4189,12 @@
       },
       "wss://hyperliquid.drpc.org": {
         "1793027677": "online"
+      },
+      "wss://hyperliquid.web3cdn.rest": {
+        "1798542094": "offline"
+      },
+      "wss://rpc.nodeflare.app/hl/ws/public": {
+        "1798542094": "online"
       },
       "wss://rpc.swiftnodes.io/ws/hyperliquid": {
         "1798031333": "online"
@@ -5675,6 +5730,9 @@
       "https://rpc-mantle.blockmachine.io": {
         "1793027677": "online"
       },
+      "https://rpc.mantle.quicknode.com": {
+        "1798542094": "online"
+      },
       "https://rpc.mantle.xyz": {
         "1793027677": "online"
       },
@@ -5686,12 +5744,18 @@
       },
       "wss://rpc-mantle.blockmachine.io": {
         "1797240033": "online"
+      },
+      "wss://rpc.mantle.quicknode.com": {
+        "1798542094": "online"
       }
     }
   },
   "MON": {
     "all": {},
     "by_server": {
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143": {
+        "1798542094": "online"
+      },
       "https://gm.monad.at.htw.tech": {
         "1793027677": "online"
       },
@@ -5706,6 +5770,9 @@
       },
       "https://monad-rpc.huginn.tech": {
         "1793027677": "online"
+      },
+      "https://monad.gateway.tenderly.co": {
+        "1798542094": "online"
       },
       "https://rpc-mainnet.monadinfra.com": {
         "1793027677": "online"
@@ -5724,6 +5791,9 @@
       },
       "wss://monad-mainnet-rpc.natsai.xyz": {
         "1797307158": "online"
+      },
+      "wss://monad.gateway.tenderly.co": {
+        "1798542094": "online"
       },
       "wss://wss.monad-rpc.huginn.tech": {
         "1793027677": "online"
@@ -7505,7 +7575,11 @@
         "1798083685": "online",
         "1798086650": "offline",
         "1798340756": "online",
-        "1798384019": "offline"
+        "1798384019": "offline",
+        "1798542094": "online"
+      },
+      "wss://lite.chain.opentensor.ai": {
+        "1798542094": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8141,7 +8215,11 @@
         "1798083685": "online",
         "1798086650": "offline",
         "1798340756": "online",
-        "1798384019": "offline"
+        "1798384019": "offline",
+        "1798542094": "online"
+      },
+      "wss://lite.chain.opentensor.ai": {
+        "1798542094": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794288677": "online"
@@ -8153,6 +8231,9 @@
     "by_server": {
       "https://50.rpc.thirdweb.com": {
         "1793027677": "online"
+      },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
+        "1798542094": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8203,6 +8284,9 @@
       "https://flare-api.flare.network/ext/C/rpc": {
         "1793027677": "online"
       },
+      "https://flare.gateway.tenderly.co": {
+        "1798542094": "online"
+      },
       "https://flare.rpc.thirdweb.com": {
         "1793027677": "online"
       },
@@ -8219,6 +8303,9 @@
       },
       "wss://flare-api.flare.network/ext/C/ws": {
         "1793027677": "online"
+      },
+      "wss://flare.gateway.tenderly.co": {
+        "1798542094": "online"
       },
       "wss://stylish-light-theorem.flare-mainnet.quiknode.pro/ext/bc/C/ws": {
         "1793027677": "online"
@@ -8672,6 +8759,12 @@
       "https://gnosis.drpc.org": {
         "1796956636": "online"
       },
+      "https://gnosis.gateway.tenderly.co": {
+        "1798542094": "online"
+      },
+      "https://rpc.gnosis.gateway.fm": {
+        "1798542094": "online"
+      },
       "https://rpc.gnosischain.com": {
         "1793027677": "online"
       },
@@ -8685,6 +8778,9 @@
       "wss://gnosis.drpc.org": {
         "1796956636": "online"
       },
+      "wss://gnosis.gateway.tenderly.co": {
+        "1798542094": "online"
+      },
       "wss://rpc.gnosischain.com/wss": {
         "1793027677": "online"
       }
@@ -8695,6 +8791,9 @@
     "by_server": {
       "https://50.rpc.thirdweb.com": {
         "1793027677": "online"
+      },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
+        "1798542094": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -9008,6 +9107,9 @@
       "https://9745.rpc.thirdweb.com": {
         "1793027677": "online"
       },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745": {
+        "1798542094": "online"
+      },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",
         "1797898371": "offline",
@@ -9030,6 +9132,12 @@
       },
       "wss://plasma.drpc.org": {
         "1793027677": "offline"
+      },
+      "wss://plasma.gateway.tenderly.co": {
+        "1798542094": "online"
+      },
+      "wss://rpc.plasma.to": {
+        "1798542094": "online"
       },
       "wss://rpc.swiftnodes.io/ws/plasma": {
         "1798031333": "online"
