@@ -3108,7 +3108,8 @@
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61": {
         "1798542094": "offline",
-        "1798545056": "online"
+        "1798545056": "online",
+        "1798547176": "offline"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -8245,7 +8246,8 @@
         "1793027677": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
-        "1798542094": "online"
+        "1798542094": "online",
+        "1798547176": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8805,7 +8807,8 @@
         "1793027677": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
-        "1798542094": "online"
+        "1798542094": "online",
+        "1798547176": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -9121,7 +9124,8 @@
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745": {
         "1798542094": "online",
-        "1798545056": "offline"
+        "1798545056": "offline",
+        "1798547176": "online"
       },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",

@@ -98,9 +98,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -548,9 +545,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -829,9 +823,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -895,9 +886,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -959,9 +947,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -1143,9 +1128,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -1442,9 +1424,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -1683,9 +1662,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -1965,9 +1941,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -2117,9 +2090,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -2415,9 +2385,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -2729,9 +2696,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -2848,9 +2812,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -3022,9 +2983,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -3257,9 +3215,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -3321,9 +3276,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -3559,9 +3511,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -4135,9 +4084,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -4315,9 +4261,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -4441,9 +4384,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -4850,9 +4790,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -5047,9 +4984,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -5216,9 +5150,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -5578,9 +5509,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -6128,9 +6056,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -6249,9 +6174,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -6488,9 +6410,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -6824,9 +6743,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -7065,9 +6981,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -7620,9 +7533,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -7744,9 +7654,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -7944,9 +7851,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -8281,9 +8185,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -8400,9 +8301,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -9161,9 +9059,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -9219,9 +9114,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -9458,9 +9350,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -10074,9 +9963,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -10338,9 +10224,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -10549,9 +10432,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -10672,9 +10552,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -11153,9 +11030,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -11257,9 +11131,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -11321,9 +11192,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -11512,9 +11380,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -11576,9 +11441,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -12112,9 +11974,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -12172,9 +12031,6 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
-            },
-            {
                 "url": "https://etc.etcdesktop.com"
             },
             {
@@ -12226,9 +12082,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -12531,9 +12384,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -13773,9 +13623,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -13948,9 +13795,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -14073,9 +13917,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -14271,9 +14112,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -14640,9 +14478,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -14808,9 +14643,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -14920,9 +14752,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -15153,9 +14982,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -15346,9 +15172,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -15472,9 +15295,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -15943,9 +15763,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -16008,9 +15825,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -16375,9 +16189,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -16434,9 +16245,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -17144,9 +16952,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -17611,9 +17416,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -17787,9 +17589,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -18308,9 +18107,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -18592,9 +18388,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -18713,9 +18506,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -18837,9 +18627,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -18901,9 +18688,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -19070,9 +18854,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -19192,9 +18973,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -19375,9 +19153,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -19695,9 +19470,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -19880,9 +19652,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -20002,9 +19771,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -20140,9 +19906,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -20241,9 +20004,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -20485,9 +20245,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -20958,9 +20715,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -21426,9 +21180,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -21601,9 +21352,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -21660,9 +21408,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -21789,9 +21534,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -21976,9 +21718,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -22154,9 +21893,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -22491,9 +22227,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -22661,9 +22394,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -22972,9 +22702,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -23586,9 +23313,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -23704,9 +23428,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -23817,9 +23538,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -24166,9 +23884,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -24897,9 +24612,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -24961,9 +24673,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -25095,9 +24804,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -25722,9 +25428,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -25908,9 +25611,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -26030,9 +25730,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -26325,9 +26022,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -26926,9 +26620,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -27048,9 +26739,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -27806,9 +27494,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -28267,9 +27952,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -28758,9 +28440,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -30713,9 +30392,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -31031,9 +30707,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -31188,9 +30861,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -31253,9 +30923,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -31428,9 +31095,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -31662,9 +31326,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -31957,9 +31618,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -32137,9 +31795,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -32432,9 +32087,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -32665,9 +32317,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -32723,9 +32372,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -32949,9 +32595,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -33595,9 +33238,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -34078,9 +33718,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -34245,9 +33882,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -34353,9 +33987,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -34622,9 +34253,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -34798,9 +34426,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -35086,9 +34711,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -35607,9 +35229,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -35891,9 +35510,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -36191,9 +35807,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -36716,9 +36329,6 @@
                 "url": "https://50.rpc.thirdweb.com"
             },
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
-            },
-            {
                 "url": "https://rpc.ankr.com/xdc"
             },
             {
@@ -36824,9 +36434,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -37002,9 +36609,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -37526,9 +37130,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -38071,9 +37672,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -38363,9 +37961,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -38622,9 +38217,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -38920,9 +38512,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -39252,9 +38841,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -39787,9 +39373,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -39967,9 +39550,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -40377,9 +39957,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -40496,9 +40073,6 @@
         "nodes": [
             {
                 "url": "https://50.rpc.thirdweb.com"
-            },
-            {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
             },
             {
                 "url": "https://rpc.ankr.com/xdc"
@@ -40680,9 +40254,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -40862,9 +40433,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -41116,6 +40684,9 @@
                 "url": "https://9745.rpc.thirdweb.com"
             },
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745"
+            },
+            {
                 "url": "https://plasma.api.onfinality.io/public",
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
@@ -41285,9 +40856,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -41647,9 +41215,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -41752,9 +41317,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -41948,9 +41510,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -42126,9 +41685,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -42359,9 +41915,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -42642,9 +42195,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -43192,9 +42742,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -43300,9 +42847,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
@@ -44633,9 +44177,6 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
-            },
-            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
@@ -44749,9 +44290,6 @@
         "nodes": [
             {
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
-            },
-            {
-                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
