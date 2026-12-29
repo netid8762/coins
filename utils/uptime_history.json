@@ -865,6 +865,9 @@
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56": {
         "1798542094": "online"
       },
+      "https://api.willow.tech/v1/rpc/56/public": {
+        "1798545056": "online"
+      },
       "https://bnb-mainnet.g.alchemy.com/public": {
         "1797307158": "online"
       },
@@ -887,6 +890,9 @@
         "1797982453": "online",
         "1798086650": "offline",
         "1798340756": "online"
+      },
+      "https://bsc-rpc.blockreq.com": {
+        "1798545056": "online"
       },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307158": "online"
@@ -920,6 +926,9 @@
       },
       "wss://bnb.electrum1.cipig.net:38655": {
         "1796913805": "online"
+      },
+      "wss://bsc-rpc.blockreq.com": {
+        "1798545056": "online"
       },
       "wss://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307158": "online"
@@ -3098,7 +3107,8 @@
         "1797240033": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61": {
-        "1798542094": "offline"
+        "1798542094": "offline",
+        "1798545056": "online"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -7576,7 +7586,8 @@
         "1798086650": "offline",
         "1798340756": "online",
         "1798384019": "offline",
-        "1798542094": "online"
+        "1798542094": "online",
+        "1798545056": "offline"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798542094": "online"
@@ -8216,7 +8227,8 @@
         "1798086650": "offline",
         "1798340756": "online",
         "1798384019": "offline",
-        "1798542094": "online"
+        "1798542094": "online",
+        "1798545056": "offline"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798542094": "online"
@@ -9108,7 +9120,8 @@
         "1793027677": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745": {
-        "1798542094": "online"
+        "1798542094": "online",
+        "1798545056": "offline"
       },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",
