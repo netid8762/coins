@@ -13,6 +13,7 @@ from urllib.parse import urlparse
 from websockets.asyncio.client import connect
 from logger import logger
 from solana_registry import scan_solana
+from electrum_pins import pin_list, spki_sha256_of_der_cert, validate_pins
 
 
 ignore_list = []
@@ -38,9 +39,10 @@ repo_path = script_path.replace("/utils", "")
 
 
 class ElectrumServer:
-    __slots__ = ("coin", "url", "port", "protocol", "result", "blockheight", "last_connection")
+    __slots__ = ("coin", "url", "port", "protocol", "result", "blockheight", "last_connection", "peer_cert")
     
     def __init__(self, coin, url, port, protocol):
+        self.peer_cert = None
         self.coin = coin
         self.url = url
         self.port = port
@@ -83,6 +85,7 @@ class ElectrumServer:
         try:
             with socket.create_connection((self.url, self.port)) as sock:
                 with context.wrap_socket(sock, server_hostname=self.url) as ssock:
+                    self.peer_cert = ssock.getpeercert(binary_form=True)
                     # Handshake
                     payload = {"id": 0, "method": "server.version", "params": ["kmd_coins_repo", ["1.4", "1.6"]]}
                     ssock.send(json.dumps(payload).encode() + b'\n')
@@ -362,8 +365,9 @@ class TronServer:
 
 
 class scan_thread(threading.Thread):
-    def __init__(self, coin, url, port=None, method=None, params=None, protocol='tcp', node_type='electrum', ws_url=None, api_url=None):
+    def __init__(self, coin, url, port=None, method=None, params=None, protocol='tcp', node_type='electrum', ws_url=None, api_url=None, pins=None):
         threading.Thread.__init__(self)
+        self.pins = pins
         self.coin = coin
         self.url = url
         self.port = port
@@ -377,7 +381,7 @@ class scan_thread(threading.Thread):
     def run(self):
         if self.node_type == 'electrum':
             if self.protocol == "ssl":
-                thread_electrum_ssl(self.coin, self.url, self.port, self.method, self.params)
+                thread_electrum_ssl(self.coin, self.url, self.port, self.method, self.params, self.pins)
             elif self.protocol == "tcp":
                 thread_electrum(self.coin, self.url, self.port, self.method, self.params)
             elif self.protocol == "wss":
@@ -436,7 +440,7 @@ def thread_electrum(coin, url, port, method, params):
         logger.warning(f"[TCP] {coin} {url}:{port} Failed! | {el.result}")
 
 
-def thread_electrum_ssl(coin, url, port, method, params):
+def thread_electrum_ssl(coin, url, port, method, params, pins=None):
     x = ElectrumServer(coin, url, port, "SSL")
     resp = x.ssl(method, params)
     el = parse_response(x, resp)
@@ -445,16 +449,27 @@ def thread_electrum_ssl(coin, url, port, method, params):
     cert_info = check_ssl_certificate_expiry(url, port)
     cert_days = cert_info.get("days_until_expiry") if isinstance(cert_info, dict) else None
     cert_error = cert_info.get("error") if isinstance(cert_info, dict) and "error" in cert_info else None
+
+    # Compare a configured spki_sha256 pin with the key the server presents
+    pin_info = {}
+    if pins and x.peer_cert:
+        try:
+            presented = spki_sha256_of_der_cert(x.peer_cert)
+            pin_info["spki_match"] = presented in pin_list(pins)
+            if not pin_info["spki_match"]:
+                logger.warning(f"[SSL] {coin} {url}:{port} spki_sha256 pin mismatch, server presents {presented}")
+        except Exception as e:
+            logger.warning(f"[SSL] {coin} {url}:{port} could not read the certificate key: {e}")
     
     if el.blockheight > 0:
         if coin not in passed_electrums_ssl:
             passed_electrums_ssl.update({coin: {}})
-        passed_electrums_ssl[coin][f"{url}:{port}"] = {"cert_days": cert_days, "cert_error": cert_error}
+        passed_electrums_ssl[coin][f"{url}:{port}"] = {"cert_days": cert_days, "cert_error": cert_error, **pin_info}
         logger.info(f"[SSL] {coin} {url}:{port} OK! Height: {el.blockheight}, SSL expires in {cert_days} days" if cert_days else f"[SSL] {coin} {url}:{port} OK! Height: {el.blockheight}")
     else:
         if coin not in failed_electrums_ssl:
             failed_electrums_ssl.update({coin: {}})
-        failed_electrums_ssl[coin].update({f"{url}:{port}": {"result": el.result, "cert_days": cert_days, "cert_error": cert_error}})
+        failed_electrums_ssl[coin].update({f"{url}:{port}": {"result": el.result, "cert_days": cert_days, "cert_error": cert_error, **pin_info}})
         logger.warning(f"[SSL] {coin} {url}:{port} Failed! | {el.result}")
 
 
@@ -731,7 +746,8 @@ def scan_electrums(electrum_dict):
                                 "blockchain.headers.subscribe",
                                 [],
                                 electrum["protocol"].lower(),
-                                node_type='electrum'
+                                node_type='electrum',
+                                pins=electrum.get("spki_sha256")
                             )
                         )
                     else:
@@ -852,6 +868,11 @@ def get_repo_electrums():
                 repo_electrums.update({coin: electrums})
         except json.decoder.JSONDecodeError:
             print(f"{coin} electrums failed to parse, exiting.")
+            sys.exit(1)
+        try:
+            validate_pins(coin, electrums)
+        except ValueError as e:
+            print(f"{e}, exiting.")
             sys.exit(1)
     return repo_electrums
 
@@ -1143,6 +1164,8 @@ def get_electrums_report():
                 ssl_info["ssl_days_left"] = cert_days if cert_days is not None else -1
                 if cert_error:
                     ssl_info["ssl_error"] = cert_error
+                if "spki_match" in passed_electrums_ssl[coin][i]:
+                    ssl_info["spki_match"] = passed_electrums_ssl[coin][i]["spki_match"]
                 results["utxo"][coin]["ssl"].update({i: ssl_info})
 
         if coin in failed_electrums_ssl:
@@ -1158,6 +1181,8 @@ def get_electrums_report():
                 ssl_info["ssl_days_left"] = cert_days if cert_days is not None else -1
                 if cert_error:
                     ssl_info["ssl_error"] = cert_error
+                if "spki_match" in failed_electrums_ssl[coin][i]:
+                    ssl_info["spki_match"] = failed_electrums_ssl[coin][i]["spki_match"]
                 results["utxo"][coin]["ssl"].update({i: ssl_info})
 
         if coin in passed_electrums_wss:
