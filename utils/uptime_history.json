@@ -160,8 +160,14 @@
         "1797748783": "offline",
         "1797842254": "online"
       },
+      "https://rpc.lavenderfive.com/cosmoshub": {
+        "1798757035": "online"
+      },
       "wss://cosmos-rpc.publicnode.com/websocket": {
         "1793027677": "online"
+      },
+      "wss://rpc.lavenderfive.com/cosmoshub/websocket": {
+        "1798757035": "online"
       }
     }
   },
@@ -3262,6 +3268,9 @@
   "EWT": {
     "all": {},
     "by_server": {
+      "https://246.rpc.thirdweb.com": {
+        "1798757035": "online"
+      },
       "https://rpc.energyweb.org": {
         "1793027677": "online"
       },
@@ -3514,15 +3523,18 @@
       },
       "electrumx1.fujicoin.org:50001": {
         "1793027677": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798757035": "online"
       },
       "electrumx1.fujicoin.org:50003": {
         "1793027677": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798757035": "online"
       },
       "electrumx1.fujicoin.org:50005": {
         "1793027677": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798757035": "online"
       },
       "electrumx2.fujicoin.org:50001": {
         "1793027677": "online"
@@ -3565,15 +3577,18 @@
       },
       "electrumx1.fujicoin.org:50001": {
         "1793027677": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798757035": "online"
       },
       "electrumx1.fujicoin.org:50003": {
         "1793027677": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798757035": "online"
       },
       "electrumx1.fujicoin.org:50005": {
         "1793027677": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798757035": "online"
       },
       "electrumx2.fujicoin.org:50001": {
         "1793027677": "online"

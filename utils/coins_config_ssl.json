@@ -2037,6 +2037,10 @@
             },
             {
                 "url": "https://rpc.cosmos.directory/cosmoshub"
+            },
+            {
+                "url": "https://rpc.lavenderfive.com/cosmoshub",
+                "ws_url": "wss://rpc.lavenderfive.com/cosmoshub/websocket"
             }
         ],
         "explorer_block_url": "block/",
@@ -13504,6 +13508,9 @@
         "fallback_swap_contract": "0x304896fc2F242f13dd852b412E7B60C5F495B79c",
         "nodes": [
             {
+                "url": "https://246.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://rpc.energyweb.org",
                 "ws_url": "wss://rpc.energyweb.org/ws"
             }
@@ -14561,6 +14568,15 @@
         },
         "electrum": [
             {
+                "url": "electrumx1.fujicoin.org:50003",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "motty#8318"
+                    }
+                ]
+            },
+            {
                 "url": "electrumx2.fujicoin.org:50003",
                 "protocol": "SSL",
                 "contact": [
@@ -14613,6 +14629,15 @@
             "homepage": "https://fujicoin.org"
         },
         "electrum": [
+            {
+                "url": "electrumx1.fujicoin.org:50003",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "motty#8318"
+                    }
+                ]
+            },
             {
                 "url": "electrumx2.fujicoin.org:50003",
                 "protocol": "SSL",
