@@ -5050,6 +5050,7 @@
         "mm2": 1,
         "chain_id": 56,
         "logs_block_range": 10000,
+        "fee_estimate_cache_secs": 600,
         "max_eth_tx_type": 0,
         "required_confirmations": 3,
         "protocol": {
@@ -12229,6 +12230,9 @@
         "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
+            {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
+            },
             {
                 "url": "https://etc.etcdesktop.com"
             },
@@ -24506,9 +24510,6 @@
         "swap_contract_address": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
-            {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143"
-            },
             {
                 "url": "https://infra.originstake.com/monad/evm"
             },
@@ -41284,9 +41285,6 @@
         "nodes": [
             {
                 "url": "https://9745.rpc.thirdweb.com"
-            },
-            {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745"
             },
             {
                 "url": "https://plasma.api.onfinality.io/public",
