@@ -774,7 +774,8 @@
         "1795955536": "online",
         "1796231220": "offline",
         "1796474051": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798707095": "online"
       },
       "bitnet.outsidethebox.top:50004": {
         "1793027677": "offline",
@@ -3121,7 +3122,8 @@
         "1798542094": "offline",
         "1798545056": "online",
         "1798547176": "offline",
-        "1798658177": "online"
+        "1798658177": "online",
+        "1798707095": "offline"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -3947,7 +3949,8 @@
         "1793027677": "online",
         "1796497157": "offline",
         "1796660117": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798707095": "online"
       },
       "https://moonbeam.drpc.org": {
         "1793615609": "online",
@@ -4180,6 +4183,9 @@
       "https://hyperliquid-rpc.publicnode.com": {
         "1794288677": "online"
       },
+      "https://hyperliquid.api.onfinality.io/evm/public": {
+        "1798707095": "online"
+      },
       "https://hyperliquid.api.pocket.network": {
         "1797307158": "online"
       },
@@ -4218,6 +4224,9 @@
       },
       "wss://hyperliquid-rpc.publicnode.com": {
         "1797240033": "online"
+      },
+      "wss://hyperliquid.api.onfinality.io/evm/public-ws": {
+        "1798707095": "offline"
       },
       "wss://hyperliquid.drpc.org": {
         "1793027677": "online"
@@ -7569,7 +7578,8 @@
       },
       "https://bittensor.web3cdn.rest": {
         "1794288677": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798707095": "online"
       },
       "https://lb.routeme.sh/rpc/evm/964": {
         "1793027677": "offline",
@@ -8214,7 +8224,8 @@
       },
       "https://bittensor.web3cdn.rest": {
         "1794288677": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798707095": "online"
       },
       "https://lb.routeme.sh/rpc/evm/964": {
         "1793027677": "offline",
@@ -8288,7 +8299,8 @@
         "1798542094": "online",
         "1798547176": "offline",
         "1798549775": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798707095": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8853,7 +8865,8 @@
         "1798542094": "online",
         "1798547176": "offline",
         "1798549775": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798707095": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -9173,7 +9186,8 @@
         "1798545056": "offline",
         "1798547176": "online",
         "1798549775": "offline",
-        "1798658177": "online"
+        "1798658177": "online",
+        "1798707095": "offline"
       },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",
