@@ -983,17 +983,20 @@
       "electrumserver01.globalboost.info:50011": {
         "1793027677": "online",
         "1793995765": "offline",
-        "1794079597": "online"
+        "1794079597": "online",
+        "1798737938": "offline"
       },
       "electrumserver01.globalboost.info:50013": {
         "1793027677": "online",
         "1793995765": "offline",
-        "1794079597": "online"
+        "1794079597": "online",
+        "1798737938": "offline"
       },
       "electrumserver01.globalboost.info:50014": {
         "1793027677": "online",
         "1793995765": "offline",
-        "1794079597": "online"
+        "1794079597": "online",
+        "1798737938": "offline"
       },
       "electrumserver02.globalboost.info:50011": {
         "1793027677": "online"
@@ -3486,14 +3489,40 @@
       "1793027677": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrumx1.fujicoin.org:50001": {
+          "contact": [
+            {
+              "discord": "motty#8318"
+            }
+          ]
+        },
+        "electrumx1.fujicoin.org:50003": {
+          "contact": [
+            {
+              "discord": "motty#8318"
+            }
+          ]
+        },
+        "electrumx1.fujicoin.org:50005": {
+          "contact": [
+            {
+              "discord": "motty#8318"
+            }
+          ]
+        }
+      },
       "electrumx1.fujicoin.org:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrumx1.fujicoin.org:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrumx1.fujicoin.org:50005": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrumx2.fujicoin.org:50001": {
         "1793027677": "online"
@@ -3511,14 +3540,40 @@
       "1793027677": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrumx1.fujicoin.org:50001": {
+          "contact": [
+            {
+              "discord": "motty#8318"
+            }
+          ]
+        },
+        "electrumx1.fujicoin.org:50003": {
+          "contact": [
+            {
+              "discord": "motty#8318"
+            }
+          ]
+        },
+        "electrumx1.fujicoin.org:50005": {
+          "contact": [
+            {
+              "discord": "motty#8318"
+            }
+          ]
+        }
+      },
       "electrumx1.fujicoin.org:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrumx1.fujicoin.org:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrumx1.fujicoin.org:50005": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrumx2.fujicoin.org:50001": {
         "1793027677": "online"
@@ -4271,6 +4326,44 @@
               "discord": "475820011634819072"
             }
           ]
+        },
+        "il9p.electrumx.transcenders.name:50002": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "InfiniLooP"
+            },
+            {
+              "github": "WikiMin3R"
+            }
+          ]
+        },
+        "il9p.electrumx.transcenders.name:50003": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "InfiniLooP"
+            },
+            {
+              "github": "WikiMin3R"
+            }
+          ]
         }
       },
       "electrum1.getlynx.io:9452": {
@@ -4301,10 +4394,12 @@
         "1793027677": "online"
       },
       "il9p.electrumx.transcenders.name:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "il9p.electrumx.transcenders.name:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       }
     }
   },
@@ -5805,7 +5900,8 @@
         "1798542094": "online",
         "1798708439": "offline",
         "1798709620": "online",
-        "1798716319": "offline"
+        "1798716319": "offline",
+        "1798737938": "online"
       },
       "https://gm.monad.at.htw.tech": {
         "1793027677": "online"
@@ -6390,20 +6486,103 @@
   },
   "NVC": {
     "all": {
-      "1793027677": "online"
+      "1793027677": "online",
+      "1798737938": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "electrumx.nvc.ewmcx.org:50002": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        },
+        "electrumx.nvc.ewmcx.org:50003": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        },
+        "failover.nvc.ewmcx.biz:50002": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        },
+        "failover.nvc.ewmcx.biz:50003": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        }
+      },
       "electrumx.nvc.ewmcx.org:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrumx.nvc.ewmcx.org:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "failover.nvc.ewmcx.biz:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "failover.nvc.ewmcx.biz:50003": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       }
     }
   },
@@ -7242,6 +7421,46 @@
     },
     "by_server": {
       "_metadata": {
+        "electrum1.runebase.io:50001": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
+        "electrum2.runebase.io:50001": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
+        "electrum2.runebase.io:50002": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
+        "electrum2.runebase.io:50004": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
         "electrum4.runebase.io:50001": {
           "contact": [
             {
@@ -7274,16 +7493,20 @@
         }
       },
       "electrum1.runebase.io:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrum2.runebase.io:50001": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrum2.runebase.io:50002": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrum2.runebase.io:50004": {
-        "1793027677": "online"
+        "1793027677": "online",
+        "1798737938": "offline"
       },
       "electrum3.runebase.io:50001": {
         "1793027677": "online"
@@ -7639,7 +7862,8 @@
         "1798340756": "online",
         "1798384019": "offline",
         "1798542094": "online",
-        "1798545056": "offline"
+        "1798545056": "offline",
+        "1798737938": "online"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798542094": "online"
@@ -8285,7 +8509,8 @@
         "1798340756": "online",
         "1798384019": "offline",
         "1798542094": "online",
-        "1798545056": "offline"
+        "1798545056": "offline",
+        "1798737938": "online"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798542094": "online"
@@ -8307,7 +8532,8 @@
         "1798549775": "online",
         "1798658177": "offline",
         "1798707095": "online",
-        "1798708439": "offline"
+        "1798708439": "offline",
+        "1798737938": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8339,7 +8565,8 @@
         "1795510787": "online",
         "1797559144": "offline",
         "1797610086": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798737938": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
@@ -8874,7 +9101,8 @@
         "1798549775": "online",
         "1798658177": "offline",
         "1798707095": "online",
-        "1798708439": "offline"
+        "1798708439": "offline",
+        "1798737938": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8906,7 +9134,8 @@
         "1795510787": "online",
         "1797559144": "offline",
         "1797610086": "online",
-        "1798658177": "offline"
+        "1798658177": "offline",
+        "1798737938": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
