@@ -3123,7 +3123,8 @@
         "1798545056": "online",
         "1798547176": "offline",
         "1798658177": "online",
-        "1798707095": "offline"
+        "1798707095": "offline",
+        "1798708439": "online"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -5799,7 +5800,8 @@
     "all": {},
     "by_server": {
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143": {
-        "1798542094": "online"
+        "1798542094": "online",
+        "1798708439": "offline"
       },
       "https://gm.monad.at.htw.tech": {
         "1793027677": "online"
@@ -8300,7 +8302,8 @@
         "1798547176": "offline",
         "1798549775": "online",
         "1798658177": "offline",
-        "1798707095": "online"
+        "1798707095": "online",
+        "1798708439": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8866,7 +8869,8 @@
         "1798547176": "offline",
         "1798549775": "online",
         "1798658177": "offline",
-        "1798707095": "online"
+        "1798707095": "online",
+        "1798708439": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
