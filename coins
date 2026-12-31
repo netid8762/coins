@@ -5589,7 +5589,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 14,
-    "logs_block_range": 100000,
+    "logs_block_range": 10000,
     "required_confirmations": 5,
     "avg_blocktime": 1.2,
     "protocol": {
