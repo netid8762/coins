@@ -5070,6 +5070,16 @@
                 ]
             },
             {
+                "url": "bitnet.outsidethebox.top:50002",
+                "protocol": "SSL",
+                "disable_cert_verification": true,
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
                 "url": "bitnet.outsidethebox.top:50004",
                 "protocol": "WSS",
                 "disable_cert_verification": true,
@@ -14370,9 +14380,6 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
-            },
-            {
                 "url": "https://etc.etcdesktop.com"
             },
             {
@@ -21107,6 +21114,10 @@
             {
                 "url": "https://hyperliquid-rpc.publicnode.com",
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
+            },
+            {
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
                 "url": "https://hyperliquid.api.pocket.network"
@@ -28728,6 +28739,9 @@
             {
                 "url": "https://moonbeam.api.onfinality.io/public",
                 "ws_url": "wss://moonbeam.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://moonbeam.api.pocket.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -38788,6 +38802,10 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://lite.chain.opentensor.ai",
                 "ws_url": "wss://lite.chain.opentensor.ai"
             },
@@ -41769,11 +41787,11 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.api.pocket.network"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.pocket.network"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
@@ -42066,6 +42084,10 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://lite.chain.opentensor.ai",
                 "ws_url": "wss://lite.chain.opentensor.ai"
             },
@@ -42113,6 +42135,9 @@
         "nodes": [
             {
                 "url": "https://50.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
             },
             {
                 "url": "https://rpc.ankr.com/xdc"
@@ -42530,11 +42555,11 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.api.pocket.network"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.pocket.network"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
@@ -43659,11 +43684,11 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.api.pocket.network"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.pocket.network"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
@@ -46218,6 +46243,9 @@
                 "url": "https://50.rpc.thirdweb.com"
             },
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
+            },
+            {
                 "url": "https://rpc.ankr.com/xdc"
             },
             {
@@ -47011,9 +47039,6 @@
         "nodes": [
             {
                 "url": "https://9745.rpc.thirdweb.com"
-            },
-            {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745"
             },
             {
                 "url": "https://plasma.api.onfinality.io/public",
