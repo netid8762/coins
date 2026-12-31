@@ -3124,7 +3124,8 @@
         "1798547176": "offline",
         "1798658177": "online",
         "1798707095": "offline",
-        "1798708439": "online"
+        "1798708439": "online",
+        "1798709620": "offline"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -5801,7 +5802,8 @@
     "by_server": {
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143": {
         "1798542094": "online",
-        "1798708439": "offline"
+        "1798708439": "offline",
+        "1798709620": "online"
       },
       "https://gm.monad.at.htw.tech": {
         "1793027677": "online"
@@ -9191,7 +9193,8 @@
         "1798547176": "online",
         "1798549775": "offline",
         "1798658177": "online",
-        "1798707095": "offline"
+        "1798707095": "offline",
+        "1798709620": "online"
       },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",

@@ -14380,9 +14380,6 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
-            },
-            {
                 "url": "https://etc.etcdesktop.com"
             },
             {
@@ -28269,6 +28266,9 @@
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143"
+            },
+            {
                 "url": "https://infra.originstake.com/monad/evm"
             },
             {
@@ -28645,53 +28645,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "GLMR": {
-        "coin": "GLMR",
-        "type": "Moonbeam",
-        "name": "Moonbeam",
-        "coinpaprika_id": "glmr-moonbeam",
-        "coingecko_id": "moonbeam",
-        "livecoinwatch_id": "GLMR",
-        "explorer_url": "https://moonscan.io/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": true,
-        "fname": "Moonbeam",
-        "rpcport": 80,
-        "mm2": 1,
-        "chain_id": 1284,
-        "max_eth_tx_type": 2,
-        "required_confirmations": 3,
-        "avg_blocktime": 15,
-        "protocol": {
-            "type": "ETH",
-            "protocol_data": {
-                "chain_id": 1284
-            }
-        },
-        "derivation_path": "m/44'/60'",
-        "trezor_coin": "Moonbeam",
-        "links": {
-            "homepage": "https://moonbeam.network/networks/moonbeam/"
-        },
-        "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
-        "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
-        "nodes": [
-            {
-                "url": "https://moonbeam.api.onfinality.io/public",
-                "ws_url": "wss://moonbeam.api.onfinality.io/public-ws"
-            },
-            {
-                "url": "https://moonbeam.api.pocket.network"
-            }
-        ],
-        "explorer_block_url": "block/",
-        "binance_id": "GLMR"
     },
     "NAV": {
         "coin": "NAV",
@@ -46979,6 +46932,9 @@
         "nodes": [
             {
                 "url": "https://9745.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745"
             },
             {
                 "url": "https://plasma.api.onfinality.io/public",
