@@ -4367,6 +4367,7 @@
         "mm2": 1,
         "chain_id": 56,
         "logs_block_range": 10000,
+        "fee_estimate_cache_secs": 600,
         "max_eth_tx_type": 0,
         "required_confirmations": 3,
         "protocol": {
