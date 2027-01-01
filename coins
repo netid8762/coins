@@ -850,9 +850,10 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 43114,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 50000,
     "required_confirmations": 3,
-    "avg_blocktime": 2.4,
+    "avg_blocktime": 1.1,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -1841,6 +1842,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 56,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 10000,
     "fee_estimate_cache_secs": 600,
     "max_eth_tx_type": 0,
@@ -1881,11 +1883,12 @@
     "fname": "RSK Smart Bitcoin",
     "sign_message_prefix": "RSK Signed Message:\n",
     "wallet_only": true,
-    "avg_blocktime": 6,
+    "avg_blocktime": 30,
     "rpcport": 80,
     "mm2": 1,
     "alias_ticker": "BTC",
     "chain_id": 30,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "required_confirmations": 1,
     "protocol": {
       "type": "ETH",
@@ -4533,10 +4536,11 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 61,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 5000,
     "max_eth_tx_type": 2,
     "required_confirmations": 3,
-    "avg_blocktime": 15,
+    "avg_blocktime": 14,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -4574,9 +4578,10 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 1,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "sign_message_prefix": "Ethereum Signed Message:\n",
     "required_confirmations": 3,
-    "avg_blocktime": 15,
+    "avg_blocktime": 12,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -4614,9 +4619,10 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 42161,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 100000,
     "required_confirmations": 10,
-    "avg_blocktime": 0.25,
+    "avg_blocktime": 0.29,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -4638,6 +4644,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 8453,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 5000,
     "required_confirmations": 10,
     "avg_blocktime": 0.2,
@@ -5589,6 +5596,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 14,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 10000,
     "required_confirmations": 5,
     "avg_blocktime": 1.2,
@@ -6741,6 +6749,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 999,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 999,
     "required_confirmations": 5,
     "avg_blocktime": 1,
@@ -7301,6 +7310,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 321,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 100000,
     "max_eth_tx_type": 2,
     "required_confirmations": 3,
@@ -8472,8 +8482,9 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 137,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 10000,
-    "avg_blocktime": 1.8,
+    "avg_blocktime": 1.5,
     "required_confirmations": 20,
     "protocol": {
       "type": "ETH",
@@ -8986,6 +8997,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 5000,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 10000,
     "required_confirmations": 5,
     "avg_blocktime": 2,
@@ -9010,6 +9022,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 143,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "required_confirmations": 5,
     "avg_blocktime": 0.3,
     "protocol": {
@@ -9849,7 +9862,7 @@
     "max_eth_tx_type": 0,
     "sign_message_prefix": "Ethereum Signed Message:\n",
     "required_confirmations": 3,
-    "avg_blocktime": 13,
+    "avg_blocktime": 12,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -12053,7 +12066,7 @@
     "chain_id": 10000,
     "logs_block_range": 100000,
     "required_confirmations": 3,
-    "avg_blocktime": 6,
+    "avg_blocktime": 11.5,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -12260,6 +12273,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 964,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 5000,
     "required_confirmations": 3,
     "avg_blocktime": 12,
@@ -14745,6 +14759,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 100,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 9999,
     "required_confirmations": 5,
     "avg_blocktime": 5,
@@ -14770,7 +14785,7 @@
     "chain_id": 50,
     "logs_block_range": 9999,
     "required_confirmations": 5,
-    "avg_blocktime": 2,
+    "avg_blocktime": 2.6,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -14998,6 +15013,7 @@
     "rpcport": 80,
     "mm2": 1,
     "chain_id": 9745,
+    "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 10000,
     "required_confirmations": 5,
     "avg_blocktime": 1,
