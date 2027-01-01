@@ -94,9 +94,9 @@
         "electrum.junkiewally.xyz:50004": 66,
         "electrum.junkiewally.xyz:50005": 66,
         "electrum3.kiirocoin.org:50004": 66,
-        "electrum.kmdclassic.com:50001": 60,
-        "electrum.kmdclassic.com:50002": 60,
-        "electrum.kmdclassic.com:50004": 60,
+        "electrum.kmdclassic.com:50001": 61,
+        "electrum.kmdclassic.com:50002": 61,
+        "electrum.kmdclassic.com:50004": 61,
         "electrum01.lc2.online:50001": 66,
         "electrum01.lc2.online:50002": 66,
         "electrum01.lc2.online:50004": 66,
@@ -116,7 +116,7 @@
         "electrum2.minersworld.org:50004": 66,
         "electrum4.nav.community:40002": 66,
         "electrum4.nav.community:40004": 66,
-        "pink-one.ewm-cx.net:50001": 46,
+        "pink-one.ewm-cx.net:50001": 47,
         "pink-two.ewm-cx.net:50001": 66,
         "electrum02.chainster.org:50001": 32,
         "electrum02.chainster.org:50002": 32,
@@ -154,7 +154,7 @@
         "zet-ex-three.ewmci.online:50011": 66,
         "zet-ex-three.ewmci.online:50012": 66,
         "zet-ex-three.ewmci.online:50013": 66,
-        "wss://plasma.api.onfinality.io/public-ws": 51,
+        "wss://plasma.api.onfinality.io/public-ws": 52,
         "https://mainnet-iris-rpc.konsortech.xyz": 46
     }
 }
