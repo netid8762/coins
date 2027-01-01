@@ -853,7 +853,7 @@
     "multicall3_address": "0xcA11bde05977b3631167028862bE2a173976CA11",
     "logs_block_range": 50000,
     "required_confirmations": 3,
-    "avg_blocktime": 1.2,
+    "avg_blocktime": 1.1,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -4540,7 +4540,7 @@
     "logs_block_range": 5000,
     "max_eth_tx_type": 2,
     "required_confirmations": 3,
-    "avg_blocktime": 15,
+    "avg_blocktime": 14,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -4995,7 +4995,7 @@
     "wallet_only": true,
     "max_eth_tx_type": 2,
     "required_confirmations": 3,
-    "avg_blocktime": 6,
+    "avg_blocktime": 5,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
@@ -14785,7 +14785,7 @@
     "chain_id": 50,
     "logs_block_range": 9999,
     "required_confirmations": 5,
-    "avg_blocktime": 2.3,
+    "avg_blocktime": 2.6,
     "protocol": {
       "type": "ETH",
       "protocol_data": {
