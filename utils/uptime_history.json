@@ -256,6 +256,9 @@
         "1796701080": "offline",
         "1796701826": "online"
       },
+      "https://rpc.nodeflare.app/avax/public": {
+        "1798793728": "online"
+      },
       "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc": {
         "1797087481": "online"
       },
@@ -271,6 +274,9 @@
       },
       "wss://avalanche.gateway.tenderly.co": {
         "1798393598": "online"
+      },
+      "wss://rpc.nodeflare.app/avax/ws/public": {
+        "1798793728": "online"
       }
     }
   },
@@ -990,19 +996,22 @@
         "1793027677": "online",
         "1793995765": "offline",
         "1794079597": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798793728": "online"
       },
       "electrumserver01.globalboost.info:50013": {
         "1793027677": "online",
         "1793995765": "offline",
         "1794079597": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798793728": "online"
       },
       "electrumserver01.globalboost.info:50014": {
         "1793027677": "online",
         "1793995765": "offline",
         "1794079597": "online",
-        "1798737938": "offline"
+        "1798737938": "offline",
+        "1798793728": "online"
       },
       "electrumserver02.globalboost.info:50011": {
         "1793027677": "online"
@@ -3135,7 +3144,8 @@
         "1798707095": "offline",
         "1798708439": "online",
         "1798709620": "offline",
-        "1798716319": "online"
+        "1798716319": "online",
+        "1798793728": "offline"
       },
       "https://etc.etcdesktop.com": {
         "1793027677": "online",
@@ -8548,7 +8558,8 @@
         "1798658177": "offline",
         "1798707095": "online",
         "1798708439": "offline",
-        "1798737938": "online"
+        "1798737938": "online",
+        "1798793728": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -8581,7 +8592,8 @@
         "1797559144": "offline",
         "1797610086": "online",
         "1798658177": "offline",
-        "1798737938": "online"
+        "1798737938": "online",
+        "1798793728": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
@@ -9117,7 +9129,8 @@
         "1798658177": "offline",
         "1798707095": "online",
         "1798708439": "offline",
-        "1798737938": "online"
+        "1798737938": "online",
+        "1798793728": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1793027677": "online"
@@ -9150,7 +9163,8 @@
         "1797559144": "offline",
         "1797610086": "online",
         "1798658177": "offline",
-        "1798737938": "online"
+        "1798737938": "online",
+        "1798793728": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1793027677": "online",
@@ -9441,7 +9455,8 @@
         "1798658177": "online",
         "1798707095": "offline",
         "1798709620": "online",
-        "1798716319": "offline"
+        "1798716319": "offline",
+        "1798793728": "online"
       },
       "https://plasma.api.onfinality.io/public": {
         "1793027677": "online",
